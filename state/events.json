@@ -4139,5 +4139,184 @@
   "name": "Josh Johnson",
   "mine": false,
   "adds24h": 13913
+ },
+ {
+  "key": "inj:2576925:12:QUESTIONABLE>ACTIVE",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "injury",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "pos": "TE",
+  "teamId": 1,
+  "mine": true,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4372780:12:QUESTIONABLE>ACTIVE",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "injury",
+  "id": "4372780",
+  "name": "Tommy Tremble",
+  "pos": "TE",
+  "teamId": 13,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4426553:12:DOUBTFUL>INJURY_RESERVE",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "injury",
+  "id": "4426553",
+  "name": "Davis Allen",
+  "pos": "TE",
+  "teamId": 10,
+  "mine": false,
+  "starter": false,
+  "from": "DOUBTFUL",
+  "to": "INJURY_RESERVE"
+ },
+ {
+  "key": "inj:4683243:12:QUESTIONABLE>ACTIVE",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "injury",
+  "id": "4683243",
+  "name": "Mitchell Evans",
+  "pos": "TE",
+  "teamId": 5,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4685472:12:QUESTIONABLE>ACTIVE",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "injury",
+  "id": "4685472",
+  "name": "Tetairoa McMillan",
+  "pos": "WR",
+  "teamId": 12,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "txn:74152a99-8f50-428d-b0b4-acbfdafb2f2c",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "move",
+  "teamId": 12,
+  "mine": false,
+  "bid": null,
+  "adds": [
+   {
+    "id": "4241464",
+    "name": "Mac Jones",
+    "teamId": 12
+   }
+  ],
+  "drops": [
+   {
+    "id": "2576980",
+    "name": "Marcus Mariota",
+    "teamId": 12
+   }
+  ],
+  "trades": [],
+  "touchesMyPlayer": false
+ },
+ {
+  "key": "news:2573401:2026-11-28T16:48:17Z",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "news",
+  "id": "2573401",
+  "name": "Tyler Higbee",
+  "mine": true,
+  "headline": "Higbee has been diagnosed with a pulmonary contusion that he sustained in the Rams' 26-13 win over the Packers in Week 12, and his status for Week 13 against the Chiefs on Thursday, Dec. 3 won't be known until Wednesday, Adam Grosbard of The Orange County Register reports.",
+  "when": "2026-11-28T16:48:17Z"
+ },
+ {
+  "key": "news:2576925:2026-11-27T20:26:11Z",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "news",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "headline": "Waller (knee) practiced in a limited fashion Friday.",
+  "when": "2026-11-27T20:26:11Z"
+ },
+ {
+  "key": "news:4360438:2026-11-27T19:49:56Z",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "news",
+  "id": "4360438",
+  "name": "Brandon Aiyuk",
+  "mine": true,
+  "headline": "Aiyuk won't be elevated from Washington's practice squad for Sunday's game against the Cardinals, Nicki Jhabvala of The Athletic reports.",
+  "when": "2026-11-27T19:49:56Z"
+ },
+ {
+  "key": "news:4362619:2026-11-27T22:11:19Z",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "news",
+  "id": "4362619",
+  "name": "Chris Rodriguez Jr.",
+  "mine": true,
+  "headline": "With Bhayshul Tuten (ankle/foot) ruled out, Rodriguez is slated to operate as the Jaguars' top backfield option for Sunday's AFC South tilt against the Titans, Michael DiRocco of ESPN.com reports.",
+  "when": "2026-11-27T22:11:19Z"
+ },
+ {
+  "key": "news:4702555:2026-11-27T23:29:14Z",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "news",
+  "id": "4702555",
+  "name": "Jonah Coleman",
+  "mine": true,
+  "headline": "Coleman rushed 15 times for 26 yards and caught eight of 10 targets for 46 yards in Friday's 27-5 loss to the Steelers.",
+  "when": "2026-11-27T23:29:14Z"
+ },
+ {
+  "key": "value:2573401:2026-11-28",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "value",
+  "id": "2573401",
+  "name": "Tyler Higbee",
+  "mine": true,
+  "pct1": -0.196,
+  "pct7": -0.134
+ },
+ {
+  "key": "value:2576925:2026-11-28",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "value",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "pct1": 0.07,
+  "pct7": 0.186
+ },
+ {
+  "key": "value:3122840:2026-11-28",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "value",
+  "id": "3122840",
+  "name": "Deshaun Watson",
+  "mine": true,
+  "pct1": 0.056,
+  "pct7": 0.05
+ },
+ {
+  "key": "value:4360438:2026-11-28",
+  "at": "2026-11-28T20:51:23.705Z",
+  "type": "value",
+  "id": "4360438",
+  "name": "Brandon Aiyuk",
+  "mine": true,
+  "pct1": 0.068,
+  "pct7": 0.035
  }
 ]

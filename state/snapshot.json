@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T07:36:03.481Z",
+ "at": "2026-11-28T20:51:23.705Z",
  "myTeamId": 1,
  "week": 12,
  "slots": {
@@ -281,7 +281,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 29,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 8.6
    },
    {
@@ -410,7 +410,7 @@
     "slot": "TE",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 14.7
+    "proj": 14.8
    },
    {
     "id": "4569173",
@@ -601,7 +601,7 @@
     "slot": "WR",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 15.3
+    "proj": 15.2
    },
    {
     "id": "4882093",
@@ -1046,7 +1046,7 @@
     "slot": "RB",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 12.7
+    "proj": 14
    },
    {
     "id": "4360310",
@@ -1234,7 +1234,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 29,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 4.6
    }
   ],
@@ -1417,7 +1417,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 7.1
+    "proj": 10
    },
    {
     "id": "3051876",
@@ -1518,7 +1518,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 5.9
+    "proj": 6.9
    },
    {
     "id": "4035687",
@@ -2089,7 +2089,7 @@
     "slot": "BE",
     "pro": 25,
     "inj": "OUT",
-    "proj": 1
+    "proj": 0
    },
    {
     "id": "4569587",
@@ -2106,7 +2106,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 14,
-    "inj": "DOUBTFUL",
+    "inj": "INJURY_RESERVE",
     "proj": 5.2
    },
    {
@@ -2134,7 +2134,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 3.9
+    "proj": 4
    },
    {
     "id": "4569371",
@@ -2169,7 +2169,7 @@
     "id": "4426502",
     "name": "Drake London",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "pro": 1,
     "inj": "ACTIVE",
     "proj": 14.2
@@ -2178,9 +2178,9 @@
     "id": "4685472",
     "name": "Tetairoa McMillan",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "pro": 29,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 13.4
    },
    {
@@ -2205,7 +2205,7 @@
     "id": "4361741",
     "name": "Brock Purdy",
     "pos": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "pro": 25,
     "inj": "OUT",
     "proj": 0
@@ -2301,15 +2301,6 @@
     "proj": 8.7
    },
    {
-    "id": "2576980",
-    "name": "Marcus Mariota",
-    "pos": "QB",
-    "slot": "BE",
-    "pro": 28,
-    "inj": "ACTIVE",
-    "proj": 0
-   },
-   {
     "id": "4635008",
     "name": "Keon Coleman",
     "pos": "WR",
@@ -2349,7 +2340,7 @@
     "id": "4361577",
     "name": "Dyami Brown",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "IR",
     "pro": 28,
     "inj": "INJURY_RESERVE",
     "proj": 0
@@ -2362,6 +2353,15 @@
     "pro": 6,
     "inj": "INJURY_RESERVE",
     "proj": 0
+   },
+   {
+    "id": "4241464",
+    "name": "Mac Jones",
+    "pos": "QB",
+    "slot": "QB",
+    "pro": 25,
+    "inj": "ACTIVE",
+    "proj": 18.1
    }
   ],
   "13": [
@@ -2524,7 +2524,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 29,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 7
    },
    {
@@ -2770,7 +2770,7 @@
     "slot": "FLEX",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 11.7
+    "proj": 11.8
    },
    {
     "id": "4685702",
@@ -2953,7 +2953,7 @@
    "abbr": "NE",
    "opp": "LAC",
    "home": false,
-   "implied": 18.8
+   "implied": 19.3
   },
   "18": {
    "date": "2026-11-29T18:00Z",
@@ -3009,7 +3009,7 @@
    "abbr": "LAC",
    "opp": "NE",
    "home": true,
-   "implied": 15.8
+   "implied": 16.3
   },
   "25": {
    "date": "2026-11-29T21:25Z",
