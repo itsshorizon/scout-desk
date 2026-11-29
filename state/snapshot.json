@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T20:51:23.705Z",
+ "at": "2026-11-29T01:57:01.992Z",
  "myTeamId": 1,
  "week": 12,
  "slots": {
@@ -192,7 +192,7 @@
     "slot": "WR",
     "pro": 10,
     "inj": "ACTIVE",
-    "proj": 11.8
+    "proj": 11.7
    },
    {
     "id": "4426388",
@@ -563,7 +563,7 @@
     "slot": "BE",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 4.9
+    "proj": 4.8
    },
    {
     "id": "4429205",
@@ -673,7 +673,7 @@
     "slot": "FLEX",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 9.5
+    "proj": 9.4
    },
    {
     "id": "4361411",
@@ -872,7 +872,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 7,
-    "inj": "SUSPENSION",
+    "inj": "ACTIVE",
     "proj": 0
    },
    {
@@ -1263,7 +1263,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 17,
-    "inj": "OUT",
+    "inj": "INJURY_RESERVE",
     "proj": 0
    },
    {
@@ -1644,7 +1644,7 @@
     "slot": "FLEX",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 15.3
+    "proj": 15.4
    },
    {
     "id": "4432710",
@@ -1718,7 +1718,7 @@
     "slot": "BE",
     "pro": 27,
     "inj": "ACTIVE",
-    "proj": 10.3
+    "proj": 10.4
    },
    {
     "id": "4685512",
@@ -1915,7 +1915,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 4,
-    "inj": "INJURY_RESERVE",
+    "inj": "QUESTIONABLE",
     "proj": 4.3
    }
   ],
@@ -2381,7 +2381,7 @@
     "slot": "FLEX",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 14.5
+    "proj": 14.6
    },
    {
     "id": "4431459",
@@ -2543,7 +2543,7 @@
     "slot": "BE",
     "pro": 27,
     "inj": "QUESTIONABLE",
-    "proj": 6.4
+    "proj": 6.5
    },
    {
     "id": "3068267",
@@ -2825,7 +2825,7 @@
    "abbr": "ATL",
    "opp": "MIN",
    "home": false,
-   "implied": 17.3
+   "implied": 17.5
   },
   "2": {
    "date": "2026-11-27T01:20Z",
@@ -2857,7 +2857,7 @@
    "abbr": "CLE",
    "opp": "LV",
    "home": true,
-   "implied": 21.5
+   "implied": 22.3
   },
   "6": {
    "date": "2026-11-26T21:30Z",
@@ -2921,7 +2921,7 @@
    "abbr": "LV",
    "opp": "CLE",
    "home": false,
-   "implied": 17
+   "implied": 16.3
   },
   "14": {
    "date": "2026-11-26T01:00Z",
@@ -2945,7 +2945,7 @@
    "abbr": "MIN",
    "opp": "ATL",
    "home": true,
-   "implied": 24.3
+   "implied": 24
   },
   "17": {
    "date": "2026-11-29T21:05Z",
@@ -3017,7 +3017,7 @@
    "abbr": "SF",
    "opp": "SEA",
    "home": true,
-   "implied": 20.5
+   "implied": 20
   },
   "26": {
    "date": "2026-11-29T21:25Z",
@@ -3025,7 +3025,7 @@
    "abbr": "SEA",
    "opp": "SF",
    "home": false,
-   "implied": 22
+   "implied": 21.5
   },
   "27": {
    "date": "2026-12-01T01:15Z",
