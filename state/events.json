@@ -4366,5 +4366,176 @@
   "name": "Josh Johnson",
   "mine": false,
   "adds24h": 9262
+ },
+ {
+  "key": "inj:16737:12:QUESTIONABLE>ACTIVE",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "injury",
+  "id": "16737",
+  "name": "Mike Evans",
+  "pos": "WR",
+  "teamId": 3,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:3123076:12:QUESTIONABLE>ACTIVE",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "injury",
+  "id": "3123076",
+  "name": "David Njoku",
+  "pos": "TE",
+  "teamId": 7,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4239993:12:QUESTIONABLE>OUT",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "injury",
+  "id": "4239993",
+  "name": "Tee Higgins",
+  "pos": "WR",
+  "teamId": 13,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "OUT"
+ },
+ {
+  "key": "inj:4430539:12:ACTIVE>QUESTIONABLE",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "injury",
+  "id": "4430539",
+  "name": "Brenton Strange",
+  "pos": "TE",
+  "teamId": 5,
+  "mine": false,
+  "starter": true,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4569603:12:ACTIVE>OUT",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "injury",
+  "id": "4569603",
+  "name": "Malik Washington",
+  "pos": "WR",
+  "teamId": 3,
+  "mine": false,
+  "starter": false,
+  "from": "ACTIVE",
+  "to": "OUT"
+ },
+ {
+  "key": "inj:4887558:12:ACTIVE>OUT",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "injury",
+  "id": "4887558",
+  "name": "Emanuel Wilson",
+  "pos": "RB",
+  "teamId": 5,
+  "mine": false,
+  "starter": false,
+  "from": "ACTIVE",
+  "to": "OUT"
+ },
+ {
+  "key": "txn:a1f90a7f-b99c-4eed-9011-6f4f74d6fa2b",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "move",
+  "teamId": 9,
+  "mine": false,
+  "bid": null,
+  "adds": [
+   {
+    "id": "4870847",
+    "name": "Ja'Kobi Lane",
+    "teamId": 9
+   }
+  ],
+  "drops": [
+   {
+    "id": "4368003",
+    "name": "Andrei Iosivas",
+    "teamId": 9
+   }
+  ],
+  "trades": [],
+  "touchesMyPlayer": false
+ },
+ {
+  "key": "news:2576925:2026-11-28T18:54:02Z",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "news",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "headline": "Waller (knee) does not carry an injury designation into Monday's game against the Buccaneers, Darin Gantt of the Panthers' official site reports.",
+  "when": "2026-11-28T18:54:02Z"
+ },
+ {
+  "key": "news:4360438:2026-11-29T13:15:49Z",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "news",
+  "id": "4360438",
+  "name": "Brandon Aiyuk",
+  "mine": true,
+  "headline": "The Commanders are targeting Week 14 for Aiyuk's debut, though they are not ruling out \"the unlikely possibility\" he could play in Week 13 against the Titans, Adam Schefter of ESPN reports.",
+  "when": "2026-11-29T13:15:49Z"
+ },
+ {
+  "key": "news:4362619:2026-11-29T18:33:24Z",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "news",
+  "id": "4362619",
+  "name": "Chris Rodriguez Jr.",
+  "mine": true,
+  "headline": "Live on FOX: Chris Rodriguez Jr. barrels into the end zone for a Jaguars TD",
+  "when": "2026-11-29T18:33:24Z"
+ },
+ {
+  "key": "news:4431492:2026-11-28T21:54:06Z",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "news",
+  "id": "4431492",
+  "name": "Roman Wilson",
+  "mine": true,
+  "headline": "Wilson brought in his lone target for 37 yards during the Steelers' 27-5 win over the Broncos on Friday.",
+  "when": "2026-11-28T21:54:06Z"
+ },
+ {
+  "key": "value:2573401:2026-11-29",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "value",
+  "id": "2573401",
+  "name": "Tyler Higbee",
+  "mine": true,
+  "pct1": 0.182,
+  "pct7": -0.03
+ },
+ {
+  "key": "value:4710855:2026-11-29",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "value",
+  "id": "4710855",
+  "name": "Konata Mumpfield",
+  "mine": true,
+  "pct1": 0.092,
+  "pct7": 0.242
+ },
+ {
+  "key": "trend:4241463:2026-11-29",
+  "at": "2026-11-29T21:14:56.011Z",
+  "type": "trending",
+  "id": "4241463",
+  "name": "Jerry Jeudy",
+  "mine": false,
+  "adds24h": 39024
  }
 ]
