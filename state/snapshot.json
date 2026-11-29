@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T21:14:56.011Z",
+ "at": "2026-11-29T22:44:22.743Z",
  "myTeamId": 1,
  "week": 12,
  "slots": {
@@ -382,7 +382,7 @@
     "pos": "QB",
     "slot": "QB",
     "pro": 4,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 27.4
    },
    {
@@ -699,7 +699,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 15,
-    "inj": "OUT",
+    "inj": "QUESTIONABLE",
     "proj": 8.5
    },
    {
@@ -2933,7 +2933,7 @@
   },
   "15": {
    "date": "2026-11-29T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "MIA",
    "opp": "NYJ",
    "home": true,
@@ -2973,7 +2973,7 @@
   },
   "20": {
    "date": "2026-11-29T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "NYJ",
    "opp": "MIA",
    "home": false,
@@ -2989,11 +2989,11 @@
   },
   "22": {
    "date": "2026-11-29T21:25Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "ARI",
    "opp": "WSH",
    "home": true,
-   "implied": 17.8
+   "implied": null
   },
   "23": {
    "date": "2026-11-27T20:00Z",
@@ -3013,19 +3013,19 @@
   },
   "25": {
    "date": "2026-11-29T21:25Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "SF",
    "opp": "SEA",
    "home": true,
-   "implied": 19.5
+   "implied": null
   },
   "26": {
    "date": "2026-11-29T21:25Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "SEA",
    "opp": "SF",
    "home": false,
-   "implied": 21
+   "implied": null
   },
   "27": {
    "date": "2026-12-01T01:15Z",
@@ -3037,11 +3037,11 @@
   },
   "28": {
    "date": "2026-11-29T21:25Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "WSH",
    "opp": "ARI",
    "home": false,
-   "implied": 23.8
+   "implied": null
   },
   "29": {
    "date": "2026-12-01T01:15Z",
@@ -3061,7 +3061,7 @@
   },
   "33": {
    "date": "2026-11-29T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "BAL",
    "opp": "HOU",
    "home": false,
@@ -3069,7 +3069,7 @@
   },
   "34": {
    "date": "2026-11-29T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "HOU",
    "opp": "BAL",
    "home": true,
