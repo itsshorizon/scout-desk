@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T03:46:55.925Z",
+ "at": "2026-11-30T07:58:40.544Z",
  "myTeamId": 1,
  "week": 12,
  "slots": {
@@ -362,7 +362,7 @@
     "pos": "QB",
     "slot": "QB",
     "pro": 5,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 21.7
    },
    {
@@ -2452,7 +2452,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 25,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 9.9
    },
    {
@@ -2853,7 +2853,7 @@
   },
   "5": {
    "date": "2026-11-30T01:20Z",
-   "state": "in",
+   "state": "post",
    "abbr": "CLE",
    "opp": "LV",
    "home": true,
@@ -2917,7 +2917,7 @@
   },
   "13": {
    "date": "2026-11-30T01:20Z",
-   "state": "in",
+   "state": "post",
    "abbr": "LV",
    "opp": "CLE",
    "home": false,
