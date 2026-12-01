@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T15:54:37.833Z",
+ "at": "2026-12-01T16:17:52.583Z",
  "myTeamId": 1,
  "week": 13,
  "slots": {
@@ -2578,7 +2578,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 28,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 8.7
    }
   ],
