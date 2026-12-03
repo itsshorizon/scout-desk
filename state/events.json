@@ -1,475 +1,5 @@
 [
  {
-  "key": "inj:2576925:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "2576925",
-  "name": "Darren Waller",
-  "pos": "TE",
-  "teamId": 1,
-  "mine": true,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:3886598:11:QUESTIONABLE>ACTIVE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "3886598",
-  "name": "Jauan Jennings",
-  "pos": "WR",
-  "teamId": 2,
-  "mine": false,
-  "starter": false,
-  "from": "QUESTIONABLE",
-  "to": "ACTIVE"
- },
- {
-  "key": "inj:3916433:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "3916433",
-  "name": "Jakobi Meyers",
-  "pos": "WR",
-  "teamId": 14,
-  "mine": false,
-  "starter": true,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4241263:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4241263",
-  "name": "Charlie Kolar",
-  "pos": "TE",
-  "teamId": 10,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4362619:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4362619",
-  "name": "Chris Rodriguez Jr.",
-  "pos": "RB",
-  "teamId": 1,
-  "mine": true,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4372780:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4372780",
-  "name": "Tommy Tremble",
-  "pos": "TE",
-  "teamId": 13,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4385690:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4385690",
-  "name": "Dalton Kincaid",
-  "pos": "TE",
-  "teamId": 12,
-  "mine": false,
-  "starter": true,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4428557:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4428557",
-  "name": "Tyjae Spears",
-  "pos": "RB",
-  "teamId": 2,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4429059:11:DOUBTFUL>OUT",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4429059",
-  "name": "Woody Marks",
-  "pos": "RB",
-  "teamId": 3,
-  "mine": false,
-  "starter": false,
-  "from": "DOUBTFUL",
-  "to": "OUT"
- },
- {
-  "key": "inj:4429501:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4429501",
-  "name": "Ray Davis",
-  "pos": "RB",
-  "teamId": 2,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4432708:11:QUESTIONABLE>OUT",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4432708",
-  "name": "Marvin Harrison Jr.",
-  "pos": "WR",
-  "teamId": 9,
-  "mine": false,
-  "starter": false,
-  "from": "QUESTIONABLE",
-  "to": "OUT"
- },
- {
-  "key": "inj:4569371:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4569371",
-  "name": "Isaiah Williams",
-  "pos": "WR",
-  "teamId": 10,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4608686:11:QUESTIONABLE>ACTIVE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4608686",
-  "name": "Kyle Monangai",
-  "pos": "RB",
-  "teamId": 1,
-  "mine": true,
-  "starter": false,
-  "from": "QUESTIONABLE",
-  "to": "ACTIVE"
- },
- {
-  "key": "inj:4869645:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4869645",
-  "name": "Caleb Douglas",
-  "pos": "WR",
-  "teamId": 5,
-  "mine": false,
-  "starter": true,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4880281:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4880281",
-  "name": "Jordyn Tyson",
-  "pos": "WR",
-  "teamId": 1,
-  "mine": true,
-  "starter": true,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4882093:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4882093",
-  "name": "Bhayshul Tuten",
-  "pos": "RB",
-  "teamId": 3,
-  "mine": false,
-  "starter": true,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4911851:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4911851",
-  "name": "LeQuint Allen Jr.",
-  "pos": "RB",
-  "teamId": 2,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4912274:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "injury",
-  "id": "4912274",
-  "name": "Sione Vaki",
-  "pos": "RB",
-  "teamId": 9,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "txn:46cd12d5-d50f-4b55-a61a-a245b8cc5fa3",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "move",
-  "teamId": 9,
-  "mine": false,
-  "bid": null,
-  "adds": [
-   {
-    "id": "4912218",
-    "name": "Cyrus Allen",
-    "teamId": 9
-   }
-  ],
-  "drops": [
-   {
-    "id": "4360967",
-    "name": "Brevyn Spann-Ford",
-    "teamId": 9
-   }
-  ],
-  "trades": [],
-  "touchesMyPlayer": false
- },
- {
-  "key": "txn:dcd91cbc-6d2b-4c6c-b06d-f7f47539c7e0",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "move",
-  "teamId": 9,
-  "mine": false,
-  "bid": null,
-  "adds": [
-   {
-    "id": "4430656",
-    "name": "Myles Price",
-    "teamId": 9
-   }
-  ],
-  "drops": [
-   {
-    "id": "4360797",
-    "name": "Tutu Atwell",
-    "teamId": 9
-   }
-  ],
-  "trades": [],
-  "touchesMyPlayer": false
- },
- {
-  "key": "txn:40ef12b5-138f-4e5e-8fcb-96f58b9926b9",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "move",
-  "teamId": 13,
-  "mine": false,
-  "bid": null,
-  "adds": [
-   {
-    "id": "4690923",
-    "name": "Ben Sinnott",
-    "teamId": 13
-   }
-  ],
-  "drops": [
-   {
-    "id": "4036131",
-    "name": "Noah Fant",
-    "teamId": 13
-   }
-  ],
-  "trades": [],
-  "touchesMyPlayer": false
- },
- {
-  "key": "txn:84cdd0b2-70a3-4b87-b868-5521fd1a7961",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "move",
-  "teamId": 9,
-  "mine": false,
-  "bid": null,
-  "adds": [
-   {
-    "id": "4883647",
-    "name": "Elic Ayomanor",
-    "teamId": 9
-   }
-  ],
-  "drops": [
-   {
-    "id": "4433959",
-    "name": "Ben Yurosek",
-    "teamId": 9
-   }
-  ],
-  "trades": [],
-  "touchesMyPlayer": false
- },
- {
-  "key": "news:4360438:2026-11-18T17:55:55Z",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "news",
-  "id": "4360438",
-  "name": "Brandon Aiyuk",
-  "mine": true,
-  "headline": "Aiyuk's agent, Drew Rosenhaus, said Tuesday that the receiver is \"100 percent healthy\" and fully recovered from his November 2024 right knee surgery and plans to work out for interested teams once he's released by the 49ers, Dianna Russini of BetUS TV reports.",
-  "when": "2026-11-18T17:55:55Z"
- },
- {
-  "key": "news:4360689:2026-11-18T15:09:38Z",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "news",
-  "id": "4360689",
-  "name": "Tyler Shough",
-  "mine": true,
-  "headline": "Fantasy football matchup ranks: Upgrade Jonah Coleman, downgrade Brock Purdy",
-  "when": "2026-11-18T15:09:38Z"
- },
- {
-  "key": "news:4361370:2026-11-18T15:08:24Z",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "news",
-  "id": "4361370",
-  "name": "Chris Olave",
-  "mine": true,
-  "headline": "Facts vs. Feelings: Bye-mageddon means getting comfortable with the uncomfortable",
-  "when": "2026-11-18T15:08:24Z"
- },
- {
-  "key": "news:4567048:2026-11-18T18:03:13Z",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "news",
-  "id": "4567048",
-  "name": "Kenneth Walker III",
-  "mine": true,
-  "headline": "Walker (groin) won't practice Wednesday, Sam McDowell of The Kansas City Star reports.",
-  "when": "2026-11-18T18:03:13Z"
- },
- {
-  "key": "news:4569618:2026-11-18T16:15:40Z",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "news",
-  "id": "4569618",
-  "name": "Garrett Wilson",
-  "mine": true,
-  "headline": "Garrett Wilson vs. Carnell Tate: Clay and Yates pick a side for Week 11",
-  "when": "2026-11-18T16:15:40Z"
- },
- {
-  "key": "news:4608686:2026-11-17T21:01:20Z",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "news",
-  "id": "4608686",
-  "name": "Kyle Monangai",
-  "mine": true,
-  "headline": "Monangai (toe/thumb) was seen wearing full pads for the Bears' unofficial practice Tuesday, Adam Jahns of AllCHGO.com reports.",
-  "when": "2026-11-17T21:01:20Z"
- },
- {
-  "key": "news:4701936:2026-11-17T20:33:17Z",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "news",
-  "id": "4701936",
-  "name": "Matthew Golden",
-  "mine": true,
-  "headline": "Irving, Walker III, Bowers and more Knockout league pickups for Week 11",
-  "when": "2026-11-17T20:33:17Z"
- },
- {
-  "key": "news:4702555:2026-11-18T15:09:38Z",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "news",
-  "id": "4702555",
-  "name": "Jonah Coleman",
-  "mine": true,
-  "headline": "Fantasy football matchup ranks: Upgrade Jonah Coleman, downgrade Brock Purdy",
-  "when": "2026-11-18T15:09:38Z"
- },
- {
-  "key": "news:4710855:2026-11-18T16:28:52Z",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "news",
-  "id": "4710855",
-  "name": "Konata Mumpfield",
-  "mine": true,
-  "headline": "Fantasy buzz: Kirk Cousins, Stefon Diggs bring reliability to fantasy lineups",
-  "when": "2026-11-18T16:28:52Z"
- },
- {
-  "key": "news:4871023:2026-11-18T17:25:21Z",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "news",
-  "id": "4871023",
-  "name": "Carnell Tate",
-  "mine": true,
-  "headline": "Titans head coach Robert Saleh said that Tate (shoulder) will practice Wednesday, Turron Davenport of ESPN.com reports.",
-  "when": "2026-11-18T17:25:21Z"
- },
- {
-  "key": "value:4431492:2026-11-18",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "value",
-  "id": "4431492",
-  "name": "Roman Wilson",
-  "mine": true,
-  "pct1": 0.077,
-  "pct7": 0.119
- },
- {
-  "key": "value:4567156:2026-11-18",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "value",
-  "id": "4567156",
-  "name": "Treylon Burks",
-  "mine": true,
-  "pct1": -0.121,
-  "pct7": -0.362
- },
- {
-  "key": "value:4685415:2026-11-18",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "value",
-  "id": "4685415",
-  "name": "Travis Hunter",
-  "mine": true,
-  "pct1": -0.087,
-  "pct7": -0.169
- },
- {
-  "key": "value:4686728:2026-11-18",
-  "at": "2026-11-19T11:25:32.565Z",
-  "type": "value",
-  "id": "4686728",
-  "name": "Gunnar Helm",
-  "mine": true,
-  "pct1": 0.053,
-  "pct7": 0.12
- },
- {
   "key": "news:8439:2026-11-19T14:36:20Z",
   "at": "2026-11-19T21:22:09.608Z",
   "type": "news",
@@ -5869,5 +5399,371 @@
   ],
   "trades": [],
   "touchesMyPlayer": false
+ },
+ {
+  "key": "inj:3068267:13:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "injury",
+  "id": "3068267",
+  "name": "Austin Ekeler",
+  "pos": "RB",
+  "teamId": 13,
+  "mine": false,
+  "starter": false,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4035538:13:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "injury",
+  "id": "4035538",
+  "name": "David Montgomery",
+  "pos": "RB",
+  "teamId": 5,
+  "mine": false,
+  "starter": false,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4367209:13:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "injury",
+  "id": "4367209",
+  "name": "Greg Dulcich",
+  "pos": "TE",
+  "teamId": 4,
+  "mine": false,
+  "starter": false,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4371733:13:QUESTIONABLE>INJURY_RESERVE",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "injury",
+  "id": "4371733",
+  "name": "Kenny Gainwell",
+  "pos": "RB",
+  "teamId": 6,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "INJURY_RESERVE"
+ },
+ {
+  "key": "inj:4432708:13:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "injury",
+  "id": "4432708",
+  "name": "Marvin Harrison Jr.",
+  "pos": "WR",
+  "teamId": 9,
+  "mine": false,
+  "starter": true,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4686612:13:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "injury",
+  "id": "4686612",
+  "name": "Tre' Harris",
+  "pos": "WR",
+  "teamId": 4,
+  "mine": false,
+  "starter": false,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4701936:13:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "injury",
+  "id": "4701936",
+  "name": "Matthew Golden",
+  "pos": "WR",
+  "teamId": 1,
+  "mine": true,
+  "starter": true,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4711533:13:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "injury",
+  "id": "4711533",
+  "name": "Ollie Gordon II",
+  "pos": "RB",
+  "teamId": 2,
+  "mine": false,
+  "starter": true,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "txn:9dbaa1c7-0bb2-476e-a929-6e5ed09d33d4",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "move",
+  "teamId": 13,
+  "mine": false,
+  "bid": null,
+  "adds": [
+   {
+    "id": "4241463",
+    "name": "Jerry Jeudy",
+    "teamId": 13
+   }
+  ],
+  "drops": [
+   {
+    "id": "4608810",
+    "name": "Tez Johnson",
+    "teamId": 13
+   }
+  ],
+  "trades": [],
+  "touchesMyPlayer": false
+ },
+ {
+  "key": "txn:6855e0e6-89d9-40af-8ae6-903411471a47",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "move",
+  "teamId": 13,
+  "mine": false,
+  "bid": null,
+  "adds": [
+   {
+    "id": "4431545",
+    "name": "Will Shipley",
+    "teamId": 13
+   }
+  ],
+  "drops": [
+   {
+    "id": "4567156",
+    "name": "Treylon Burks",
+    "teamId": 13
+   }
+  ],
+  "trades": [],
+  "touchesMyPlayer": false
+ },
+ {
+  "key": "txn:64b6e527-d048-4dc1-b1ef-2ebda9e99acd",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "move",
+  "teamId": 9,
+  "mine": false,
+  "bid": null,
+  "adds": [
+   {
+    "id": "4368003",
+    "name": "Andrei Iosivas",
+    "teamId": 9
+   }
+  ],
+  "drops": [
+   {
+    "id": "4912274",
+    "name": "Sione Vaki",
+    "teamId": 9
+   }
+  ],
+  "trades": [],
+  "touchesMyPlayer": false
+ },
+ {
+  "key": "news:2573401:2026-12-02T19:07:24Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "2573401",
+  "name": "Tyler Higbee",
+  "mine": true,
+  "headline": "Higbee (chest) doesn't have an injury designation for Thursday night's game against the Chiefs, Sarah Barshop of ESPN.com reports.",
+  "when": "2026-12-02T19:07:24Z"
+ },
+ {
+  "key": "news:2576925:2026-12-02T20:30:46Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "headline": "Waller (knee) was a non-participant in Wednesday's practice, Darin Gantt of the Panthers' official site reports.",
+  "when": "2026-12-02T20:30:46Z"
+ },
+ {
+  "key": "news:4360689:2026-12-02T21:37:21Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4360689",
+  "name": "Tyler Shough",
+  "mine": true,
+  "headline": "Saints coach Kellen Moore said Wednesday that Shough (shoulder) is uncertain to return this season but won't be placed on injured reserve for now, Nick Underhill of NewOrleans.football reports.",
+  "when": "2026-12-02T21:37:21Z"
+ },
+ {
+  "key": "news:4361370:2026-12-02T16:02:30Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4361370",
+  "name": "Chris Olave",
+  "mine": true,
+  "headline": "Fantasy football buzz: Fill your last bench spot with these upside picks",
+  "when": "2026-12-02T16:02:30Z"
+ },
+ {
+  "key": "news:4426388:2026-12-02T18:31:15Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4426388",
+  "name": "Jameson Williams",
+  "mine": true,
+  "headline": "Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start?",
+  "when": "2026-12-02T18:31:15Z"
+ },
+ {
+  "key": "news:4429084:2026-12-03T11:40:04Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4429084",
+  "name": "Anthony Richardson Sr.",
+  "mine": true,
+  "headline": "Eight trending players to stash ahead of the fantasy football playoffs",
+  "when": "2026-12-03T11:40:04Z"
+ },
+ {
+  "key": "news:4429795:2026-12-02T23:53:15Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4429795",
+  "name": "Jahmyr Gibbs",
+  "mine": true,
+  "headline": "Lions RB Jahmyr Gibbs making case to become NFL's first non-QB MVP since 2012",
+  "when": "2026-12-02T23:53:15Z"
+ },
+ {
+  "key": "news:4431299:2026-12-02T22:35:11Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4431299",
+  "name": "Rome Odunze",
+  "mine": true,
+  "headline": "Facts vs. Feelings: In these guys, we trust? Five you can, two you can't",
+  "when": "2026-12-02T22:35:11Z"
+ },
+ {
+  "key": "news:4567048:2026-12-02T18:26:18Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4567048",
+  "name": "Kenneth Walker III",
+  "mine": true,
+  "headline": "Walker (groin) doesn't carry an injury designation into Thursday's game against the Rams.",
+  "when": "2026-12-02T18:26:18Z"
+ },
+ {
+  "key": "news:4608686:2026-12-03T11:38:50Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4608686",
+  "name": "Kyle Monangai",
+  "mine": true,
+  "headline": "Nine ways to improve your fantasy football championship chances",
+  "when": "2026-12-03T11:38:50Z"
+ },
+ {
+  "key": "news:4701936:2026-12-02T22:01:18Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4701936",
+  "name": "Matthew Golden",
+  "mine": true,
+  "headline": "Golden (ankle) was listed as a limited participant on Wednesday's injury report, Matt Schneidman of The Athletic reports.",
+  "when": "2026-12-02T22:01:18Z"
+ },
+ {
+  "key": "news:4702555:2026-12-02T16:30:10Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4702555",
+  "name": "Jonah Coleman",
+  "mine": true,
+  "headline": "Javonte Williams vs. Jonah Coleman: Who's the better Week 13 start?",
+  "when": "2026-12-02T16:30:10Z"
+ },
+ {
+  "key": "news:4710855:2026-12-02T16:02:30Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4710855",
+  "name": "Konata Mumpfield",
+  "mine": true,
+  "headline": "Fantasy football buzz: Fill your last bench spot with these upside picks",
+  "when": "2026-12-02T16:02:30Z"
+ },
+ {
+  "key": "news:4870795:2026-12-02T16:02:30Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4870795",
+  "name": "Makai Lemon",
+  "mine": true,
+  "headline": "Fantasy football buzz: Fill your last bench spot with these upside picks",
+  "when": "2026-12-02T16:02:30Z"
+ },
+ {
+  "key": "news:4871023:2026-12-02T21:27:23Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4871023",
+  "name": "Carnell Tate",
+  "mine": true,
+  "headline": "Tate (shoulder/neck) was listed as a limited participant in Wednesday's practice.",
+  "when": "2026-12-02T21:27:23Z"
+ },
+ {
+  "key": "news:4880281:2026-12-02T16:02:30Z",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "news",
+  "id": "4880281",
+  "name": "Jordyn Tyson",
+  "mine": true,
+  "headline": "Fantasy football buzz: Fill your last bench spot with these upside picks",
+  "when": "2026-12-02T16:02:30Z"
+ },
+ {
+  "key": "value:2573401:2026-12-03",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "value",
+  "id": "2573401",
+  "name": "Tyler Higbee",
+  "mine": true,
+  "pct1": 0.155,
+  "pct7": -0.143
+ },
+ {
+  "key": "value:2576925:2026-12-03",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "value",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "pct1": -0.1,
+  "pct7": 0.186
+ },
+ {
+  "key": "value:4686728:2026-12-03",
+  "at": "2026-12-03T15:47:56.119Z",
+  "type": "value",
+  "id": "4686728",
+  "name": "Gunnar Helm",
+  "mine": true,
+  "pct1": 0.068,
+  "pct7": 0.111
  }
 ]
