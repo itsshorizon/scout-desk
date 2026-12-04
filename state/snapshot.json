@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T15:47:56.119Z",
+ "at": "2026-12-04T00:57:27.962Z",
  "myTeamId": 1,
  "week": 13,
  "slots": {
@@ -391,7 +391,7 @@
     "pos": "QB",
     "slot": "QB",
     "pro": 4,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 24.7
    },
    {
@@ -535,7 +535,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 15,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 13.5
    },
    {
@@ -553,7 +553,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 6,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 3.1
    },
    {
@@ -690,7 +690,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 23,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 7.2
    },
    {
@@ -699,7 +699,7 @@
     "pos": "WR",
     "slot": "FLEX",
     "pro": 26,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 8.1
    },
    {
@@ -808,7 +808,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "QUESTIONABLE",
-    "proj": 4
+    "proj": 0
    },
    {
     "id": "4686248",
@@ -817,7 +817,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "ACTIVE",
-    "proj": 4.3
+    "proj": 8.7
    }
   ],
   "4": [
@@ -1091,7 +1091,7 @@
     "slot": "FLEX",
     "pro": 30,
     "inj": "QUESTIONABLE",
-    "proj": 11
+    "proj": 0
    },
    {
     "id": "4832800",
@@ -1226,7 +1226,7 @@
     "slot": "BE",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 6.1
+    "proj": 9.2
    },
    {
     "id": "4569682",
@@ -1471,7 +1471,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "ACTIVE",
-    "proj": 10.8
+    "proj": 10.7
    }
   ],
   "7": [
@@ -1490,7 +1490,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 2,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 18.2
    },
    {
@@ -1535,7 +1535,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 23,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 5.8
    },
    {
@@ -1608,7 +1608,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 6.5
+    "proj": 7
    },
    {
     "id": "5083754",
@@ -1706,7 +1706,7 @@
     "id": "4595348",
     "name": "Malik Nabers",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "FLEX",
     "pro": 19,
     "inj": "QUESTIONABLE",
     "proj": 16.1
@@ -1735,7 +1735,7 @@
     "pos": "RB",
     "slot": "FLEX",
     "pro": 26,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 10.2
    },
    {
@@ -1871,7 +1871,7 @@
     "slot": "FLEX",
     "pro": 34,
     "inj": "QUESTIONABLE",
-    "proj": 7.2
+    "proj": 7.8
    },
    {
     "id": "4603186",
@@ -1922,7 +1922,7 @@
     "id": "4368003",
     "name": "Andrei Iosivas",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "WR",
     "pro": 4,
     "inj": "ACTIVE",
     "proj": 9
@@ -2026,7 +2026,7 @@
     "slot": "FLEX",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 8.5
+    "proj": 8.6
    },
    {
     "id": "4569559",
@@ -2125,7 +2125,7 @@
     "slot": "QB",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 17.8
+    "proj": 17.9
    },
    {
     "id": "3930066",
@@ -2434,7 +2434,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 23,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 10.3
    },
    {
@@ -2507,7 +2507,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 7.5
+    "proj": 8.6
    },
    {
     "id": "4427366",
@@ -2533,7 +2533,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 29,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 5.8
    },
    {
@@ -2617,7 +2617,7 @@
     "slot": "RB",
     "pro": 19,
     "inj": "QUESTIONABLE",
-    "proj": 11.3
+    "proj": 0
    },
    {
     "id": "4426354",
@@ -2671,7 +2671,7 @@
     "slot": "FLEX",
     "pro": 30,
     "inj": "QUESTIONABLE",
-    "proj": 13.2
+    "proj": 13.1
    },
    {
     "id": "4697815",
@@ -2834,7 +2834,7 @@
    "abbr": "ATL",
    "opp": "DET",
    "home": true,
-   "implied": 25
+   "implied": 24.5
   },
   "2": {
    "date": "2026-12-06T21:25Z",
@@ -2850,7 +2850,7 @@
    "abbr": "CHI",
    "opp": "JAX",
    "home": true,
-   "implied": 24.3
+   "implied": 23.8
   },
   "4": {
    "date": "2026-12-06T18:00Z",
@@ -2858,7 +2858,7 @@
    "abbr": "CIN",
    "opp": "CLE",
    "home": false,
-   "implied": 24.3
+   "implied": 24.8
   },
   "5": {
    "date": "2026-12-06T18:00Z",
@@ -2866,7 +2866,7 @@
    "abbr": "CLE",
    "opp": "CIN",
    "home": true,
-   "implied": 17.3
+   "implied": 17.8
   },
   "6": {
    "date": "2026-12-08T01:15Z",
@@ -2890,7 +2890,7 @@
    "abbr": "DET",
    "opp": "ATL",
    "home": false,
-   "implied": 29.5
+   "implied": 30
   },
   "9": {
    "date": "2026-12-06T18:00Z",
@@ -2906,7 +2906,7 @@
    "abbr": "TEN",
    "opp": "WSH",
    "home": true,
-   "implied": 20.5
+   "implied": 20
   },
   "12": {
    "date": "2026-12-04T01:15Z",
@@ -2914,7 +2914,7 @@
    "abbr": "KC",
    "opp": "LAR",
    "home": false,
-   "implied": 22.5
+   "implied": 21
   },
   "14": {
    "date": "2026-12-04T01:15Z",
@@ -2922,7 +2922,7 @@
    "abbr": "LAR",
    "opp": "KC",
    "home": true,
-   "implied": 21
+   "implied": 22.5
   },
   "15": {
    "date": "2026-12-06T21:05Z",
@@ -2946,7 +2946,7 @@
    "abbr": "NE",
    "opp": "BUF",
    "home": true,
-   "implied": 17
+   "implied": 18
   },
   "18": {
    "date": "2026-12-06T18:00Z",
@@ -2986,7 +2986,7 @@
    "abbr": "PIT",
    "opp": "HOU",
    "home": true,
-   "implied": 18
+   "implied": 17.5
   },
   "24": {
    "date": "2026-12-06T18:00Z",
@@ -2994,7 +2994,7 @@
    "abbr": "LAC",
    "opp": "TB",
    "home": false,
-   "implied": 17
+   "implied": 17.8
   },
   "25": {
    "date": "2026-12-06T18:00Z",
@@ -3018,7 +3018,7 @@
    "abbr": "TB",
    "opp": "LAC",
    "home": true,
-   "implied": 23.5
+   "implied": 23.8
   },
   "28": {
    "date": "2026-12-06T18:00Z",
@@ -3026,7 +3026,7 @@
    "abbr": "WSH",
    "opp": "TEN",
    "home": false,
-   "implied": 24
+   "implied": 23.5
   },
   "29": {
    "date": "2026-12-06T21:25Z",
@@ -3042,7 +3042,7 @@
    "abbr": "JAX",
    "opp": "CHI",
    "home": false,
-   "implied": 21.3
+   "implied": 20.8
   },
   "34": {
    "date": "2026-12-07T01:20Z",
@@ -3050,7 +3050,7 @@
    "abbr": "HOU",
    "opp": "PIT",
    "home": false,
-   "implied": 20.5
+   "implied": 20
   }
  }
 }
