@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T08:55:02.608Z",
+ "at": "2026-12-04T13:28:05.000Z",
  "myTeamId": 1,
  "week": 13,
  "slots": {
@@ -2825,7 +2825,7 @@
    "abbr": "ATL",
    "opp": "DET",
    "home": true,
-   "implied": 24.5
+   "implied": 25
   },
   "2": {
    "date": "2026-12-06T21:25Z",
@@ -2881,7 +2881,7 @@
    "abbr": "DET",
    "opp": "ATL",
    "home": false,
-   "implied": 30
+   "implied": 29.5
   },
   "9": {
    "date": "2026-12-06T18:00Z",
