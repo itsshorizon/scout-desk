@@ -1,57 +1,5 @@
 [
  {
-  "key": "inj:4241478:11:QUESTIONABLE>ACTIVE",
-  "at": "2026-11-20T02:58:15.882Z",
-  "type": "injury",
-  "id": "4241478",
-  "name": "DeVonta Smith",
-  "pos": "WR",
-  "teamId": 13,
-  "mine": false,
-  "starter": false,
-  "from": "QUESTIONABLE",
-  "to": "ACTIVE"
- },
- {
-  "key": "inj:4430841:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-20T02:58:15.882Z",
-  "type": "injury",
-  "id": "4430841",
-  "name": "Carson Beck",
-  "pos": "QB",
-  "teamId": 7,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4429022:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-20T07:00:15.168Z",
-  "type": "injury",
-  "id": "4429022",
-  "name": "Kayshon Boutte",
-  "pos": "WR",
-  "teamId": 3,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "inj:4686468:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-20T07:00:15.168Z",
-  "type": "injury",
-  "id": "4686468",
-  "name": "Seth McGowan",
-  "pos": "RB",
-  "teamId": 5,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
   "key": "inj:15864:11:QUESTIONABLE>ACTIVE",
   "at": "2026-11-20T20:59:56.475Z",
   "type": "injury",
@@ -5735,5 +5683,18 @@
   "starter": true,
   "from": "QUESTIONABLE",
   "to": "ACTIVE"
+ },
+ {
+  "key": "inj:12483:13:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-04T08:55:02.608Z",
+  "type": "injury",
+  "id": "12483",
+  "name": "Matthew Stafford",
+  "pos": "QB",
+  "teamId": 14,
+  "mine": false,
+  "starter": false,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
  }
 ]
