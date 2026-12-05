@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T03:30:56.717Z",
+ "at": "2026-12-05T07:30:02.953Z",
  "myTeamId": 1,
  "week": 13,
  "slots": {
@@ -1706,7 +1706,7 @@
     "id": "4595348",
     "name": "Malik Nabers",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 19,
     "inj": "QUESTIONABLE",
     "proj": 0
@@ -1733,7 +1733,7 @@
     "id": "4685512",
     "name": "Jadarian Price",
     "pos": "RB",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 26,
     "inj": "QUESTIONABLE",
     "proj": 10.2
@@ -1805,7 +1805,7 @@
     "id": "4600981",
     "name": "Pat Bryant",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 7,
     "inj": "ACTIVE",
     "proj": 6.8
@@ -1917,6 +1917,15 @@
     "pro": 4,
     "inj": "ACTIVE",
     "proj": 4.4
+   },
+   {
+    "id": "4567156",
+    "name": "Treylon Burks",
+    "pos": "WR",
+    "slot": "FLEX",
+    "pro": 28,
+    "inj": "ACTIVE",
+    "proj": 8.6
    }
   ],
   "10": [
@@ -2953,7 +2962,7 @@
    "abbr": "NYG",
    "opp": "SF",
    "home": true,
-   "implied": 19.5
+   "implied": 20
   },
   "21": {
    "date": "2026-12-06T21:05Z",
@@ -2977,7 +2986,7 @@
    "abbr": "PIT",
    "opp": "HOU",
    "home": true,
-   "implied": 17.5
+   "implied": 18
   },
   "24": {
    "date": "2026-12-06T18:00Z",
@@ -2993,7 +3002,7 @@
    "abbr": "SF",
    "opp": "NYG",
    "home": false,
-   "implied": 26
+   "implied": 26.5
   },
   "26": {
    "date": "2026-12-08T01:15Z",
@@ -3041,7 +3050,7 @@
    "abbr": "HOU",
    "opp": "PIT",
    "home": false,
-   "implied": 19
+   "implied": 19.5
   }
  }
 }

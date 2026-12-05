@@ -1,14 +1,5 @@
 [
  {
-  "key": "trend:11394:2026-11-21",
-  "at": "2026-11-21T06:55:46.420Z",
-  "type": "trending",
-  "id": "11394",
-  "name": "Josh Johnson",
-  "mine": false,
-  "adds24h": 19610
- },
- {
   "key": "inj:4428557:11:QUESTIONABLE>INJURY_RESERVE",
   "at": "2026-11-21T20:01:27.584Z",
   "type": "injury",
@@ -5866,5 +5857,23 @@
   "name": "Ameer Abdullah",
   "mine": false,
   "adds24h": 34860
+ },
+ {
+  "key": "txn:2f2bf4a0-8a11-4ca8-82b3-8b15799eb5cc",
+  "at": "2026-12-05T07:30:02.953Z",
+  "type": "move",
+  "teamId": 9,
+  "mine": false,
+  "bid": null,
+  "adds": [
+   {
+    "id": "4567156",
+    "name": "Treylon Burks",
+    "teamId": 9
+   }
+  ],
+  "drops": [],
+  "trades": [],
+  "touchesMyPlayer": false
  }
 ]
