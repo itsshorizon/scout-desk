@@ -1,88 +1,5 @@
 [
  {
-  "key": "inj:4695883:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-22T21:54:38.122Z",
-  "type": "injury",
-  "id": "4695883",
-  "name": "Jalen Coker",
-  "pos": "WR",
-  "teamId": 12,
-  "mine": false,
-  "starter": true,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "news:8439:2026-11-22T21:10:13Z",
-  "at": "2026-11-22T21:54:38.122Z",
-  "type": "news",
-  "id": "8439",
-  "name": "Aaron Rodgers",
-  "mine": true,
-  "headline": "Max Hurleman catches a TD in his 1st NFL game",
-  "when": "2026-11-22T21:10:13Z"
- },
- {
-  "key": "news:4360689:2026-11-22T21:11:11Z",
-  "at": "2026-11-22T21:54:38.122Z",
-  "type": "news",
-  "id": "4360689",
-  "name": "Tyler Shough",
-  "mine": true,
-  "headline": "Bears get to Tyler Shough in the end zone for a safety",
-  "when": "2026-11-22T21:11:11Z"
- },
- {
-  "key": "news:4426388:2026-11-22T21:25:47Z",
-  "at": "2026-11-22T21:54:38.122Z",
-  "type": "news",
-  "id": "4426388",
-  "name": "Jameson Williams",
-  "mine": true,
-  "headline": "Jameson Williams flips into end zone to celebrate 57-yard TD catch",
-  "when": "2026-11-22T21:25:47Z"
- },
- {
-  "key": "news:4429795:2026-11-22T21:33:54Z",
-  "at": "2026-11-22T21:54:38.122Z",
-  "type": "news",
-  "id": "4429795",
-  "name": "Jahmyr Gibbs",
-  "mine": true,
-  "headline": "Fantasy buzz: Week 11's leading fantasy scorers through Sunday's early games",
-  "when": "2026-11-22T21:33:54Z"
- },
- {
-  "key": "news:4871023:2026-11-22T21:22:39Z",
-  "at": "2026-11-22T21:54:38.122Z",
-  "type": "news",
-  "id": "4871023",
-  "name": "Carnell Tate",
-  "mine": true,
-  "headline": "Carnell Tate runs untouched for a 59-yard Titans TD you have to see",
-  "when": "2026-11-22T21:22:39Z"
- },
- {
-  "key": "news:4880281:2026-11-22T21:33:54Z",
-  "at": "2026-11-22T21:54:38.122Z",
-  "type": "news",
-  "id": "4880281",
-  "name": "Jordyn Tyson",
-  "mine": true,
-  "headline": "Fantasy buzz: Week 11's leading fantasy scorers through Sunday's early games",
-  "when": "2026-11-22T21:33:54Z"
- },
- {
-  "key": "value:2573401:2026-11-22",
-  "at": "2026-11-22T21:54:38.122Z",
-  "type": "value",
-  "id": "2573401",
-  "name": "Tyler Higbee",
-  "mine": true,
-  "pct1": 0.054,
-  "pct7": -0.093
- },
- {
   "key": "inj:16737:11:QUESTIONABLE>ACTIVE",
   "at": "2026-11-23T01:32:07.115Z",
   "type": "injury",
@@ -6101,5 +6018,144 @@
   "mine": true,
   "pct1": 0.082,
   "pct7": -0.012
+ },
+ {
+  "key": "inj:4360423:13:OUT>QUESTIONABLE",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "injury",
+  "id": "4360423",
+  "name": "Michael Penix Jr.",
+  "pos": "QB",
+  "teamId": 3,
+  "mine": false,
+  "starter": false,
+  "from": "OUT",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4426348:13:OUT>QUESTIONABLE",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "injury",
+  "id": "4426348",
+  "name": "Jayden Daniels",
+  "pos": "QB",
+  "teamId": 14,
+  "mine": false,
+  "starter": true,
+  "from": "OUT",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4431611:13:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "injury",
+  "id": "4431611",
+  "name": "Caleb Williams",
+  "pos": "QB",
+  "teamId": 9,
+  "mine": false,
+  "starter": true,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "news:3122840:2026-12-06T20:21:49Z",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "news",
+  "id": "3122840",
+  "name": "Deshaun Watson",
+  "mine": true,
+  "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
+  "when": "2026-12-06T20:21:49Z"
+ },
+ {
+  "key": "news:4360635:2026-12-06T22:01:36Z",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "news",
+  "id": "4360635",
+  "name": "Chig Okonkwo",
+  "mine": true,
+  "headline": "Okonkwo caught two of six targets for 12 yards in Sunday's 27-20 loss to the Titans.",
+  "when": "2026-12-06T22:01:36Z"
+ },
+ {
+  "key": "news:4360689:2026-12-06T20:21:49Z",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "news",
+  "id": "4360689",
+  "name": "Tyler Shough",
+  "mine": true,
+  "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
+  "when": "2026-12-06T20:21:49Z"
+ },
+ {
+  "key": "news:4361370:2026-12-06T21:53:48Z",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "news",
+  "id": "4361370",
+  "name": "Chris Olave",
+  "mine": true,
+  "headline": "Fantasy football buzz: Leading scorers for Week 13 through Sunday's early games",
+  "when": "2026-12-06T21:53:48Z"
+ },
+ {
+  "key": "news:4429084:2026-12-06T21:53:48Z",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "news",
+  "id": "4429084",
+  "name": "Anthony Richardson Sr.",
+  "mine": true,
+  "headline": "Fantasy football buzz: Leading scorers for Week 13 through Sunday's early games",
+  "when": "2026-12-06T21:53:48Z"
+ },
+ {
+  "key": "news:4429795:2026-12-06T22:03:43Z",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "news",
+  "id": "4429795",
+  "name": "Jahmyr Gibbs",
+  "mine": true,
+  "headline": "Lions head coach Dan Campbell said that Gibbs (ankle) was cleared to return to Sunday's 20-12 win over the Falcons in the fourth quarter but didn't check back into the contest for precautionary reasons, Dave Birkett of the Detroit Free Press reports.",
+  "when": "2026-12-06T22:03:43Z"
+ },
+ {
+  "key": "news:4431299:2026-12-06T22:16:16Z",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "news",
+  "id": "4431299",
+  "name": "Rome Odunze",
+  "mine": true,
+  "headline": "Odunze secured five of seven targets for 129 yards and two touchdowns in the Bears' 27-9 win over the Jaguars on Sunday.",
+  "when": "2026-12-06T22:16:16Z"
+ },
+ {
+  "key": "news:4567048:2026-12-06T21:53:48Z",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "news",
+  "id": "4567048",
+  "name": "Kenneth Walker III",
+  "mine": true,
+  "headline": "Fantasy football buzz: Leading scorers for Week 13 through Sunday's early games",
+  "when": "2026-12-06T21:53:48Z"
+ },
+ {
+  "key": "news:4701936:2026-12-06T21:53:48Z",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "news",
+  "id": "4701936",
+  "name": "Matthew Golden",
+  "mine": true,
+  "headline": "Fantasy football buzz: Leading scorers for Week 13 through Sunday's early games",
+  "when": "2026-12-06T21:53:48Z"
+ },
+ {
+  "key": "news:4871023:2026-12-06T22:17:54Z",
+  "at": "2026-12-06T22:50:03.563Z",
+  "type": "news",
+  "id": "4871023",
+  "name": "Carnell Tate",
+  "mine": true,
+  "headline": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
+  "when": "2026-12-06T22:17:54Z"
  }
 ]
