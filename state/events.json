@@ -1,40 +1,5 @@
 [
  {
-  "key": "inj:4428850:11:OUT>INJURY_RESERVE",
-  "at": "2026-11-22T00:15:05.628Z",
-  "type": "injury",
-  "id": "4428850",
-  "name": "Dontayvion Wicks",
-  "pos": "WR",
-  "teamId": 6,
-  "mine": false,
-  "starter": false,
-  "from": "OUT",
-  "to": "INJURY_RESERVE"
- },
- {
-  "key": "inj:4430737:11:ACTIVE>QUESTIONABLE",
-  "at": "2026-11-22T00:15:05.628Z",
-  "type": "injury",
-  "id": "4430737",
-  "name": "Kyren Williams",
-  "pos": "RB",
-  "teamId": 10,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
-  "key": "trend:11394:2026-11-22",
-  "at": "2026-11-22T00:15:05.628Z",
-  "type": "trending",
-  "id": "11394",
-  "name": "Josh Johnson",
-  "mine": false,
-  "adds24h": 18555
- },
- {
   "key": "inj:2576925:11:QUESTIONABLE>ACTIVE",
   "at": "2026-11-22T20:16:48.060Z",
   "type": "injury",
@@ -5914,5 +5879,75 @@
   "mine": true,
   "pct1": -0.136,
   "pct7": -0.322
+ },
+ {
+  "key": "inj:2977187:13:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-06T03:08:17.853Z",
+  "type": "injury",
+  "id": "2977187",
+  "name": "Cooper Kupp",
+  "pos": "WR",
+  "teamId": 3,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4242355:13:QUESTIONABLE>OUT",
+  "at": "2026-12-06T03:08:17.853Z",
+  "type": "injury",
+  "id": "4242355",
+  "name": "Jake Ferguson",
+  "pos": "TE",
+  "teamId": 7,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "OUT"
+ },
+ {
+  "key": "inj:4361577:13:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-06T03:08:17.853Z",
+  "type": "injury",
+  "id": "4361577",
+  "name": "Dyami Brown",
+  "pos": "WR",
+  "teamId": 12,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4568490:13:INJURY_RESERVE>QUESTIONABLE",
+  "at": "2026-12-06T03:08:17.853Z",
+  "type": "injury",
+  "id": "4568490",
+  "name": "RJ Harvey",
+  "pos": "RB",
+  "teamId": 6,
+  "mine": false,
+  "starter": false,
+  "from": "INJURY_RESERVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "trend:15835:2026-12-06",
+  "at": "2026-12-06T03:08:17.853Z",
+  "type": "trending",
+  "id": "15835",
+  "name": "Zach Ertz",
+  "mine": false,
+  "adds24h": 31392
+ },
+ {
+  "key": "trend:2576336:2026-12-06",
+  "at": "2026-12-06T03:08:17.853Z",
+  "type": "trending",
+  "id": "2576336",
+  "name": "Ameer Abdullah",
+  "mine": false,
+  "adds24h": 63237
  }
 ]
