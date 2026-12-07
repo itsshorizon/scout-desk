@@ -6175,5 +6175,18 @@
   "name": "Ameer Abdullah",
   "mine": false,
   "adds24h": 80082
+ },
+ {
+  "key": "inj:4038815:13:QUESTIONABLE>OUT",
+  "at": "2026-12-07T03:50:34.567Z",
+  "type": "injury",
+  "id": "4038815",
+  "name": "Rico Dowdle",
+  "pos": "RB",
+  "teamId": 10,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "OUT"
  }
 ]
