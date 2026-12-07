@@ -1,14 +1,5 @@
 [
  {
-  "key": "trend:3127310:2026-11-23",
-  "at": "2026-11-23T07:23:45.245Z",
-  "type": "trending",
-  "id": "3127310",
-  "name": "Drew Sample",
-  "mine": false,
-  "adds24h": 33945
- },
- {
   "key": "inj:3043116:11:OUT>ACTIVE",
   "at": "2026-11-24T00:43:31.154Z",
   "type": "injury",
@@ -6188,5 +6179,18 @@
   "starter": false,
   "from": "QUESTIONABLE",
   "to": "OUT"
+ },
+ {
+  "key": "inj:4038815:13:OUT>QUESTIONABLE",
+  "at": "2026-12-07T07:52:35.329Z",
+  "type": "injury",
+  "id": "4038815",
+  "name": "Rico Dowdle",
+  "pos": "RB",
+  "teamId": 10,
+  "mine": false,
+  "starter": false,
+  "from": "OUT",
+  "to": "QUESTIONABLE"
  }
 ]
