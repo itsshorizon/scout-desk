@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T08:36:58.741Z",
+ "at": "2026-12-08T02:54:19.521Z",
  "myTeamId": 1,
  "week": 13,
  "slots": {
@@ -535,7 +535,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 15,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 13.5
    },
    {
@@ -580,7 +580,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 16,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 10.5
    },
    {
@@ -744,7 +744,7 @@
     "pos": "QB",
     "slot": "BE",
     "pro": 1,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 16.4
    },
    {
@@ -880,7 +880,7 @@
     "name": "J.K. Dobbins",
     "pos": "RB",
     "slot": "BE",
-    "pro": 0,
+    "pro": 30,
     "inj": "ACTIVE",
     "proj": 0
    },
@@ -1108,7 +1108,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 9,
-    "inj": "OUT",
+    "inj": "ACTIVE",
     "proj": 0
    },
    {
@@ -1353,7 +1353,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 17,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 6.7
    },
    {
@@ -1953,7 +1953,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 14,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 16
    },
    {
@@ -2306,7 +2306,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 2,
-    "inj": "OUT",
+    "inj": "ACTIVE",
     "proj": 0
    },
    {
@@ -2724,7 +2724,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 29,
-    "inj": "OUT",
+    "inj": "ACTIVE",
     "proj": 0
    },
    {
@@ -2861,11 +2861,11 @@
   },
   "6": {
    "date": "2026-12-08T01:15Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "DAL",
    "opp": "SEA",
    "home": false,
-   "implied": 22.5
+   "implied": null
   },
   "7": {
    "date": "2026-12-06T21:05Z",
@@ -2997,11 +2997,11 @@
   },
   "26": {
    "date": "2026-12-08T01:15Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "SEA",
    "opp": "DAL",
    "home": true,
-   "implied": 29
+   "implied": null
   },
   "27": {
    "date": "2026-12-06T18:00Z",
