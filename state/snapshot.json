@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T23:59:27.545Z",
+ "at": "2026-12-09T11:05:01.646Z",
  "myTeamId": 1,
  "week": 14,
  "slots": {
@@ -20,7 +20,7 @@
    "l": 6,
    "t": 0,
    "pf": 1828,
-   "waiverRank": 7,
+   "waiverRank": 6,
    "faabLeft": null
   },
   "2": {
@@ -32,7 +32,7 @@
    "l": 5,
    "t": 0,
    "pf": 1742,
-   "waiverRank": 10,
+   "waiverRank": 9,
    "faabLeft": null
   },
   "3": {
@@ -44,7 +44,7 @@
    "l": 4,
    "t": 0,
    "pf": 1604,
-   "waiverRank": 11,
+   "waiverRank": 10,
    "faabLeft": null
   },
   "4": {
@@ -56,7 +56,7 @@
    "l": 5,
    "t": 0,
    "pf": 1582,
-   "waiverRank": 8,
+   "waiverRank": 7,
    "faabLeft": null
   },
   "5": {
@@ -68,7 +68,7 @@
    "l": 6,
    "t": 0,
    "pf": 1612,
-   "waiverRank": 6,
+   "waiverRank": 12,
    "faabLeft": null
   },
   "6": {
@@ -92,7 +92,7 @@
    "l": 5,
    "t": 0,
    "pf": 1738,
-   "waiverRank": 9,
+   "waiverRank": 8,
    "faabLeft": null
   },
   "9": {
@@ -140,7 +140,7 @@
    "l": 4,
    "t": 0,
    "pf": 1794,
-   "waiverRank": 12,
+   "waiverRank": 11,
    "faabLeft": null
   },
   "14": {
@@ -525,7 +525,7 @@
     "name": "Jauan Jennings",
     "pos": "WR",
     "slot": "BE",
-    "pro": 16,
+    "pro": 0,
     "inj": "ACTIVE",
     "proj": 0
    },
@@ -580,7 +580,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 16,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 9.7
    },
    {
@@ -1061,7 +1061,7 @@
     "id": "4360310",
     "name": "Trevor Lawrence",
     "pos": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "pro": 30,
     "inj": "ACTIVE",
     "proj": 18.1
@@ -1070,7 +1070,7 @@
     "id": "4035538",
     "name": "David Montgomery",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 34,
     "inj": "ACTIVE",
     "proj": 10.3
@@ -1133,7 +1133,7 @@
     "id": "4685720",
     "name": "Bryce Young",
     "pos": "QB",
-    "slot": "BE",
+    "slot": "QB",
     "pro": 29,
     "inj": "ACTIVE",
     "proj": 21.4
@@ -1214,7 +1214,7 @@
     "id": "4040761",
     "name": "Devin Singletary",
     "pos": "RB",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 19,
     "inj": "ACTIVE",
     "proj": 2.4
@@ -1236,6 +1236,15 @@
     "pro": 29,
     "inj": "ACTIVE",
     "proj": 4.9
+   },
+   {
+    "id": "4883647",
+    "name": "Elic Ayomanor",
+    "pos": "WR",
+    "slot": "BE",
+    "pro": 10,
+    "inj": "ACTIVE",
+    "proj": 8.4
    }
   ],
   "6": [
@@ -1488,7 +1497,7 @@
     "id": "4685278",
     "name": "Luther Burden III",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "WR",
     "pro": 3,
     "inj": "ACTIVE",
     "proj": 12.6
@@ -1551,7 +1560,7 @@
     "id": "4360569",
     "name": "Jordan Mason",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 16,
     "inj": "ACTIVE",
     "proj": 10.2
@@ -1569,7 +1578,7 @@
     "id": "4373626",
     "name": "Tyler Allgeier",
     "pos": "RB",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 22,
     "inj": "ACTIVE",
     "proj": 0
@@ -1641,7 +1650,7 @@
     "id": "4890973",
     "name": "Ashton Jeanty",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 13,
     "inj": "ACTIVE",
     "proj": 16.5
@@ -1659,7 +1668,7 @@
     "id": "4241389",
     "name": "CeeDee Lamb",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "pro": 6,
     "inj": "QUESTIONABLE",
     "proj": 0
@@ -2825,7 +2834,7 @@
    "abbr": "ATL",
    "opp": "CLE",
    "home": false,
-   "implied": 16
+   "implied": 16.5
   },
   "2": {
    "date": "2026-12-14T01:20Z",
@@ -2841,7 +2850,7 @@
    "abbr": "CHI",
    "opp": "MIA",
    "home": false,
-   "implied": 30
+   "implied": 29.5
   },
   "4": {
    "date": "2026-12-13T18:00Z",
@@ -2849,7 +2858,7 @@
    "abbr": "CIN",
    "opp": "KC",
    "home": true,
-   "implied": 22.5
+   "implied": 22.3
   },
   "5": {
    "date": "2026-12-13T18:00Z",
@@ -2857,7 +2866,7 @@
    "abbr": "CLE",
    "opp": "ATL",
    "home": true,
-   "implied": 20.5
+   "implied": 20
   },
   "7": {
    "date": "2026-12-13T18:00Z",
@@ -2897,7 +2906,7 @@
    "abbr": "IND",
    "opp": "PHI",
    "home": false,
-   "implied": 19.3
+   "implied": 19.5
   },
   "12": {
    "date": "2026-12-13T18:00Z",
@@ -2905,7 +2914,7 @@
    "abbr": "KC",
    "opp": "CIN",
    "home": false,
-   "implied": 25
+   "implied": 25.3
   },
   "13": {
    "date": "2026-12-13T21:05Z",
@@ -2929,7 +2938,7 @@
    "abbr": "MIA",
    "opp": "CHI",
    "home": true,
-   "implied": 13.5
+   "implied": 13
   },
   "16": {
    "date": "2026-12-11T01:15Z",
@@ -2977,7 +2986,7 @@
    "abbr": "PHI",
    "opp": "IND",
    "home": true,
-   "implied": 22.3
+   "implied": 22
   },
   "23": {
    "date": "2026-12-15T01:15Z",
@@ -3025,7 +3034,7 @@
    "abbr": "WSH",
    "opp": "HOU",
    "home": true,
-   "implied": 21
+   "implied": 20.8
   },
   "29": {
    "date": "2026-12-13T18:00Z",
@@ -3057,7 +3066,7 @@
    "abbr": "HOU",
    "opp": "WSH",
    "home": false,
-   "implied": 23.5
+   "implied": 23.8
   }
  }
 }
