@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T04:02:05.741Z",
+ "at": "2026-12-10T14:18:07.723Z",
  "myTeamId": 1,
  "week": 14,
  "slots": {
@@ -1674,15 +1674,6 @@
     "proj": 0
    },
    {
-    "id": "4430841",
-    "name": "Carson Beck",
-    "pos": "QB",
-    "slot": "BE",
-    "pro": 22,
-    "inj": "OUT",
-    "proj": 0
-   },
-   {
     "id": "3051889",
     "name": "Laquon Treadwell",
     "pos": "WR",
@@ -1699,6 +1690,15 @@
     "pro": 24,
     "inj": "QUESTIONABLE",
     "proj": 7.1
+   },
+   {
+    "id": "4240391",
+    "name": "Tommy DeVito",
+    "pos": "QB",
+    "slot": "BE",
+    "pro": 17,
+    "inj": "ACTIVE",
+    "proj": 16.8
    }
   ],
   "9": [
@@ -2858,7 +2858,7 @@
    "abbr": "CIN",
    "opp": "KC",
    "home": true,
-   "implied": 22.5
+   "implied": 22
   },
   "5": {
    "date": "2026-12-13T18:00Z",
@@ -2906,7 +2906,7 @@
    "abbr": "IND",
    "opp": "PHI",
    "home": false,
-   "implied": 19.5
+   "implied": 20
   },
   "12": {
    "date": "2026-12-13T18:00Z",
@@ -2914,7 +2914,7 @@
    "abbr": "KC",
    "opp": "CIN",
    "home": false,
-   "implied": 25
+   "implied": 24.5
   },
   "13": {
    "date": "2026-12-13T21:05Z",
@@ -2922,7 +2922,7 @@
    "abbr": "LV",
    "opp": "LAC",
    "home": true,
-   "implied": 23.3
+   "implied": 23
   },
   "14": {
    "date": "2026-12-13T21:25Z",
@@ -2986,7 +2986,7 @@
    "abbr": "PHI",
    "opp": "IND",
    "home": true,
-   "implied": 22
+   "implied": 22.5
   },
   "23": {
    "date": "2026-12-15T01:15Z",
@@ -3002,7 +3002,7 @@
    "abbr": "LAC",
    "opp": "LV",
    "home": false,
-   "implied": 20.3
+   "implied": 20.5
   },
   "25": {
    "date": "2026-12-13T21:25Z",
