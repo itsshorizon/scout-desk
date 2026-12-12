@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T06:28:51.360Z",
+ "at": "2026-12-12T14:41:47.047Z",
  "myTeamId": 1,
  "week": 14,
  "slots": {
@@ -2850,7 +2850,7 @@
    "abbr": "CHI",
    "opp": "MIA",
    "home": false,
-   "implied": 28
+   "implied": 28.5
   },
   "4": {
    "date": "2026-12-13T18:00Z",
@@ -2938,7 +2938,7 @@
    "abbr": "MIA",
    "opp": "CHI",
    "home": true,
-   "implied": 12.5
+   "implied": 13
   },
   "16": {
    "date": "2026-12-11T01:15Z",
