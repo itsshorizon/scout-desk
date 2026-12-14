@@ -5985,5 +5985,198 @@
   "name": "Salvon Ahmed",
   "mine": false,
   "adds24h": 259693
+ },
+ {
+  "key": "inj:4572680:14:OUT>QUESTIONABLE",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "injury",
+  "id": "4572680",
+  "name": "Tucker Kraft",
+  "pos": "TE",
+  "teamId": 6,
+  "mine": false,
+  "starter": true,
+  "from": "OUT",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "news:2576925:2026-12-14T02:05:05Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "headline": "Fantasy football Week 14 inactives: Who's in and who's out?",
+  "when": "2026-12-14T02:05:05Z"
+ },
+ {
+  "key": "news:4360438:2026-12-14T02:05:05Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4360438",
+  "name": "Brandon Aiyuk",
+  "mine": true,
+  "headline": "Fantasy football Week 14 inactives: Who's in and who's out?",
+  "when": "2026-12-14T02:05:05Z"
+ },
+ {
+  "key": "news:4360635:2026-12-14T03:23:52Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4360635",
+  "name": "Chig Okonkwo",
+  "mine": true,
+  "headline": "Okonkwo caught three of six passes for 12 yards during the Commanders' 22-19 overtime win over the Texans on Sunday.",
+  "when": "2026-12-14T03:23:52Z"
+ },
+ {
+  "key": "news:4360698:2026-12-14T01:32:18Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4360698",
+  "name": "Joe Milton III",
+  "mine": true,
+  "headline": "Judging overreactions to NFL Week 14: Mahomes-Burrow rematch, Anthony Richardson",
+  "when": "2026-12-14T01:32:18Z"
+ },
+ {
+  "key": "news:4361370:2026-12-14T05:19:38Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4361370",
+  "name": "Chris Olave",
+  "mine": true,
+  "headline": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
+  "when": "2026-12-14T05:19:38Z"
+ },
+ {
+  "key": "news:4426388:2026-12-14T06:04:16Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4426388",
+  "name": "Jameson Williams",
+  "mine": true,
+  "headline": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
+  "when": "2026-12-14T06:04:16Z"
+ },
+ {
+  "key": "news:4429084:2026-12-14T05:19:38Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4429084",
+  "name": "Anthony Richardson Sr.",
+  "mine": true,
+  "headline": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
+  "when": "2026-12-14T05:19:38Z"
+ },
+ {
+  "key": "news:4429795:2026-12-14T02:05:05Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4429795",
+  "name": "Jahmyr Gibbs",
+  "mine": true,
+  "headline": "Fantasy football Week 14 inactives: Who's in and who's out?",
+  "when": "2026-12-14T02:05:05Z"
+ },
+ {
+  "key": "news:4431299:2026-12-14T01:23:26Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4431299",
+  "name": "Rome Odunze",
+  "mine": true,
+  "headline": "Odunze brought in four of six targets for 63 yards in the Bears' 29-23 win over the Dolphins on Sunday.",
+  "when": "2026-12-14T01:23:26Z"
+ },
+ {
+  "key": "news:4567048:2026-12-14T05:15:03Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4567048",
+  "name": "Kenneth Walker III",
+  "mine": true,
+  "headline": "Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop",
+  "when": "2026-12-14T05:15:03Z"
+ },
+ {
+  "key": "news:4608686:2026-12-14T02:00:58Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4608686",
+  "name": "Kyle Monangai",
+  "mine": true,
+  "headline": "Why Kyle Monangai is set up for a strong finish to the season",
+  "when": "2026-12-14T02:00:58Z"
+ },
+ {
+  "key": "news:4686728:2026-12-14T01:57:50Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4686728",
+  "name": "Gunnar Helm",
+  "mine": true,
+  "headline": "Helm caught eight of 10 targets for 63 yards during Sunday's 31-24 loss to the Lions.",
+  "when": "2026-12-14T01:57:50Z"
+ },
+ {
+  "key": "news:4701936:2026-12-14T05:00:57Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4701936",
+  "name": "Matthew Golden",
+  "mine": true,
+  "headline": "Golden caught four of six targets for 94 yards and two touchdowns in Sunday's 40-37 loss to the Bills.",
+  "when": "2026-12-14T05:00:57Z"
+ },
+ {
+  "key": "news:4702555:2026-12-14T05:19:38Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4702555",
+  "name": "Jonah Coleman",
+  "mine": true,
+  "headline": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
+  "when": "2026-12-14T05:19:38Z"
+ },
+ {
+  "key": "news:4710855:2026-12-14T01:58:35Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4710855",
+  "name": "Konata Mumpfield",
+  "mine": true,
+  "headline": "Mumpfield caught five of seven targets for 47 yards during the Rams' 27-12 loss to the 49ers on Sunday.",
+  "when": "2026-12-14T01:58:35Z"
+ },
+ {
+  "key": "news:4871023:2026-12-14T06:04:16Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "4871023",
+  "name": "Carnell Tate",
+  "mine": true,
+  "headline": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
+  "when": "2026-12-14T06:04:16Z"
+ },
+ {
+  "key": "news:5083315:2026-12-14T03:14:20Z",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "news",
+  "id": "5083315",
+  "name": "Kenyon Sadiq",
+  "mine": true,
+  "headline": "Sadiq brought in both of his targets for 24 yards during the Jets' 24-22 loss to the Broncos on Sunday.",
+  "when": "2026-12-14T03:14:20Z"
+ },
+ {
+  "key": "value:4432762:2026-12-14",
+  "at": "2026-12-14T06:33:25.366Z",
+  "type": "value",
+  "id": "4432762",
+  "name": "Shedeur Sanders",
+  "mine": true,
+  "pct1": 0.055,
+  "pct7": 0.194
  }
 ]
