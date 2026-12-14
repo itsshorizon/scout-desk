@@ -6152,5 +6152,18 @@
   "mine": true,
   "pct1": 0.055,
   "pct7": 0.194
+ },
+ {
+  "key": "inj:4572680:14:QUESTIONABLE>DOUBTFUL",
+  "at": "2026-12-14T14:33:16.933Z",
+  "type": "injury",
+  "id": "4572680",
+  "name": "Tucker Kraft",
+  "pos": "TE",
+  "teamId": 6,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "DOUBTFUL"
  }
 ]
