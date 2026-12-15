@@ -1,7 +1,7 @@
 {
- "at": "2026-12-14T14:33:16.933Z",
+ "at": "2026-12-15T10:44:19.427Z",
  "myTeamId": 1,
- "week": 14,
+ "week": 15,
  "slots": {
   "QB": 1,
   "RB": 2,
@@ -16,11 +16,11 @@
    "name": "Toe Guano",
    "abbrev": "POOP",
    "owner": "Austin Woodson",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "t": 0,
-   "pf": 1828,
-   "waiverRank": 6,
+   "pf": 1971,
+   "waiverRank": 10,
    "faabLeft": null
   },
   "2": {
@@ -29,10 +29,10 @@
    "abbrev": "DRAG",
    "owner": "Red Dragon",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "t": 0,
-   "pf": 1742,
-   "waiverRank": 9,
+   "pf": 1843,
+   "waiverRank": 8,
    "faabLeft": null
   },
   "3": {
@@ -40,11 +40,11 @@
    "name": "Tuten-finity and Beyond!",
    "abbrev": "Jess",
    "owner": "Jessica Woodson",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "t": 0,
-   "pf": 1604,
-   "waiverRank": 10,
+   "pf": 1757,
+   "waiverRank": 11,
    "faabLeft": null
   },
   "4": {
@@ -53,10 +53,10 @@
    "abbrev": "KATs",
    "owner": "Kyla Towles",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "t": 0,
-   "pf": 1582,
-   "waiverRank": 7,
+   "pf": 1679,
+   "waiverRank": 6,
    "faabLeft": null
   },
   "5": {
@@ -64,11 +64,11 @@
    "name": "Lion to Myself",
    "abbrev": "GRAM",
    "owner": "Brenda Hunter",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "t": 0,
-   "pf": 1612,
-   "waiverRank": 12,
+   "pf": 1775,
+   "waiverRank": 7,
    "faabLeft": null
   },
   "6": {
@@ -77,10 +77,10 @@
    "abbrev": "BALz",
    "owner": "Zack Woodson",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "t": 0,
-   "pf": 1400,
-   "waiverRank": 4,
+   "pf": 1492,
+   "waiverRank": 3,
    "faabLeft": null
   },
   "7": {
@@ -89,10 +89,10 @@
    "abbrev": "PHJM",
    "owner": "Brayden Woodson",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "t": 0,
-   "pf": 1738,
-   "waiverRank": 8,
+   "pf": 1875,
+   "waiverRank": 9,
    "faabLeft": null
   },
   "9": {
@@ -101,9 +101,9 @@
    "abbrev": "SLNR",
    "owner": "Logan Woodson, Logan Woodson",
    "w": 3,
-   "l": 10,
+   "l": 11,
    "t": 0,
-   "pf": 1268,
+   "pf": 1365,
    "waiverRank": 1,
    "faabLeft": null
   },
@@ -113,9 +113,9 @@
    "abbrev": "HUNT",
    "owner": "David Hunter",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "t": 0,
-   "pf": 1227,
+   "pf": 1285,
    "waiverRank": 2,
    "faabLeft": null
   },
@@ -124,10 +124,10 @@
    "name": "Spartan solutions",
    "abbrev": "CJP",
    "owner": "Charles Phipps",
-   "w": 6,
+   "w": 7,
    "l": 7,
    "t": 0,
-   "pf": 1801,
+   "pf": 1957,
    "waiverRank": 5,
    "faabLeft": null
   },
@@ -136,11 +136,11 @@
    "name": "The Dog Team",
    "abbrev": "TDT",
    "owner": "Cody Williams",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "t": 0,
-   "pf": 1794,
-   "waiverRank": 11,
+   "pf": 1935,
+   "waiverRank": 12,
    "faabLeft": null
   },
   "14": {
@@ -148,11 +148,11 @@
    "name": "Zachary's Honorable Team",
    "abbrev": "ZHT",
    "owner": "Zachary Perrin",
-   "w": 4,
+   "w": 5,
    "l": 9,
    "t": 0,
-   "pf": 1487,
-   "waiverRank": 3,
+   "pf": 1599,
+   "waiverRank": 4,
    "faabLeft": null
   }
  },
@@ -162,10 +162,10 @@
     "id": "4429795",
     "name": "Jahmyr Gibbs",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 8,
     "inj": "OUT",
-    "proj": 0
+    "proj": 22.7
    },
    {
     "id": "4567048",
@@ -174,7 +174,7 @@
     "slot": "RB",
     "pro": 12,
     "inj": "ACTIVE",
-    "proj": 22
+    "proj": 23
    },
    {
     "id": "4361370",
@@ -183,7 +183,7 @@
     "slot": "WR",
     "pro": 18,
     "inj": "ACTIVE",
-    "proj": 14
+    "proj": 14.5
    },
    {
     "id": "4871023",
@@ -192,16 +192,16 @@
     "slot": "WR",
     "pro": 10,
     "inj": "ACTIVE",
-    "proj": 15.1
+    "proj": 16.9
    },
    {
     "id": "4426388",
     "name": "Jameson Williams",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 8,
     "inj": "ACTIVE",
-    "proj": 14.6
+    "proj": 12.4
    },
    {
     "id": "4431299",
@@ -210,7 +210,7 @@
     "slot": "BE",
     "pro": 3,
     "inj": "ACTIVE",
-    "proj": 13.1
+    "proj": 12.5
    },
    {
     "id": "4880281",
@@ -219,7 +219,7 @@
     "slot": "BE",
     "pro": 18,
     "inj": "ACTIVE",
-    "proj": 7.8
+    "proj": 8.1
    },
    {
     "id": "4870795",
@@ -228,7 +228,7 @@
     "slot": "BE",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 7.8
+    "proj": 7.2
    },
    {
     "id": "5083315",
@@ -237,7 +237,7 @@
     "slot": "BE",
     "pro": 20,
     "inj": "ACTIVE",
-    "proj": 5.9
+    "proj": 5.5
    },
    {
     "id": "4702555",
@@ -246,7 +246,7 @@
     "slot": "RB",
     "pro": 7,
     "inj": "ACTIVE",
-    "proj": 16.5
+    "proj": 17.7
    },
    {
     "id": "4362619",
@@ -254,7 +254,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 30,
-    "inj": "ACTIVE",
+    "inj": "OUT",
     "proj": 0
    },
    {
@@ -264,7 +264,7 @@
     "slot": "BE",
     "pro": 29,
     "inj": "OUT",
-    "proj": 0
+    "proj": 8.3
    },
    {
     "id": "4360689",
@@ -282,7 +282,7 @@
     "slot": "BE",
     "pro": 3,
     "inj": "ACTIVE",
-    "proj": 17.5
+    "proj": 9.4
    },
    {
     "id": "4701936",
@@ -291,16 +291,16 @@
     "slot": "FLEX",
     "pro": 9,
     "inj": "ACTIVE",
-    "proj": 16.7
+    "proj": 17.9
    },
    {
     "id": "4569618",
     "name": "Garrett Wilson",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 20,
     "inj": "ACTIVE",
-    "proj": 13
+    "proj": 13.1
    },
    {
     "id": "4360635",
@@ -309,7 +309,7 @@
     "slot": "TE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 10.3
+    "proj": 11.2
    },
    {
     "id": "4360438",
@@ -318,7 +318,7 @@
     "slot": "BE",
     "pro": 0,
     "inj": "ACTIVE",
-    "proj": null
+    "proj": 5.2
    },
    {
     "id": "4710855",
@@ -327,7 +327,7 @@
     "slot": "BE",
     "pro": 14,
     "inj": "ACTIVE",
-    "proj": 9.2
+    "proj": 10.7
    },
    {
     "id": "4686728",
@@ -336,7 +336,7 @@
     "slot": "BE",
     "pro": 10,
     "inj": "ACTIVE",
-    "proj": 6.6
+    "proj": 7.8
    },
    {
     "id": "3122840",
@@ -351,19 +351,19 @@
     "id": "4429084",
     "name": "Anthony Richardson Sr.",
     "pos": "QB",
-    "slot": "BE",
+    "slot": "QB",
     "pro": 11,
     "inj": "ACTIVE",
-    "proj": 18.2
+    "proj": 22
    },
    {
     "id": "4360698",
     "name": "Joe Milton III",
     "pos": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 20.1
+    "proj": 12.6
    },
    {
     "id": "4432762",
@@ -372,16 +372,16 @@
     "slot": "BE",
     "pro": 5,
     "inj": "ACTIVE",
-    "proj": 19.4
+    "proj": 17.7
    },
    {
     "id": "4912274",
     "name": "Sione Vaki",
     "pos": "RB",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 8,
     "inj": "QUESTIONABLE",
-    "proj": 16.8
+    "proj": 2.5
    }
   ],
   "2": [
@@ -392,7 +392,7 @@
     "slot": "QB",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 22.2
+    "proj": 25.7
    },
    {
     "id": "4374302",
@@ -401,7 +401,7 @@
     "slot": "WR",
     "pro": 8,
     "inj": "ACTIVE",
-    "proj": 22.2
+    "proj": 17.8
    },
    {
     "id": "4361579",
@@ -410,7 +410,7 @@
     "slot": "BE",
     "pro": 6,
     "inj": "QUESTIONABLE",
-    "proj": 0
+    "proj": 15.3
    },
    {
     "id": "3040151",
@@ -419,7 +419,7 @@
     "slot": "TE",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 15.7
+    "proj": 16.5
    },
    {
     "id": "4569173",
@@ -428,7 +428,7 @@
     "slot": "RB",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 16.5
+    "proj": 13.4
    },
    {
     "id": "3046439",
@@ -437,7 +437,7 @@
     "slot": "FLEX",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 8.8
+    "proj": 8.7
    },
    {
     "id": "4683062",
@@ -446,7 +446,7 @@
     "slot": "WR",
     "pro": 12,
     "inj": "ACTIVE",
-    "proj": 6
+    "proj": 5.4
    },
    {
     "id": "4362249",
@@ -464,7 +464,7 @@
     "slot": "FLEX",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 13.8
+    "proj": 14.8
    },
    {
     "id": "4428557",
@@ -482,7 +482,7 @@
     "slot": "RB",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 9.2
+    "proj": 2.7
    },
    {
     "id": "3925357",
@@ -491,7 +491,7 @@
     "slot": "BE",
     "pro": 10,
     "inj": "ACTIVE",
-    "proj": 6.4
+    "proj": 3.8
    },
    {
     "id": "3912547",
@@ -500,7 +500,7 @@
     "slot": "BE",
     "pro": 26,
     "inj": "ACTIVE",
-    "proj": 15.7
+    "proj": 18.8
    },
    {
     "id": "4360939",
@@ -509,7 +509,7 @@
     "slot": "BE",
     "pro": 33,
     "inj": "OUT",
-    "proj": 0
+    "proj": 4.8
    },
    {
     "id": "4429501",
@@ -536,7 +536,7 @@
     "slot": "BE",
     "pro": 15,
     "inj": "OUT",
-    "proj": 0
+    "proj": 13.1
    },
    {
     "id": "4596602",
@@ -554,7 +554,7 @@
     "slot": "BE",
     "pro": 6,
     "inj": "OUT",
-    "proj": 0
+    "proj": 3
    },
    {
     "id": "4911851",
@@ -572,7 +572,7 @@
     "slot": "BE",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 2.2
+    "proj": 1.6
    },
    {
     "id": "4429205",
@@ -581,7 +581,7 @@
     "slot": "FLEX",
     "pro": 16,
     "inj": "ACTIVE",
-    "proj": 9.7
+    "proj": 9.2
    },
    {
     "id": "4038941",
@@ -590,7 +590,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 16.8
+    "proj": 17
    }
   ],
   "3": [
@@ -601,7 +601,7 @@
     "slot": "QB",
     "pro": 2,
     "inj": "ACTIVE",
-    "proj": 21.8
+    "proj": 22.4
    },
    {
     "id": "4258173",
@@ -610,7 +610,7 @@
     "slot": "WR",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 14.1
+    "proj": 12.4
    },
    {
     "id": "4882093",
@@ -618,8 +618,8 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 30,
-    "inj": "QUESTIONABLE",
-    "proj": 12.3
+    "inj": "ACTIVE",
+    "proj": 15.2
    },
    {
     "id": "16800",
@@ -637,7 +637,7 @@
     "slot": "TE",
     "pro": 5,
     "inj": "ACTIVE",
-    "proj": 13.3
+    "proj": 13.9
    },
    {
     "id": "4569987",
@@ -646,7 +646,7 @@
     "slot": "RB",
     "pro": 23,
     "inj": "ACTIVE",
-    "proj": 12.9
+    "proj": 14.5
    },
    {
     "id": "16737",
@@ -654,8 +654,8 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 25,
-    "inj": "ACTIVE",
-    "proj": 14.4
+    "inj": "QUESTIONABLE",
+    "proj": 14.6
    },
    {
     "id": "4429059",
@@ -664,7 +664,7 @@
     "slot": "FLEX",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 10.1
+    "proj": 9.3
    },
    {
     "id": "4373678",
@@ -673,7 +673,7 @@
     "slot": "FLEX",
     "pro": 2,
     "inj": "ACTIVE",
-    "proj": 10.2
+    "proj": 11.2
    },
    {
     "id": "4038441",
@@ -682,7 +682,7 @@
     "slot": "RB",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 10.2
+    "proj": 8.4
    },
    {
     "id": "4361411",
@@ -691,7 +691,7 @@
     "slot": "BE",
     "pro": 23,
     "inj": "ACTIVE",
-    "proj": 8.1
+    "proj": 8.7
    },
    {
     "id": "2977187",
@@ -700,7 +700,7 @@
     "slot": "BE",
     "pro": 26,
     "inj": "ACTIVE",
-    "proj": 5
+    "proj": 5.9
    },
    {
     "id": "4569603",
@@ -718,7 +718,7 @@
     "slot": "BE",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 7.9
+    "proj": 8.6
    },
    {
     "id": "2991662",
@@ -727,7 +727,7 @@
     "slot": "BE",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 8.8
+    "proj": 7.8
    },
    {
     "id": "4361529",
@@ -736,7 +736,7 @@
     "slot": "IR",
     "pro": 8,
     "inj": "ACTIVE",
-    "proj": 10.4
+    "proj": 1.9
    },
    {
     "id": "4360423",
@@ -763,7 +763,7 @@
     "slot": "BE",
     "pro": 27,
     "inj": "ACTIVE",
-    "proj": 1.3
+    "proj": 3.7
    },
    {
     "id": "4258595",
@@ -781,7 +781,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 21.5
+    "proj": 17
    },
    {
     "id": "3915416",
@@ -790,7 +790,7 @@
     "slot": "FLEX",
     "pro": 2,
     "inj": "ACTIVE",
-    "proj": 12.1
+    "proj": 12.6
    },
    {
     "id": "4427728",
@@ -808,7 +808,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "OUT",
-    "proj": 0
+    "proj": 3
    },
    {
     "id": "4686248",
@@ -817,7 +817,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "ACTIVE",
-    "proj": 4
+    "proj": 3.4
    }
   ],
   "4": [
@@ -828,7 +828,7 @@
     "slot": "FLEX",
     "pro": 11,
     "inj": "ACTIVE",
-    "proj": 17.1
+    "proj": 19.3
    },
    {
     "id": "4361307",
@@ -837,7 +837,7 @@
     "slot": "BE",
     "pro": 22,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 18.3
    },
    {
     "id": "4428331",
@@ -846,7 +846,7 @@
     "slot": "WR",
     "pro": 12,
     "inj": "ACTIVE",
-    "proj": 10.4
+    "proj": 9.6
    },
    {
     "id": "4596448",
@@ -855,7 +855,7 @@
     "slot": "RB",
     "pro": 27,
     "inj": "ACTIVE",
-    "proj": 20.3
+    "proj": 22.2
    },
    {
     "id": "3128429",
@@ -864,7 +864,7 @@
     "slot": "BE",
     "pro": 7,
     "inj": "ACTIVE",
-    "proj": 6.6
+    "proj": 8.1
    },
    {
     "id": "4241985",
@@ -873,7 +873,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "ACTIVE",
-    "proj": 3.4
+    "proj": 4.3
    },
    {
     "id": "4036133",
@@ -882,7 +882,7 @@
     "slot": "FLEX",
     "pro": 16,
     "inj": "ACTIVE",
-    "proj": 14.1
+    "proj": 14.4
    },
    {
     "id": "2577417",
@@ -891,7 +891,7 @@
     "slot": "BE",
     "pro": 6,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 19.3
    },
    {
     "id": "3116365",
@@ -900,7 +900,7 @@
     "slot": "TE",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 6.9
+    "proj": 5.7
    },
    {
     "id": "4032473",
@@ -909,7 +909,7 @@
     "slot": "BE",
     "pro": 26,
     "inj": "ACTIVE",
-    "proj": 6.3
+    "proj": 6.4
    },
    {
     "id": "4428718",
@@ -918,7 +918,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 8.3
+    "proj": 7.4
    },
    {
     "id": "4576297",
@@ -927,7 +927,7 @@
     "slot": "FLEX",
     "pro": 26,
     "inj": "ACTIVE",
-    "proj": 9.8
+    "proj": 9.5
    },
    {
     "id": "4367209",
@@ -936,7 +936,7 @@
     "slot": "BE",
     "pro": 15,
     "inj": "ACTIVE",
-    "proj": 8.7
+    "proj": 8.3
    },
    {
     "id": "4685261",
@@ -945,7 +945,7 @@
     "slot": "BE",
     "pro": 23,
     "inj": "ACTIVE",
-    "proj": 6
+    "proj": 6.8
    },
    {
     "id": "4429086",
@@ -954,7 +954,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 7.5
+    "proj": 7.3
    },
    {
     "id": "4808766",
@@ -963,7 +963,7 @@
     "slot": "BE",
     "pro": 20,
     "inj": "ACTIVE",
-    "proj": 7.7
+    "proj": 8.5
    },
    {
     "id": "4431280",
@@ -972,7 +972,7 @@
     "slot": "BE",
     "pro": 7,
     "inj": "ACTIVE",
-    "proj": 3.3
+    "proj": 1.7
    },
    {
     "id": "4686612",
@@ -981,7 +981,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "OUT",
-    "proj": 0
+    "proj": 7.3
    },
    {
     "id": "5123663",
@@ -990,7 +990,7 @@
     "slot": "BE",
     "pro": 8,
     "inj": "ACTIVE",
-    "proj": 5.8
+    "proj": 4.7
    },
    {
     "id": "4723820",
@@ -999,7 +999,7 @@
     "slot": "WR",
     "pro": 20,
     "inj": "ACTIVE",
-    "proj": 8
+    "proj": 8.7
    },
    {
     "id": "4698253",
@@ -1008,7 +1008,7 @@
     "slot": "RB",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 1.1
    },
    {
     "id": "4686658",
@@ -1017,7 +1017,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 7.3
+    "proj": 5.4
    },
    {
     "id": "4426339",
@@ -1037,7 +1037,7 @@
     "slot": "WR",
     "pro": 26,
     "inj": "ACTIVE",
-    "proj": 19.8
+    "proj": 21.2
    },
    {
     "id": "4685382",
@@ -1046,7 +1046,7 @@
     "slot": "RB",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 15.9
+    "proj": 11.4
    },
    {
     "id": "4360310",
@@ -1054,8 +1054,8 @@
     "pos": "QB",
     "slot": "BE",
     "pro": 30,
-    "inj": "ACTIVE",
-    "proj": 18.2
+    "inj": "QUESTIONABLE",
+    "proj": 20
    },
    {
     "id": "4035538",
@@ -1073,7 +1073,7 @@
     "slot": "BE",
     "pro": 21,
     "inj": "OUT",
-    "proj": 0
+    "proj": 8.8
    },
    {
     "id": "4430539",
@@ -1082,7 +1082,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "ACTIVE",
-    "proj": 9.6
+    "proj": 9.2
    },
    {
     "id": "4832800",
@@ -1091,7 +1091,7 @@
     "slot": "FLEX",
     "pro": 5,
     "inj": "QUESTIONABLE",
-    "proj": 11.2
+    "proj": 10.8
    },
    {
     "id": "4429023",
@@ -1099,7 +1099,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 9,
-    "inj": "OUT",
+    "inj": "ACTIVE",
     "proj": 0
    },
    {
@@ -1109,7 +1109,7 @@
     "slot": "FLEX",
     "pro": 16,
     "inj": "ACTIVE",
-    "proj": 10.7
+    "proj": 10.3
    },
    {
     "id": "4869645",
@@ -1118,7 +1118,7 @@
     "slot": "FLEX",
     "pro": 15,
     "inj": "QUESTIONABLE",
-    "proj": 10.3
+    "proj": 10.6
    },
    {
     "id": "4685720",
@@ -1127,7 +1127,7 @@
     "slot": "QB",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 21.4
+    "proj": 20.3
    },
    {
     "id": "4242557",
@@ -1136,7 +1136,7 @@
     "slot": "TE",
     "pro": 14,
     "inj": "ACTIVE",
-    "proj": 9.1
+    "proj": 9.8
    },
    {
     "id": "4686468",
@@ -1145,7 +1145,7 @@
     "slot": "BE",
     "pro": 11,
     "inj": "OUT",
-    "proj": 0
+    "proj": 3.9
    },
    {
     "id": "5220680",
@@ -1163,7 +1163,7 @@
     "slot": "BE",
     "pro": 26,
     "inj": "ACTIVE",
-    "proj": 8
+    "proj": 7.6
    },
    {
     "id": "4040655",
@@ -1172,7 +1172,7 @@
     "slot": "BE",
     "pro": 19,
     "inj": "QUESTIONABLE",
-    "proj": 5.5
+    "proj": 5.7
    },
    {
     "id": "4715355",
@@ -1181,7 +1181,7 @@
     "slot": "BE",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 8.5
+    "proj": 7.4
    },
    {
     "id": "4362238",
@@ -1190,7 +1190,7 @@
     "slot": "RB",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 12.4
+    "proj": 15.3
    },
    {
     "id": "4262921",
@@ -1199,7 +1199,7 @@
     "slot": "WR",
     "pro": 16,
     "inj": "ACTIVE",
-    "proj": 19.8
+    "proj": 20.4
    },
    {
     "id": "4040761",
@@ -1208,7 +1208,7 @@
     "slot": "BE",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 2.4
+    "proj": 0
    },
    {
     "id": "4569682",
@@ -1217,7 +1217,7 @@
     "slot": "BE",
     "pro": 18,
     "inj": "ACTIVE",
-    "proj": 7
+    "proj": 5
    },
    {
     "id": "4683243",
@@ -1226,7 +1226,7 @@
     "slot": "BE",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 7.7
+    "proj": 4.1
    },
    {
     "id": "4883647",
@@ -1235,7 +1235,7 @@
     "slot": "BE",
     "pro": 10,
     "inj": "ACTIVE",
-    "proj": 8.4
+    "proj": 7.5
    }
   ],
   "6": [
@@ -1255,7 +1255,7 @@
     "slot": "TE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 18.4
+    "proj": 15.8
    },
    {
     "id": "4047646",
@@ -1273,7 +1273,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "OUT",
-    "proj": 0
+    "proj": 15.1
    },
    {
     "id": "4360761",
@@ -1291,7 +1291,7 @@
     "slot": "RB",
     "pro": 9,
     "inj": "ACTIVE",
-    "proj": 15.6
+    "proj": 17.8
    },
    {
     "id": "4568490",
@@ -1300,7 +1300,7 @@
     "slot": "FLEX",
     "pro": 7,
     "inj": "ACTIVE",
-    "proj": 11
+    "proj": 12
    },
    {
     "id": "4371733",
@@ -1318,7 +1318,7 @@
     "slot": "RB",
     "pro": 26,
     "inj": "ACTIVE",
-    "proj": 17.5
+    "proj": 19.8
    },
    {
     "id": "15818",
@@ -1327,7 +1327,7 @@
     "slot": "WR",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 8.4
+    "proj": 7.7
    },
    {
     "id": "4595342",
@@ -1336,7 +1336,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 2.3
+    "proj": 2.5
    },
    {
     "id": "4428850",
@@ -1354,7 +1354,7 @@
     "slot": "BE",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 8.3
+    "proj": 7.4
    },
    {
     "id": "4362921",
@@ -1372,7 +1372,7 @@
     "slot": "QB",
     "pro": 16,
     "inj": "ACTIVE",
-    "proj": 19.2
+    "proj": 17.4
    },
    {
     "id": "3045147",
@@ -1399,7 +1399,7 @@
     "slot": "BE",
     "pro": 20,
     "inj": "ACTIVE",
-    "proj": 9.1
+    "proj": 10.8
    },
    {
     "id": "4430968",
@@ -1408,7 +1408,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "OUT",
-    "proj": 0
+    "proj": 4.6
    },
    {
     "id": "3051876",
@@ -1417,7 +1417,7 @@
     "slot": "BE",
     "pro": 7,
     "inj": "ACTIVE",
-    "proj": 6.3
+    "proj": 5.9
    },
    {
     "id": "4597500",
@@ -1426,7 +1426,7 @@
     "slot": "WR",
     "pro": 20,
     "inj": "ACTIVE",
-    "proj": 9.8
+    "proj": 9.9
    },
    {
     "id": "4572680",
@@ -1434,8 +1434,8 @@
     "pos": "TE",
     "slot": "FLEX",
     "pro": 9,
-    "inj": "DOUBTFUL",
-    "proj": 9.4
+    "inj": "OUT",
+    "proj": 0
    },
    {
     "id": "4688813",
@@ -1444,7 +1444,7 @@
     "slot": "FLEX",
     "pro": 12,
     "inj": "ACTIVE",
-    "proj": 10.9
+    "proj": 9.8
    },
    {
     "id": "3052587",
@@ -1453,7 +1453,7 @@
     "slot": "BE",
     "pro": 27,
     "inj": "ACTIVE",
-    "proj": 17.3
+    "proj": 20.9
    },
    {
     "id": "4879194",
@@ -1462,7 +1462,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "ACTIVE",
-    "proj": 9.5
+    "proj": 5.7
    }
   ],
   "7": [
@@ -1473,7 +1473,7 @@
     "slot": "WR",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 20.4
+    "proj": 21.4
    },
    {
     "id": "4379399",
@@ -1482,16 +1482,16 @@
     "slot": "RB",
     "pro": 2,
     "inj": "ACTIVE",
-    "proj": 17.5
+    "proj": 16.9
    },
    {
     "id": "4685278",
     "name": "Luther Burden III",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "FLEX",
     "pro": 3,
     "inj": "ACTIVE",
-    "proj": 12.8
+    "proj": 12.1
    },
    {
     "id": "4426338",
@@ -1500,7 +1500,7 @@
     "slot": "BE",
     "pro": 7,
     "inj": "ACTIVE",
-    "proj": 20.1
+    "proj": 21.9
    },
    {
     "id": "4242355",
@@ -1509,7 +1509,7 @@
     "slot": "BE",
     "pro": 6,
     "inj": "OUT",
-    "proj": 0
+    "proj": 5.6
    },
    {
     "id": "4429025",
@@ -1518,7 +1518,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 8
+    "proj": 8.3
    },
    {
     "id": "4035687",
@@ -1527,7 +1527,7 @@
     "slot": "BE",
     "pro": 23,
     "inj": "ACTIVE",
-    "proj": 4.5
+    "proj": 5.1
    },
    {
     "id": "3139477",
@@ -1536,7 +1536,7 @@
     "slot": "QB",
     "pro": 12,
     "inj": "QUESTIONABLE",
-    "proj": 20.5
+    "proj": 22.5
    },
    {
     "id": "4241416",
@@ -1545,16 +1545,16 @@
     "slot": "RB",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 22.6
+    "proj": 21.9
    },
    {
     "id": "4360569",
     "name": "Jordan Mason",
     "pos": "RB",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 16,
     "inj": "ACTIVE",
-    "proj": 10.2
+    "proj": 8.9
    },
    {
     "id": "4430834",
@@ -1563,16 +1563,16 @@
     "slot": "BE",
     "pro": 27,
     "inj": "ACTIVE",
-    "proj": 6.9
+    "proj": 3.7
    },
    {
     "id": "4373626",
     "name": "Tyler Allgeier",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 22,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 9.7
    },
    {
     "id": "4586312",
@@ -1587,10 +1587,10 @@
     "id": "4682648",
     "name": "Malachi Fields",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 9.5
+    "proj": 8.3
    },
    {
     "id": "4686422",
@@ -1599,7 +1599,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 9.1
+    "proj": 8.3
    },
    {
     "id": "5083754",
@@ -1608,7 +1608,7 @@
     "slot": "BE",
     "pro": 6,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 7.5
    },
    {
     "id": "4259147",
@@ -1623,19 +1623,19 @@
     "id": "4831959",
     "name": "Eli Raridon",
     "pos": "TE",
-    "slot": "TE",
+    "slot": "BE",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 8
+    "proj": 7
    },
    {
     "id": "3929645",
     "name": "Juwan Johnson",
     "pos": "TE",
-    "slot": "BE",
+    "slot": "TE",
     "pro": 18,
     "inj": "ACTIVE",
-    "proj": 5.5
+    "proj": 7.9
    },
    {
     "id": "4890973",
@@ -1644,7 +1644,7 @@
     "slot": "FLEX",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 16.5
+    "proj": 15.3
    },
    {
     "id": "4432710",
@@ -1659,10 +1659,10 @@
     "id": "4241389",
     "name": "CeeDee Lamb",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "pro": 6,
     "inj": "QUESTIONABLE",
-    "proj": 0
+    "proj": 20.3
    },
    {
     "id": "3051889",
@@ -1671,7 +1671,7 @@
     "slot": "BE",
     "pro": 11,
     "inj": "ACTIVE",
-    "proj": 6.4
+    "proj": 7.8
    },
    {
     "id": "3123076",
@@ -1679,8 +1679,8 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 24,
-    "inj": "ACTIVE",
-    "proj": 7
+    "inj": "QUESTIONABLE",
+    "proj": 7.1
    },
    {
     "id": "4240391",
@@ -1689,7 +1689,7 @@
     "slot": "BE",
     "pro": 17,
     "inj": "QUESTIONABLE",
-    "proj": 16.8
+    "proj": 13.5
    }
   ],
   "9": [
@@ -1697,10 +1697,10 @@
     "id": "4595348",
     "name": "Malik Nabers",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "WR",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 13.8
+    "proj": 13.6
    },
    {
     "id": "4723086",
@@ -1715,10 +1715,10 @@
     "id": "4567750",
     "name": "Emeka Egbuka",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "WR",
     "pro": 27,
     "inj": "ACTIVE",
-    "proj": 11.6
+    "proj": 12
    },
    {
     "id": "4685512",
@@ -1733,10 +1733,10 @@
     "id": "4431611",
     "name": "Caleb Williams",
     "pos": "QB",
-    "slot": "BE",
+    "slot": "QB",
     "pro": 3,
     "inj": "ACTIVE",
-    "proj": 22.3
+    "proj": 18.7
    },
    {
     "id": "4360078",
@@ -1763,16 +1763,16 @@
     "slot": "RB",
     "pro": 14,
     "inj": "ACTIVE",
-    "proj": 17.2
+    "proj": 19.6
    },
    {
     "id": "4361432",
     "name": "Romeo Doubs",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 9.3
+    "proj": 9.4
    },
    {
     "id": "4429013",
@@ -1781,16 +1781,16 @@
     "slot": "BE",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 3.5
+    "proj": 1.3
    },
    {
     "id": "4832955",
     "name": "Emmett Johnson",
     "pos": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "pro": 12,
     "inj": "ACTIVE",
-    "proj": 6.6
+    "proj": 6.2
    },
    {
     "id": "4600981",
@@ -1799,16 +1799,16 @@
     "slot": "FLEX",
     "pro": 7,
     "inj": "ACTIVE",
-    "proj": 9.8
+    "proj": 11.6
    },
    {
     "id": "4431574",
     "name": "Eli Stowers",
     "pos": "TE",
-    "slot": "TE",
+    "slot": "BE",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 6.5
+    "proj": 1.6
    },
    {
     "id": "3116406",
@@ -1823,10 +1823,10 @@
     "id": "4870808",
     "name": "Jeremiyah Love",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "pro": 22,
     "inj": "INJURY_RESERVE",
-    "proj": 0
+    "proj": 11
    },
    {
     "id": "4689114",
@@ -1844,16 +1844,16 @@
     "slot": "BE",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 4
+    "proj": 2.5
    },
    {
     "id": "4432708",
     "name": "Marvin Harrison Jr.",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "FLEX",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 9.5
+    "proj": 9.1
    },
    {
     "id": "4603186",
@@ -1862,16 +1862,16 @@
     "slot": "BE",
     "pro": 13,
     "inj": "QUESTIONABLE",
-    "proj": 4.9
+    "proj": 3.5
    },
    {
     "id": "4688380",
     "name": "Cam Ward",
     "pos": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "pro": 10,
     "inj": "ACTIVE",
-    "proj": 18.9
+    "proj": 21.2
    },
    {
     "id": "4912218",
@@ -1880,16 +1880,16 @@
     "slot": "BE",
     "pro": 12,
     "inj": "ACTIVE",
-    "proj": 4.6
+    "proj": 6
    },
    {
     "id": "4870847",
     "name": "Ja'Kobi Lane",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 6.7
+    "proj": 3
    },
    {
     "id": "4368003",
@@ -1898,7 +1898,7 @@
     "slot": "BE",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 5.2
+    "proj": 3.1
    },
    {
     "id": "4567156",
@@ -1907,16 +1907,16 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 7.2
+    "proj": 6.5
    },
    {
     "id": "2573401",
     "name": "Tyler Higbee",
     "pos": "TE",
-    "slot": "BE",
+    "slot": "TE",
     "pro": 14,
     "inj": "ACTIVE",
-    "proj": 8.4
+    "proj": 9.9
    }
   ],
   "10": [
@@ -1927,7 +1927,7 @@
     "slot": "RB",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 13.3
+    "proj": 8.6
    },
    {
     "id": "4429160",
@@ -1954,7 +1954,7 @@
     "slot": "RB",
     "pro": 14,
     "inj": "ACTIVE",
-    "proj": 12.2
+    "proj": 14.4
    },
    {
     "id": "4372016",
@@ -1963,7 +1963,7 @@
     "slot": "WR",
     "pro": 7,
     "inj": "ACTIVE",
-    "proj": 9.6
+    "proj": 9.1
    },
    {
     "id": "4360248",
@@ -1972,7 +1972,7 @@
     "slot": "FLEX",
     "pro": 1,
     "inj": "ACTIVE",
-    "proj": 8.7
+    "proj": 9.7
    },
    {
     "id": "4248528",
@@ -1981,7 +1981,7 @@
     "slot": "BE",
     "pro": 9,
     "inj": "ACTIVE",
-    "proj": 14.3
+    "proj": 16.5
    },
    {
     "id": "4038815",
@@ -1989,8 +1989,8 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 23,
-    "inj": "QUESTIONABLE",
-    "proj": 7.1
+    "inj": "ACTIVE",
+    "proj": 8
    },
    {
     "id": "3116165",
@@ -1999,7 +1999,7 @@
     "slot": "WR",
     "pro": 27,
     "inj": "OUT",
-    "proj": 0
+    "proj": 8.5
    },
    {
     "id": "3917792",
@@ -2017,7 +2017,7 @@
     "slot": "FLEX",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 6.5
+    "proj": 7.4
    },
    {
     "id": "4569559",
@@ -2026,7 +2026,7 @@
     "slot": "FLEX",
     "pro": 18,
     "inj": "ACTIVE",
-    "proj": 8.5
+    "proj": 7.7
    },
    {
     "id": "4361409",
@@ -2035,7 +2035,7 @@
     "slot": "BE",
     "pro": 1,
     "inj": "ACTIVE",
-    "proj": 6.9
+    "proj": 7.1
    },
    {
     "id": "4430802",
@@ -2044,7 +2044,7 @@
     "slot": "TE",
     "pro": 23,
     "inj": "ACTIVE",
-    "proj": 5.3
+    "proj": 5.7
    },
    {
     "id": "4429835",
@@ -2062,7 +2062,7 @@
     "slot": "BE",
     "pro": 15,
     "inj": "ACTIVE",
-    "proj": 6
+    "proj": 6.1
    },
    {
     "id": "3895856",
@@ -2080,7 +2080,7 @@
     "slot": "BE",
     "pro": 9,
     "inj": "ACTIVE",
-    "proj": 5
+    "proj": 7.9
    },
    {
     "id": "4431466",
@@ -2089,7 +2089,7 @@
     "slot": "BE",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 1.9
+    "proj": 0.8
    },
    {
     "id": "4569587",
@@ -2116,7 +2116,7 @@
     "slot": "QB",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 14.4
+    "proj": 16.1
    },
    {
     "id": "3930066",
@@ -2125,7 +2125,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 5.8
+    "proj": 1.4
    },
    {
     "id": "4241263",
@@ -2134,7 +2134,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 2.8
+    "proj": 3.5
    },
    {
     "id": "4569371",
@@ -2143,7 +2143,7 @@
     "slot": "BE",
     "pro": 20,
     "inj": "ACTIVE",
-    "proj": 1
+    "proj": 0.6
    }
   ],
   "12": [
@@ -2154,7 +2154,7 @@
     "slot": "RB",
     "pro": 1,
     "inj": "ACTIVE",
-    "proj": 18
+    "proj": 19.2
    },
    {
     "id": "3117251",
@@ -2163,7 +2163,7 @@
     "slot": "RB",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 18.7
+    "proj": 21.8
    },
    {
     "id": "4426502",
@@ -2172,7 +2172,7 @@
     "slot": "WR",
     "pro": 1,
     "inj": "ACTIVE",
-    "proj": 13.5
+    "proj": 15.4
    },
    {
     "id": "4685472",
@@ -2181,7 +2181,7 @@
     "slot": "WR",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 14.9
+    "proj": 14.6
    },
    {
     "id": "3121422",
@@ -2199,7 +2199,7 @@
     "slot": "FLEX",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 14
+    "proj": 13.9
    },
    {
     "id": "4361741",
@@ -2208,7 +2208,7 @@
     "slot": "QB",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 23.8
+    "proj": 28.7
    },
    {
     "id": "4432773",
@@ -2217,7 +2217,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "ACTIVE",
-    "proj": 5.9
+    "proj": 3.8
    },
    {
     "id": "4575131",
@@ -2226,7 +2226,7 @@
     "slot": "FLEX",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 10.3
+    "proj": 13.3
    },
    {
     "id": "4385690",
@@ -2235,7 +2235,7 @@
     "slot": "TE",
     "pro": 2,
     "inj": "ACTIVE",
-    "proj": 9
+    "proj": 9.1
    },
    {
     "id": "4870653",
@@ -2244,7 +2244,7 @@
     "slot": "BE",
     "pro": 5,
     "inj": "ACTIVE",
-    "proj": 12
+    "proj": 11.8
    },
    {
     "id": "3046779",
@@ -2253,7 +2253,7 @@
     "slot": "BE",
     "pro": 8,
     "inj": "ACTIVE",
-    "proj": 27.3
+    "proj": 18.4
    },
    {
     "id": "4695883",
@@ -2262,7 +2262,7 @@
     "slot": "FLEX",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 11.2
+    "proj": 12.7
    },
    {
     "id": "4696044",
@@ -2271,7 +2271,7 @@
     "slot": "BE",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 5.3
+    "proj": 6.1
    },
    {
     "id": "4869961",
@@ -2280,7 +2280,7 @@
     "slot": "BE",
     "pro": 15,
     "inj": "ACTIVE",
-    "proj": 6
+    "proj": 6.8
    },
    {
     "id": "5081432",
@@ -2298,7 +2298,7 @@
     "slot": "BE",
     "pro": 27,
     "inj": "ACTIVE",
-    "proj": 9.1
+    "proj": 10.6
    },
    {
     "id": "4635008",
@@ -2307,7 +2307,7 @@
     "slot": "BE",
     "pro": 2,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 4.1
    },
    {
     "id": "4686472",
@@ -2316,7 +2316,7 @@
     "slot": "BE",
     "pro": 7,
     "inj": "ACTIVE",
-    "proj": 2.9
+    "proj": 2.5
    },
    {
     "id": "4048228",
@@ -2325,7 +2325,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 0.6
+    "proj": 1.3
    },
    {
     "id": "5091739",
@@ -2342,8 +2342,8 @@
     "pos": "WR",
     "slot": "IR",
     "pro": 28,
-    "inj": "QUESTIONABLE",
-    "proj": 6.9
+    "inj": "OUT",
+    "proj": 5.7
    },
    {
     "id": "4429676",
@@ -2360,7 +2360,7 @@
     "pos": "QB",
     "slot": "BE",
     "pro": 25,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 0
    }
   ],
@@ -2381,7 +2381,7 @@
     "slot": "FLEX",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 16.5
+    "proj": 12.5
    },
    {
     "id": "4431459",
@@ -2390,7 +2390,7 @@
     "slot": "BE",
     "pro": 11,
     "inj": "ACTIVE",
-    "proj": 10.7
+    "proj": 12.3
    },
    {
     "id": "4239996",
@@ -2399,7 +2399,7 @@
     "slot": "FLEX",
     "pro": 18,
     "inj": "ACTIVE",
-    "proj": 12.3
+    "proj": 12.4
    },
    {
     "id": "4239993",
@@ -2408,7 +2408,7 @@
     "slot": "WR",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 13.3
+    "proj": 14.9
    },
    {
     "id": "4259545",
@@ -2417,7 +2417,7 @@
     "slot": "BE",
     "pro": 3,
     "inj": "OUT",
-    "proj": 0
+    "proj": 13.9
    },
    {
     "id": "4047650",
@@ -2426,7 +2426,7 @@
     "slot": "BE",
     "pro": 23,
     "inj": "ACTIVE",
-    "proj": 9.9
+    "proj": 11.2
    },
    {
     "id": "3916148",
@@ -2435,7 +2435,7 @@
     "slot": "RB",
     "pro": 10,
     "inj": "ACTIVE",
-    "proj": 17
+    "proj": 20.2
    },
    {
     "id": "15847",
@@ -2444,7 +2444,7 @@
     "slot": "TE",
     "pro": 12,
     "inj": "ACTIVE",
-    "proj": 13
+    "proj": 13.7
    },
    {
     "id": "3126486",
@@ -2452,8 +2452,8 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 25,
-    "inj": "ACTIVE",
-    "proj": 12.3
+    "inj": "QUESTIONABLE",
+    "proj": 14.6
    },
    {
     "id": "4036378",
@@ -2462,7 +2462,7 @@
     "slot": "QB",
     "pro": 9,
     "inj": "ACTIVE",
-    "proj": 19.1
+    "proj": 24.9
    },
    {
     "id": "4241474",
@@ -2480,7 +2480,7 @@
     "slot": "BE",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 7.8
+    "proj": 8.1
    },
    {
     "id": "3930086",
@@ -2498,7 +2498,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 8.7
+    "proj": 6.4
    },
    {
     "id": "4427366",
@@ -2507,7 +2507,7 @@
     "slot": "FLEX",
     "pro": 20,
     "inj": "ACTIVE",
-    "proj": 12.6
+    "proj": 13.6
    },
    {
     "id": "4241478",
@@ -2516,7 +2516,7 @@
     "slot": "WR",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 17.9
+    "proj": 14.2
    },
    {
     "id": "4372780",
@@ -2525,7 +2525,7 @@
     "slot": "BE",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 8.8
+    "proj": 7.7
    },
    {
     "id": "15864",
@@ -2534,7 +2534,7 @@
     "slot": "BE",
     "pro": 20,
     "inj": "ACTIVE",
-    "proj": 16.4
+    "proj": 20.2
    },
    {
     "id": "3068267",
@@ -2543,7 +2543,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 7.5
+    "proj": 7.7
    },
    {
     "id": "3043116",
@@ -2552,7 +2552,7 @@
     "slot": "BE",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 0.7
    },
    {
     "id": "4431268",
@@ -2570,7 +2570,7 @@
     "slot": "BE",
     "pro": 5,
     "inj": "ACTIVE",
-    "proj": 6.1
+    "proj": 5.3
    },
    {
     "id": "4682745",
@@ -2579,7 +2579,7 @@
     "slot": "RB",
     "pro": 15,
     "inj": "ACTIVE",
-    "proj": 11.9
+    "proj": 4
    }
   ],
   "14": [
@@ -2599,7 +2599,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 20.1
+    "proj": 21.4
    },
    {
     "id": "4696981",
@@ -2608,7 +2608,7 @@
     "slot": "RB",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 8.5
+    "proj": 9.9
    },
    {
     "id": "4426354",
@@ -2617,7 +2617,7 @@
     "slot": "BE",
     "pro": 6,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 13.9
    },
    {
     "id": "12483",
@@ -2626,7 +2626,7 @@
     "slot": "BE",
     "pro": 14,
     "inj": "ACTIVE",
-    "proj": 15.3
+    "proj": 19.1
    },
    {
     "id": "4430027",
@@ -2635,7 +2635,7 @@
     "slot": "TE",
     "pro": 8,
     "inj": "ACTIVE",
-    "proj": 14.4
+    "proj": 11.5
    },
    {
     "id": "4678008",
@@ -2644,7 +2644,7 @@
     "slot": "RB",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 5.4
+    "proj": 5.7
    },
    {
     "id": "2976212",
@@ -2653,7 +2653,7 @@
     "slot": "WR",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 10.5
+    "proj": 11
    },
    {
     "id": "3916433",
@@ -2662,7 +2662,7 @@
     "slot": "FLEX",
     "pro": 30,
     "inj": "ACTIVE",
-    "proj": 12.5
+    "proj": 10
    },
    {
     "id": "4697815",
@@ -2671,7 +2671,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 2.2
+    "proj": 3.5
    },
    {
     "id": "4570037",
@@ -2689,7 +2689,7 @@
     "slot": "QB",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 23
+    "proj": 18.9
    },
    {
     "id": "5081397",
@@ -2698,7 +2698,7 @@
     "slot": "FLEX",
     "pro": 5,
     "inj": "ACTIVE",
-    "proj": 13.4
+    "proj": 8.6
    },
    {
     "id": "4382466",
@@ -2707,7 +2707,7 @@
     "slot": "WR",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 5.5
+    "proj": 4.3
    },
    {
     "id": "3915411",
@@ -2716,7 +2716,7 @@
     "slot": "BE",
     "pro": 2,
     "inj": "ACTIVE",
-    "proj": 6
+    "proj": 5.8
    },
    {
     "id": "4431588",
@@ -2725,7 +2725,7 @@
     "slot": "BE",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 2.7
+    "proj": 0
    },
    {
     "id": "4695404",
@@ -2734,7 +2734,7 @@
     "slot": "BE",
     "pro": 20,
     "inj": "ACTIVE",
-    "proj": 0.1
+    "proj": 0
    },
    {
     "id": "4362478",
@@ -2743,7 +2743,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 2.3
+    "proj": 0
    },
    {
     "id": "4597703",
@@ -2752,7 +2752,7 @@
     "slot": "BE",
     "pro": 26,
     "inj": "ACTIVE",
-    "proj": 2.6
+    "proj": 0.9
    },
    {
     "id": "3116385",
@@ -2770,7 +2770,7 @@
     "slot": "FLEX",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 11.9
+    "proj": 13.3
    },
    {
     "id": "4685702",
@@ -2779,7 +2779,7 @@
     "slot": "BE",
     "pro": 5,
     "inj": "OUT",
-    "proj": 0
+    "proj": 13.4
    },
    {
     "id": "4876132",
@@ -2788,276 +2788,288 @@
     "slot": "BE",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 2.9
+    "proj": 3.7
    }
   ]
  },
  "matchups": [
   {
    "home": 7,
-   "away": 1
+   "away": 2
   },
   {
-   "home": 6,
+   "home": 1,
    "away": 5
   },
   {
-   "home": 10,
+   "home": 4,
    "away": 12
   },
   {
    "home": 14,
-   "away": 4
+   "away": 6
   },
   {
-   "home": 9,
-   "away": 13
-  },
-  {
-   "home": 3,
-   "away": 2
+   "home": 10,
+   "away": 9
   }
  ],
  "games": {
   "1": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
    "abbr": "ATL",
-   "opp": "CLE",
-   "home": false,
-   "implied": null
-  },
-  "2": {
-   "date": "2026-12-14T01:20Z",
-   "state": "post",
-   "abbr": "BUF",
-   "opp": "GB",
-   "home": false,
-   "implied": null
-  },
-  "3": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "CHI",
-   "opp": "MIA",
-   "home": false,
-   "implied": null
-  },
-  "4": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "CIN",
-   "opp": "KC",
-   "home": true,
-   "implied": null
-  },
-  "5": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "CLE",
-   "opp": "ATL",
-   "home": true,
-   "implied": null
-  },
-  "7": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "DEN",
-   "opp": "NYJ",
-   "home": false,
-   "implied": null
-  },
-  "8": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "DET",
-   "opp": "TEN",
-   "home": true,
-   "implied": null
-  },
-  "9": {
-   "date": "2026-12-14T01:20Z",
-   "state": "post",
-   "abbr": "GB",
-   "opp": "BUF",
-   "home": true,
-   "implied": null
-  },
-  "10": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "TEN",
-   "opp": "DET",
-   "home": false,
-   "implied": null
-  },
-  "11": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "IND",
-   "opp": "PHI",
-   "home": false,
-   "implied": null
-  },
-  "12": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "KC",
-   "opp": "CIN",
-   "home": false,
-   "implied": null
-  },
-  "13": {
-   "date": "2026-12-13T21:05Z",
-   "state": "post",
-   "abbr": "LV",
-   "opp": "LAC",
-   "home": true,
-   "implied": null
-  },
-  "14": {
-   "date": "2026-12-13T21:25Z",
-   "state": "post",
-   "abbr": "LAR",
-   "opp": "SF",
-   "home": false,
-   "implied": null
-  },
-  "15": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "MIA",
-   "opp": "CHI",
-   "home": true,
-   "implied": null
-  },
-  "16": {
-   "date": "2026-12-11T01:15Z",
-   "state": "post",
-   "abbr": "MIN",
-   "opp": "NE",
-   "home": false,
-   "implied": null
-  },
-  "17": {
-   "date": "2026-12-11T01:15Z",
-   "state": "post",
-   "abbr": "NE",
-   "opp": "MIN",
-   "home": true,
-   "implied": null
-  },
-  "18": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "NO",
-   "opp": "CAR",
-   "home": false,
-   "implied": null
-  },
-  "19": {
-   "date": "2026-12-13T21:25Z",
-   "state": "post",
-   "abbr": "NYG",
-   "opp": "SEA",
-   "home": false,
-   "implied": null
-  },
-  "20": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "NYJ",
-   "opp": "DEN",
-   "home": true,
-   "implied": null
-  },
-  "21": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "PHI",
-   "opp": "IND",
-   "home": true,
-   "implied": null
-  },
-  "23": {
-   "date": "2026-12-15T01:15Z",
-   "state": "pre",
-   "abbr": "PIT",
-   "opp": "JAX",
-   "home": false,
-   "implied": 15.8
-  },
-  "24": {
-   "date": "2026-12-13T21:05Z",
-   "state": "post",
-   "abbr": "LAC",
-   "opp": "LV",
-   "home": false,
-   "implied": null
-  },
-  "25": {
-   "date": "2026-12-13T21:25Z",
-   "state": "post",
-   "abbr": "SF",
-   "opp": "LAR",
-   "home": true,
-   "implied": null
-  },
-  "26": {
-   "date": "2026-12-13T21:25Z",
-   "state": "post",
-   "abbr": "SEA",
-   "opp": "NYG",
-   "home": true,
-   "implied": null
-  },
-  "27": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "TB",
-   "opp": "BAL",
-   "home": false,
-   "implied": null
-  },
-  "28": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "WSH",
-   "opp": "HOU",
-   "home": true,
-   "implied": null
-  },
-  "29": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "CAR",
-   "opp": "NO",
-   "home": true,
-   "implied": null
-  },
-  "30": {
-   "date": "2026-12-15T01:15Z",
-   "state": "pre",
-   "abbr": "JAX",
-   "opp": "PIT",
-   "home": true,
-   "implied": 21.8
-  },
-  "33": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "BAL",
-   "opp": "TB",
-   "home": true,
-   "implied": null
-  },
-  "34": {
-   "date": "2026-12-13T18:00Z",
-   "state": "post",
-   "abbr": "HOU",
    "opp": "WSH",
    "home": false,
-   "implied": null
+   "implied": 18
+  },
+  "2": {
+   "date": "2026-12-20T01:20Z",
+   "state": "pre",
+   "abbr": "BUF",
+   "opp": "CHI",
+   "home": true,
+   "implied": 29.5
+  },
+  "3": {
+   "date": "2026-12-20T01:20Z",
+   "state": "pre",
+   "abbr": "CHI",
+   "opp": "BUF",
+   "home": false,
+   "implied": 27
+  },
+  "4": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "CIN",
+   "opp": "CAR",
+   "home": false,
+   "implied": 29.5
+  },
+  "5": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "CLE",
+   "opp": "NYG",
+   "home": false,
+   "implied": 18.5
+  },
+  "6": {
+   "date": "2026-12-20T21:25Z",
+   "state": "pre",
+   "abbr": "DAL",
+   "opp": "LAR",
+   "home": false,
+   "implied": 24
+  },
+  "7": {
+   "date": "2026-12-20T21:25Z",
+   "state": "pre",
+   "abbr": "DEN",
+   "opp": "LV",
+   "home": false,
+   "implied": 26
+  },
+  "8": {
+   "date": "2026-12-21T01:20Z",
+   "state": "pre",
+   "abbr": "DET",
+   "opp": "MIN",
+   "home": false,
+   "implied": 21
+  },
+  "9": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "GB",
+   "opp": "MIA",
+   "home": true,
+   "implied": 28.5
+  },
+  "10": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "TEN",
+   "opp": "IND",
+   "home": true,
+   "implied": 24.5
+  },
+  "11": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "IND",
+   "opp": "TEN",
+   "home": false,
+   "implied": 23
+  },
+  "12": {
+   "date": "2026-12-22T01:15Z",
+   "state": "pre",
+   "abbr": "KC",
+   "opp": "NE",
+   "home": true,
+   "implied": 24.5
+  },
+  "13": {
+   "date": "2026-12-20T21:25Z",
+   "state": "pre",
+   "abbr": "LV",
+   "opp": "DEN",
+   "home": true,
+   "implied": 19.5
+  },
+  "14": {
+   "date": "2026-12-20T21:25Z",
+   "state": "pre",
+   "abbr": "LAR",
+   "opp": "DAL",
+   "home": true,
+   "implied": 27.5
+  },
+  "15": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "MIA",
+   "opp": "GB",
+   "home": false,
+   "implied": 15
+  },
+  "16": {
+   "date": "2026-12-21T01:20Z",
+   "state": "pre",
+   "abbr": "MIN",
+   "opp": "DET",
+   "home": true,
+   "implied": 24.5
+  },
+  "17": {
+   "date": "2026-12-22T01:15Z",
+   "state": "pre",
+   "abbr": "NE",
+   "opp": "KC",
+   "home": false,
+   "implied": 14
+  },
+  "18": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "NO",
+   "opp": "TB",
+   "home": false,
+   "implied": 18
+  },
+  "19": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "NYG",
+   "opp": "CLE",
+   "home": true,
+   "implied": 21
+  },
+  "20": {
+   "date": "2026-12-20T21:05Z",
+   "state": "pre",
+   "abbr": "NYJ",
+   "opp": "ARI",
+   "home": false,
+   "implied": 23.5
+  },
+  "21": {
+   "date": "2026-12-19T22:00Z",
+   "state": "pre",
+   "abbr": "PHI",
+   "opp": "SEA",
+   "home": true,
+   "implied": 14
+  },
+  "22": {
+   "date": "2026-12-20T21:05Z",
+   "state": "pre",
+   "abbr": "ARI",
+   "opp": "NYJ",
+   "home": true,
+   "implied": 20
+  },
+  "23": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "PIT",
+   "opp": "BAL",
+   "home": true,
+   "implied": 20.5
+  },
+  "24": {
+   "date": "2026-12-18T01:15Z",
+   "state": "pre",
+   "abbr": "LAC",
+   "opp": "SF",
+   "home": true,
+   "implied": 19
+  },
+  "25": {
+   "date": "2026-12-18T01:15Z",
+   "state": "pre",
+   "abbr": "SF",
+   "opp": "LAC",
+   "home": false,
+   "implied": 30.5
+  },
+  "26": {
+   "date": "2026-12-19T22:00Z",
+   "state": "pre",
+   "abbr": "SEA",
+   "opp": "PHI",
+   "home": false,
+   "implied": 25.5
+  },
+  "27": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "TB",
+   "opp": "NO",
+   "home": true,
+   "implied": 24.5
+  },
+  "28": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "WSH",
+   "opp": "ATL",
+   "home": true,
+   "implied": 23.5
+  },
+  "29": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "CAR",
+   "opp": "CIN",
+   "home": true,
+   "implied": 26
+  },
+  "30": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "JAX",
+   "opp": "HOU",
+   "home": false,
+   "implied": 22
+  },
+  "33": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "BAL",
+   "opp": "PIT",
+   "home": false,
+   "implied": 18
+  },
+  "34": {
+   "date": "2026-12-20T18:00Z",
+   "state": "pre",
+   "abbr": "HOU",
+   "opp": "JAX",
+   "home": true,
+   "implied": 23.5
   }
  }
 }
