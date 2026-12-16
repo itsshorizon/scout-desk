@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T19:40:43.794Z",
+ "at": "2026-12-16T06:26:37.422Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -908,7 +908,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 26,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 6.3
    },
    {
@@ -1072,7 +1072,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 21,
-    "inj": "DOUBTFUL",
+    "inj": "QUESTIONABLE",
     "proj": 8.7
    },
    {
@@ -1180,7 +1180,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 21,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 7.3
    },
    {
@@ -2414,9 +2414,9 @@
     "id": "4259545",
     "name": "D'Andre Swift",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "pro": 3,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 14.2
    },
    {
@@ -2576,7 +2576,7 @@
     "id": "4682745",
     "name": "Jaylen Wright",
     "pos": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "pro": 15,
     "inj": "ACTIVE",
     "proj": 4.2
@@ -2829,7 +2829,7 @@
    "abbr": "BUF",
    "opp": "CHI",
    "home": true,
-   "implied": 29.5
+   "implied": 29.8
   },
   "3": {
    "date": "2026-12-20T01:20Z",
@@ -2837,7 +2837,7 @@
    "abbr": "CHI",
    "opp": "BUF",
    "home": false,
-   "implied": 27
+   "implied": 26.8
   },
   "4": {
    "date": "2026-12-20T18:00Z",
@@ -2853,7 +2853,7 @@
    "abbr": "CLE",
    "opp": "NYG",
    "home": false,
-   "implied": 18.8
+   "implied": 19.3
   },
   "6": {
    "date": "2026-12-20T21:25Z",
@@ -2877,7 +2877,7 @@
    "abbr": "DET",
    "opp": "MIN",
    "home": false,
-   "implied": 21
+   "implied": 20.5
   },
   "9": {
    "date": "2026-12-20T18:00Z",
@@ -2893,7 +2893,7 @@
    "abbr": "TEN",
    "opp": "IND",
    "home": true,
-   "implied": 25
+   "implied": 24.5
   },
   "11": {
    "date": "2026-12-20T18:00Z",
@@ -2901,7 +2901,7 @@
    "abbr": "IND",
    "opp": "TEN",
    "home": false,
-   "implied": 23.5
+   "implied": 23
   },
   "12": {
    "date": "2026-12-22T01:15Z",
@@ -2941,7 +2941,7 @@
    "abbr": "MIN",
    "opp": "DET",
    "home": true,
-   "implied": 24.5
+   "implied": 25
   },
   "17": {
    "date": "2026-12-22T01:15Z",
@@ -2965,7 +2965,7 @@
    "abbr": "NYG",
    "opp": "CLE",
    "home": true,
-   "implied": 21.8
+   "implied": 22.3
   },
   "20": {
    "date": "2026-12-20T21:05Z",
@@ -2973,7 +2973,7 @@
    "abbr": "NYJ",
    "opp": "ARI",
    "home": false,
-   "implied": 23.5
+   "implied": 24
   },
   "21": {
    "date": "2026-12-19T22:00Z",
@@ -2989,7 +2989,7 @@
    "abbr": "ARI",
    "opp": "NYJ",
    "home": true,
-   "implied": 20
+   "implied": 19.5
   },
   "23": {
    "date": "2026-12-20T18:00Z",
