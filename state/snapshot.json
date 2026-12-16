@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:26:37.422Z",
+ "at": "2026-12-16T11:40:52.433Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -20,7 +20,7 @@
    "l": 6,
    "t": 0,
    "pf": 1971,
-   "waiverRank": 10,
+   "waiverRank": 12,
    "faabLeft": null
   },
   "2": {
@@ -32,7 +32,7 @@
    "l": 6,
    "t": 0,
    "pf": 1843,
-   "waiverRank": 8,
+   "waiverRank": 7,
    "faabLeft": null
   },
   "3": {
@@ -44,7 +44,7 @@
    "l": 4,
    "t": 0,
    "pf": 1757,
-   "waiverRank": 11,
+   "waiverRank": 9,
    "faabLeft": null
   },
   "4": {
@@ -68,7 +68,7 @@
    "l": 6,
    "t": 0,
    "pf": 1775,
-   "waiverRank": 7,
+   "waiverRank": 11,
    "faabLeft": null
   },
   "6": {
@@ -92,7 +92,7 @@
    "l": 6,
    "t": 0,
    "pf": 1875,
-   "waiverRank": 9,
+   "waiverRank": 8,
    "faabLeft": null
   },
   "9": {
@@ -140,7 +140,7 @@
    "l": 4,
    "t": 0,
    "pf": 1935,
-   "waiverRank": 12,
+   "waiverRank": 10,
    "faabLeft": null
   },
   "14": {
@@ -247,15 +247,6 @@
     "pro": 7,
     "inj": "ACTIVE",
     "proj": 18.3
-   },
-   {
-    "id": "4362619",
-    "name": "Chris Rodriguez Jr.",
-    "pos": "RB",
-    "slot": "BE",
-    "pro": 30,
-    "inj": "ACTIVE",
-    "proj": 0
    },
    {
     "id": "2576925",
@@ -382,6 +373,15 @@
     "pro": 8,
     "inj": "QUESTIONABLE",
     "proj": 2.5
+   },
+   {
+    "id": "3054212",
+    "name": "Jonnu Smith",
+    "pos": "TE",
+    "slot": "BE",
+    "pro": 9,
+    "inj": "ACTIVE",
+    "proj": 8.5
    }
   ],
   "2": [
@@ -1236,6 +1236,15 @@
     "pro": 10,
     "inj": "ACTIVE",
     "proj": 7.5
+   },
+   {
+    "id": "4699354",
+    "name": "Harrison Wallace III",
+    "pos": "WR",
+    "slot": "BE",
+    "pro": 22,
+    "inj": "ACTIVE",
+    "proj": 9.3
    }
   ],
   "6": [
@@ -2869,7 +2878,7 @@
    "abbr": "DEN",
    "opp": "LV",
    "home": false,
-   "implied": 25.5
+   "implied": 26
   },
   "8": {
    "date": "2026-12-21T01:20Z",
@@ -2893,7 +2902,7 @@
    "abbr": "TEN",
    "opp": "IND",
    "home": true,
-   "implied": 24.5
+   "implied": 25
   },
   "11": {
    "date": "2026-12-20T18:00Z",
@@ -2901,7 +2910,7 @@
    "abbr": "IND",
    "opp": "TEN",
    "home": false,
-   "implied": 23
+   "implied": 23.5
   },
   "12": {
    "date": "2026-12-22T01:15Z",
@@ -2917,7 +2926,7 @@
    "abbr": "LV",
    "opp": "DEN",
    "home": true,
-   "implied": 19
+   "implied": 19.5
   },
   "14": {
    "date": "2026-12-20T21:25Z",

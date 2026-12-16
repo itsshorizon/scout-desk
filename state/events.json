@@ -6258,5 +6258,47 @@
   "name": "Jonnu Smith",
   "mine": false,
   "adds24h": 165011
+ },
+ {
+  "key": "txn:e5230faf-76e7-4cde-a404-bf2cd4117e90",
+  "at": "2026-12-16T11:40:52.433Z",
+  "type": "move",
+  "teamId": 1,
+  "mine": true,
+  "bid": null,
+  "adds": [
+   {
+    "id": "3054212",
+    "name": "Jonnu Smith",
+    "teamId": 1
+   }
+  ],
+  "drops": [
+   {
+    "id": "4362619",
+    "name": "Chris Rodriguez Jr.",
+    "teamId": 1
+   }
+  ],
+  "trades": [],
+  "touchesMyPlayer": true
+ },
+ {
+  "key": "txn:79565854-2615-4cf2-9d45-fdb1cdfa31a6",
+  "at": "2026-12-16T11:40:52.433Z",
+  "type": "move",
+  "teamId": 5,
+  "mine": false,
+  "bid": null,
+  "adds": [
+   {
+    "id": "4699354",
+    "name": "Harrison Wallace III",
+    "teamId": 5
+   }
+  ],
+  "drops": [],
+  "trades": [],
+  "touchesMyPlayer": false
  }
 ]
