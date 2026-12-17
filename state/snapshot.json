@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T21:38:10.905Z",
+ "at": "2026-12-17T02:12:39.713Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -317,7 +317,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 14,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 10.7
    },
    {
@@ -508,7 +508,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 33,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 4.8
    },
    {
@@ -618,7 +618,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 30,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 15.2
    },
    {
@@ -807,7 +807,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 34,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 2.9
    },
    {
@@ -908,7 +908,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 26,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 6.3
    },
    {
@@ -935,7 +935,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 15,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 8.4
    },
    {
@@ -1263,7 +1263,7 @@
     "pos": "TE",
     "slot": "TE",
     "pro": 13,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 15.8
    },
    {
@@ -1299,7 +1299,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 9,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 17.7
    },
    {
@@ -1416,7 +1416,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 24,
-    "inj": "DOUBTFUL",
+    "inj": "OUT",
     "proj": 4.6
    },
    {
@@ -1434,7 +1434,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 20,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 10.1
    },
    {
@@ -1607,7 +1607,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 34,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 8.2
    },
    {
@@ -1670,7 +1670,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 6,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 20.4
    },
    {
@@ -1688,7 +1688,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 24,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 7
    },
    {
@@ -2207,7 +2207,7 @@
     "pos": "WR",
     "slot": "FLEX",
     "pro": 33,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 14
    },
    {
@@ -2369,7 +2369,7 @@
     "pos": "QB",
     "slot": "BE",
     "pro": 25,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 0
    }
   ],
@@ -2506,7 +2506,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 34,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 6.3
    },
    {
@@ -2715,7 +2715,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 13,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 4.2
    },
    {
@@ -2870,7 +2870,7 @@
    "abbr": "DAL",
    "opp": "LAR",
    "home": false,
-   "implied": 24.3
+   "implied": 24
   },
   "7": {
    "date": "2026-12-20T21:25Z",
@@ -2934,7 +2934,7 @@
    "abbr": "LAR",
    "opp": "DAL",
    "home": true,
-   "implied": 27.3
+   "implied": 27.5
   },
   "15": {
    "date": "2026-12-20T18:00Z",
