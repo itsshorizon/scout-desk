@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T02:03:48.323Z",
+ "at": "2026-12-18T05:05:50.226Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -654,7 +654,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 25,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 14.4
    },
    {
@@ -1279,7 +1279,7 @@
     "id": "4432620",
     "name": "Parker Washington",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "pro": 30,
     "inj": "ACTIVE",
     "proj": 14.7
@@ -1405,7 +1405,7 @@
     "id": "4685247",
     "name": "Braelon Allen",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 20,
     "inj": "ACTIVE",
     "proj": 11
@@ -1432,7 +1432,7 @@
     "id": "4597500",
     "name": "Adonai Mitchell",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "pro": 20,
     "inj": "ACTIVE",
     "proj": 10.1
@@ -1441,7 +1441,7 @@
     "id": "4572680",
     "name": "Tucker Kraft",
     "pos": "TE",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 9,
     "inj": "INJURY_RESERVE",
     "proj": 0
@@ -2461,7 +2461,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 25,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 14.3
    },
    {
@@ -3010,7 +3010,7 @@
   },
   "24": {
    "date": "2026-12-18T01:15Z",
-   "state": "in",
+   "state": "post",
    "abbr": "LAC",
    "opp": "SF",
    "home": true,
@@ -3018,7 +3018,7 @@
   },
   "25": {
    "date": "2026-12-18T01:15Z",
-   "state": "in",
+   "state": "post",
    "abbr": "SF",
    "opp": "LAC",
    "home": false,
