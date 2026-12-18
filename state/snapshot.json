@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T22:43:30.172Z",
+ "at": "2026-12-18T02:03:48.323Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -317,7 +317,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 14,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 10.7
    },
    {
@@ -407,7 +407,7 @@
     "id": "4361579",
     "name": "Javonte Williams",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "pro": 6,
     "inj": "ACTIVE",
     "proj": 15.5
@@ -443,7 +443,7 @@
     "id": "4683062",
     "name": "Xavier Worthy",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "pro": 12,
     "inj": "ACTIVE",
     "proj": 5.3
@@ -479,7 +479,7 @@
     "id": "4596334",
     "name": "Keaton Mitchell",
     "pos": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
     "proj": 3.7
@@ -533,7 +533,7 @@
     "id": "4711533",
     "name": "Ollie Gordon II",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 15,
     "inj": "QUESTIONABLE",
     "proj": 13.6
@@ -578,7 +578,7 @@
     "id": "4429205",
     "name": "Jordan Addison",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "WR",
     "pro": 16,
     "inj": "ACTIVE",
     "proj": 9.1
@@ -654,7 +654,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 25,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 14.4
    },
    {
@@ -980,7 +980,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 24,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 7.1
    },
    {
@@ -1962,7 +1962,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 14,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 14.3
    },
    {
@@ -2461,7 +2461,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 25,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 14.3
    },
    {
@@ -3010,19 +3010,19 @@
   },
   "24": {
    "date": "2026-12-18T01:15Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "LAC",
    "opp": "SF",
    "home": true,
-   "implied": 20.3
+   "implied": null
   },
   "25": {
    "date": "2026-12-18T01:15Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "SF",
    "opp": "LAC",
    "home": false,
-   "implied": 30.3
+   "implied": null
   },
   "26": {
    "date": "2026-12-19T22:00Z",
