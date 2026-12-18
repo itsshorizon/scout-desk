@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:38:23.340Z",
+ "at": "2026-12-18T18:01:58.574Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -228,7 +228,7 @@
     "slot": "BE",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 7.3
+    "proj": 7.7
    },
    {
     "id": "5083315",
@@ -391,7 +391,7 @@
     "pos": "QB",
     "slot": "QB",
     "pro": 4,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 26.2
    },
    {
@@ -500,7 +500,7 @@
     "slot": "BE",
     "pro": 26,
     "inj": "ACTIVE",
-    "proj": 18.7
+    "proj": 18.6
    },
    {
     "id": "4360939",
@@ -854,7 +854,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 27,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 0
    },
    {
@@ -981,7 +981,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "OUT",
-    "proj": 7.1
+    "proj": 0
    },
    {
     "id": "5123663",
@@ -1054,7 +1054,7 @@
     "pos": "QB",
     "slot": "BE",
     "pro": 30,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 19.3
    },
    {
@@ -1181,7 +1181,7 @@
     "slot": "BE",
     "pro": 21,
     "inj": "OUT",
-    "proj": 7.3
+    "proj": 0
    },
    {
     "id": "4362238",
@@ -1345,7 +1345,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 2.5
+    "proj": 3.1
    },
    {
     "id": "4428850",
@@ -1527,7 +1527,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 8.6
+    "proj": 9.1
    },
    {
     "id": "4035687",
@@ -1689,7 +1689,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 6.9
+    "proj": 7.5
    },
    {
     "id": "4240391",
@@ -2143,7 +2143,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 3.5
+    "proj": 4
    },
    {
     "id": "4569371",
@@ -2525,7 +2525,7 @@
     "slot": "WR",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 14.1
+    "proj": 14.7
    },
    {
     "id": "4372780",
@@ -2623,7 +2623,7 @@
     "id": "4426354",
     "name": "George Pickens",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "pro": 6,
     "inj": "ACTIVE",
     "proj": 14
@@ -2713,7 +2713,7 @@
     "id": "4382466",
     "name": "Jalen Nailor",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "pro": 13,
     "inj": "QUESTIONABLE",
     "proj": 4.2
@@ -2779,7 +2779,7 @@
     "slot": "FLEX",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 12.9
+    "proj": 12.8
    },
    {
     "id": "4685702",
@@ -3062,7 +3062,7 @@
    "abbr": "JAX",
    "opp": "HOU",
    "home": false,
-   "implied": 19.3
+   "implied": 18.5
   },
   "33": {
    "date": "2026-12-20T18:00Z",
@@ -3078,7 +3078,7 @@
    "abbr": "HOU",
    "opp": "JAX",
    "home": true,
-   "implied": 22.3
+   "implied": 22
   }
  }
 }

@@ -1,18 +1,5 @@
 [
  {
-  "key": "inj:12483:13:ACTIVE>QUESTIONABLE",
-  "at": "2026-12-04T08:55:02.608Z",
-  "type": "injury",
-  "id": "12483",
-  "name": "Matthew Stafford",
-  "pos": "QB",
-  "teamId": 14,
-  "mine": false,
-  "starter": false,
-  "from": "ACTIVE",
-  "to": "QUESTIONABLE"
- },
- {
   "key": "inj:2576925:13:QUESTIONABLE>ACTIVE",
   "at": "2026-12-04T21:26:53.538Z",
   "type": "injury",
@@ -6142,5 +6129,234 @@
   "starter": false,
   "from": "QUESTIONABLE",
   "to": "ACTIVE"
+ },
+ {
+  "key": "inj:3915511:15:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "injury",
+  "id": "3915511",
+  "name": "Joe Burrow",
+  "pos": "QB",
+  "teamId": 2,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4360310:15:QUESTIONABLE>OUT",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "injury",
+  "id": "4360310",
+  "name": "Trevor Lawrence",
+  "pos": "QB",
+  "teamId": 5,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "OUT"
+ },
+ {
+  "key": "inj:4596448:15:QUESTIONABLE>OUT",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "injury",
+  "id": "4596448",
+  "name": "Bucky Irving",
+  "pos": "RB",
+  "teamId": 4,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "OUT"
+ },
+ {
+  "key": "news:2576925:2026-12-17T21:20:30Z",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "news",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "headline": "Waller (knee) said Thursday that he's unlikely to play in Sunday's game against the Bengals, Joe Person of The Athletic reports.",
+  "when": "2026-12-17T21:20:30Z"
+ },
+ {
+  "key": "news:4360438:2026-12-17T20:15:18Z",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "news",
+  "id": "4360438",
+  "name": "Brandon Aiyuk",
+  "mine": true,
+  "headline": "Aiyuk wasn't spotted at the Commanders' practice Thursday and may be working through an injury, Nicki Jhabvala of The Athletic reports.",
+  "when": "2026-12-17T20:15:18Z"
+ },
+ {
+  "key": "news:4429084:2026-12-18T15:55:22Z",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "news",
+  "id": "4429084",
+  "name": "Anthony Richardson Sr.",
+  "mine": true,
+  "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
+  "when": "2026-12-18T15:55:22Z"
+ },
+ {
+  "key": "news:4429795:2026-12-17T21:28:38Z",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "news",
+  "id": "4429795",
+  "name": "Jahmyr Gibbs",
+  "mine": true,
+  "headline": "Gibbs (ankle) practiced on a limited basis Thursday, Tim Twentyman of the Lions' official site reports.",
+  "when": "2026-12-17T21:28:38Z"
+ },
+ {
+  "key": "news:4567048:2026-12-18T13:32:12Z",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "news",
+  "id": "4567048",
+  "name": "Kenneth Walker III",
+  "mine": true,
+  "headline": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
+  "when": "2026-12-18T13:32:12Z"
+ },
+ {
+  "key": "news:4608686:2026-12-18T13:50:15Z",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "news",
+  "id": "4608686",
+  "name": "Kyle Monangai",
+  "mine": true,
+  "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+  "when": "2026-12-18T13:50:15Z"
+ },
+ {
+  "key": "news:4686728:2026-12-18T13:50:15Z",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "news",
+  "id": "4686728",
+  "name": "Gunnar Helm",
+  "mine": true,
+  "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+  "when": "2026-12-18T13:50:15Z"
+ },
+ {
+  "key": "news:4702555:2026-12-18T13:50:15Z",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "news",
+  "id": "4702555",
+  "name": "Jonah Coleman",
+  "mine": true,
+  "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+  "when": "2026-12-18T13:50:15Z"
+ },
+ {
+  "key": "news:4710855:2026-12-18T13:32:12Z",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "news",
+  "id": "4710855",
+  "name": "Konata Mumpfield",
+  "mine": true,
+  "headline": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
+  "when": "2026-12-18T13:32:12Z"
+ },
+ {
+  "key": "news:4912274:2026-12-17T21:28:42Z",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "news",
+  "id": "4912274",
+  "name": "Sione Vaki",
+  "mine": true,
+  "headline": "Vaki (concussion) didn't participate in Thursday's practice.",
+  "when": "2026-12-17T21:28:42Z"
+ },
+ {
+  "key": "value:2576925:2026-12-18",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "value",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "pct1": -0.127,
+  "pct7": -0.213
+ },
+ {
+  "key": "value:3054212:2026-12-18",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "value",
+  "id": "3054212",
+  "name": "Jonnu Smith",
+  "mine": true,
+  "pct1": 0.221,
+  "pct7": 0.842
+ },
+ {
+  "key": "value:3122840:2026-12-18",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "value",
+  "id": "3122840",
+  "name": "Deshaun Watson",
+  "mine": true,
+  "pct1": 0.068,
+  "pct7": -0.084
+ },
+ {
+  "key": "value:4360689:2026-12-18",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "value",
+  "id": "4360689",
+  "name": "Tyler Shough",
+  "mine": true,
+  "pct1": -0.088,
+  "pct7": -0.127
+ },
+ {
+  "key": "value:4360698:2026-12-18",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "value",
+  "id": "4360698",
+  "name": "Joe Milton III",
+  "mine": true,
+  "pct1": -0.137,
+  "pct7": -0.091
+ },
+ {
+  "key": "value:4429084:2026-12-18",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "value",
+  "id": "4429084",
+  "name": "Anthony Richardson Sr.",
+  "mine": true,
+  "pct1": 0.113,
+  "pct7": 0.213
+ },
+ {
+  "key": "value:4432762:2026-12-18",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "value",
+  "id": "4432762",
+  "name": "Shedeur Sanders",
+  "mine": true,
+  "pct1": 0.156,
+  "pct7": 0.224
+ },
+ {
+  "key": "value:4701936:2026-12-18",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "value",
+  "id": "4701936",
+  "name": "Matthew Golden",
+  "mine": true,
+  "pct1": 0.116,
+  "pct7": 0.206
+ },
+ {
+  "key": "value:4702555:2026-12-18",
+  "at": "2026-12-18T18:01:58.574Z",
+  "type": "value",
+  "id": "4702555",
+  "name": "Jonah Coleman",
+  "mine": true,
+  "pct1": 0.061,
+  "pct7": -0.005
  }
 ]
