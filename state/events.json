@@ -5854,5 +5854,44 @@
   "mine": true,
   "pct1": -0.057,
   "pct7": 0.5
+ },
+ {
+  "key": "inj:4241474:15:INJURY_RESERVE>ACTIVE",
+  "at": "2026-12-19T21:09:27.087Z",
+  "type": "injury",
+  "id": "4241474",
+  "name": "Brian Robinson Jr.",
+  "pos": "RB",
+  "teamId": 13,
+  "mine": false,
+  "starter": false,
+  "from": "INJURY_RESERVE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4426385:15:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-19T21:09:27.087Z",
+  "type": "injury",
+  "id": "4426385",
+  "name": "Zach Charbonnet",
+  "pos": "RB",
+  "teamId": 6,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4569173:15:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-19T21:09:27.087Z",
+  "type": "injury",
+  "id": "4569173",
+  "name": "Rhamondre Stevenson",
+  "pos": "RB",
+  "teamId": 2,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
  }
 ]
