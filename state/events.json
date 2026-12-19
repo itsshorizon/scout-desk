@@ -1,23 +1,5 @@
 [
  {
-  "key": "txn:2f2bf4a0-8a11-4ca8-82b3-8b15799eb5cc",
-  "at": "2026-12-05T07:30:02.953Z",
-  "type": "move",
-  "teamId": 9,
-  "mine": false,
-  "bid": null,
-  "adds": [
-   {
-    "id": "4567156",
-    "name": "Treylon Burks",
-    "teamId": 9
-   }
-  ],
-  "drops": [],
-  "trades": [],
-  "touchesMyPlayer": false
- },
- {
   "key": "inj:4361432:13:INJURY_RESERVE>QUESTIONABLE",
   "at": "2026-12-05T21:14:15.018Z",
   "type": "injury",
@@ -5792,5 +5774,85 @@
   "starter": true,
   "from": "QUESTIONABLE",
   "to": "ACTIVE"
+ },
+ {
+  "key": "news:2576925:2026-12-19T00:56:17Z",
+  "at": "2026-12-19T17:31:16.670Z",
+  "type": "news",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "headline": "Fantasy football Week 15 inactives: Who's in and who's out?",
+  "when": "2026-12-19T00:56:17Z"
+ },
+ {
+  "key": "news:4360438:2026-12-19T00:56:17Z",
+  "at": "2026-12-19T17:31:16.670Z",
+  "type": "news",
+  "id": "4360438",
+  "name": "Brandon Aiyuk",
+  "mine": true,
+  "headline": "Fantasy football Week 15 inactives: Who's in and who's out?",
+  "when": "2026-12-19T00:56:17Z"
+ },
+ {
+  "key": "news:4429795:2026-12-19T00:56:17Z",
+  "at": "2026-12-19T17:31:16.670Z",
+  "type": "news",
+  "id": "4429795",
+  "name": "Jahmyr Gibbs",
+  "mine": true,
+  "headline": "Fantasy football Week 15 inactives: Who's in and who's out?",
+  "when": "2026-12-19T00:56:17Z"
+ },
+ {
+  "key": "news:4608686:2026-12-18T16:40:06Z",
+  "at": "2026-12-19T17:31:16.670Z",
+  "type": "news",
+  "id": "4608686",
+  "name": "Kyle Monangai",
+  "mine": true,
+  "headline": "Fantasy football buzz: Counting on 49ers stars? Maybe they need to start losing.",
+  "when": "2026-12-18T16:40:06Z"
+ },
+ {
+  "key": "news:4686728:2026-12-18T16:40:06Z",
+  "at": "2026-12-19T17:31:16.670Z",
+  "type": "news",
+  "id": "4686728",
+  "name": "Gunnar Helm",
+  "mine": true,
+  "headline": "Fantasy football buzz: Counting on 49ers stars? Maybe they need to start losing.",
+  "when": "2026-12-18T16:40:06Z"
+ },
+ {
+  "key": "news:4702555:2026-12-18T16:40:06Z",
+  "at": "2026-12-19T17:31:16.670Z",
+  "type": "news",
+  "id": "4702555",
+  "name": "Jonah Coleman",
+  "mine": true,
+  "headline": "Fantasy football buzz: Counting on 49ers stars? Maybe they need to start losing.",
+  "when": "2026-12-18T16:40:06Z"
+ },
+ {
+  "key": "news:4912274:2026-12-18T20:54:05Z",
+  "at": "2026-12-19T17:31:16.670Z",
+  "type": "news",
+  "id": "4912274",
+  "name": "Sione Vaki",
+  "mine": true,
+  "headline": "Vaki (concussion) and Isiah Pacheco (ankle) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eric Woodyard of ESPN.com reports.",
+  "when": "2026-12-18T20:54:05Z"
+ },
+ {
+  "key": "value:3054212:2026-12-19",
+  "at": "2026-12-19T17:31:16.670Z",
+  "type": "value",
+  "id": "3054212",
+  "name": "Jonnu Smith",
+  "mine": true,
+  "pct1": -0.057,
+  "pct7": 0.5
  }
 ]

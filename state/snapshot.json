@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:56:55.665Z",
+ "at": "2026-12-19T17:31:16.670Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -165,7 +165,7 @@
     "slot": "FLEX",
     "pro": 8,
     "inj": "ACTIVE",
-    "proj": 22.1
+    "proj": 23.1
    },
    {
     "id": "4567048",
@@ -401,7 +401,7 @@
     "slot": "WR",
     "pro": 8,
     "inj": "ACTIVE",
-    "proj": 17.5
+    "proj": 17.6
    },
    {
     "id": "4361579",
@@ -464,7 +464,7 @@
     "slot": "FLEX",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 15
+    "proj": 14.8
    },
    {
     "id": "4428557",
@@ -509,7 +509,7 @@
     "slot": "BE",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 4.8
+    "proj": 5.3
    },
    {
     "id": "4429501",
@@ -682,7 +682,7 @@
     "slot": "FLEX",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 8.1
+    "proj": 8.2
    },
    {
     "id": "4361411",
@@ -736,7 +736,7 @@
     "slot": "IR",
     "pro": 8,
     "inj": "OUT",
-    "proj": 4.4
+    "proj": 0
    },
    {
     "id": "4360423",
@@ -828,7 +828,7 @@
     "slot": "FLEX",
     "pro": 11,
     "inj": "ACTIVE",
-    "proj": 20.2
+    "proj": 20.1
    },
    {
     "id": "4361307",
@@ -1172,7 +1172,7 @@
     "slot": "BE",
     "pro": 19,
     "inj": "OUT",
-    "proj": 5.7
+    "proj": 0
    },
    {
     "id": "4715355",
@@ -1599,7 +1599,7 @@
     "slot": "BE",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 8.3
+    "proj": 8.9
    },
    {
     "id": "4686422",
@@ -1608,7 +1608,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 8.1
+    "proj": 8
    },
    {
     "id": "5083754",
@@ -1709,7 +1709,7 @@
     "slot": "WR",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 13.7
+    "proj": 13.6
    },
    {
     "id": "4723086",
@@ -1898,7 +1898,7 @@
     "slot": "BE",
     "pro": 33,
     "inj": "ACTIVE",
-    "proj": 3.1
+    "proj": 3.6
    },
    {
     "id": "4368003",
@@ -2399,7 +2399,7 @@
     "slot": "BE",
     "pro": 11,
     "inj": "ACTIVE",
-    "proj": 12.3
+    "proj": 12.2
    },
    {
     "id": "4239996",
@@ -2716,7 +2716,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 4.2
+    "proj": 4.3
    },
    {
     "id": "3915411",
@@ -2990,7 +2990,7 @@
    "abbr": "PHI",
    "opp": "SEA",
    "home": true,
-   "implied": 13.5
+   "implied": 14
   },
   "22": {
    "date": "2026-12-20T21:05Z",
@@ -3030,7 +3030,7 @@
    "abbr": "SEA",
    "opp": "PHI",
    "home": false,
-   "implied": 25
+   "implied": 25.5
   },
   "27": {
    "date": "2026-12-20T18:00Z",
@@ -3062,7 +3062,7 @@
    "abbr": "JAX",
    "opp": "HOU",
    "home": false,
-   "implied": 18.5
+   "implied": 18
   },
   "33": {
    "date": "2026-12-20T18:00Z",
@@ -3078,7 +3078,7 @@
    "abbr": "HOU",
    "opp": "JAX",
    "home": true,
-   "implied": 22
+   "implied": 21.5
   }
  }
 }
