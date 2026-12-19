@@ -5892,5 +5892,31 @@
   "starter": true,
   "from": "QUESTIONABLE",
   "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4382466:15:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-19T01:09:21.457Z",
+  "type": "injury",
+  "id": "4382466",
+  "name": "Jalen Nailor",
+  "pos": "WR",
+  "teamId": 14,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4432665:15:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-19T01:09:21.457Z",
+  "type": "injury",
+  "id": "4432665",
+  "name": "Brock Bowers",
+  "pos": "TE",
+  "teamId": 6,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
  }
 ]

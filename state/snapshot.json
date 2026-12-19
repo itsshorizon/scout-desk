@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T21:50:10.677Z",
+ "at": "2026-12-19T01:09:21.457Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -1263,7 +1263,7 @@
     "pos": "TE",
     "slot": "TE",
     "pro": 13,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 15.8
    },
    {
@@ -2715,7 +2715,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 13,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 4.2
    },
    {
@@ -2838,7 +2838,7 @@
    "abbr": "BUF",
    "opp": "CHI",
    "home": true,
-   "implied": 29.8
+   "implied": 30
   },
   "3": {
    "date": "2026-12-20T01:20Z",
@@ -2846,7 +2846,7 @@
    "abbr": "CHI",
    "opp": "BUF",
    "home": false,
-   "implied": 26.8
+   "implied": 26.5
   },
   "4": {
    "date": "2026-12-20T18:00Z",
