@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T01:09:21.457Z",
+ "at": "2026-12-19T04:56:55.665Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -1088,7 +1088,7 @@
     "id": "4832800",
     "name": "Denzel Boston",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 5,
     "inj": "QUESTIONABLE",
     "proj": 0
@@ -1241,7 +1241,7 @@
     "id": "4699354",
     "name": "Harrison Wallace III",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 22,
     "inj": "ACTIVE",
     "proj": 9.3
@@ -2838,7 +2838,7 @@
    "abbr": "BUF",
    "opp": "CHI",
    "home": true,
-   "implied": 30
+   "implied": 29.8
   },
   "3": {
    "date": "2026-12-20T01:20Z",
@@ -2846,7 +2846,7 @@
    "abbr": "CHI",
    "opp": "BUF",
    "home": false,
-   "implied": 26.5
+   "implied": 26.8
   },
   "4": {
    "date": "2026-12-20T18:00Z",
