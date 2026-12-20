@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T17:40:17.718Z",
+ "at": "2026-12-20T20:11:07.741Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -191,7 +191,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 10,
-    "inj": "ACTIVE",
+    "inj": "OUT",
     "proj": 16.8
    },
    {
@@ -553,7 +553,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 6,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 3
    },
    {
@@ -562,7 +562,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 30,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 1.4
    },
    {
@@ -1517,7 +1517,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 6,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 5.6
    },
    {
@@ -1870,7 +1870,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 13,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 3.4
    },
    {
@@ -2180,7 +2180,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 1,
-    "inj": "ACTIVE",
+    "inj": "OUT",
     "proj": 15.1
    },
    {
@@ -2826,11 +2826,11 @@
  "games": {
   "1": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "ATL",
    "opp": "WSH",
    "home": false,
-   "implied": 19
+   "implied": null
   },
   "2": {
    "date": "2026-12-20T01:20Z",
@@ -2850,19 +2850,19 @@
   },
   "4": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "CIN",
    "opp": "CAR",
    "home": false,
-   "implied": 30
+   "implied": null
   },
   "5": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "CLE",
    "opp": "NYG",
    "home": false,
-   "implied": 19
+   "implied": null
   },
   "6": {
    "date": "2026-12-20T21:25Z",
@@ -2890,27 +2890,27 @@
   },
   "9": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "GB",
    "opp": "MIA",
    "home": true,
-   "implied": 29.5
+   "implied": null
   },
   "10": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "TEN",
    "opp": "IND",
    "home": true,
-   "implied": 24.5
+   "implied": null
   },
   "11": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "IND",
    "opp": "TEN",
    "home": false,
-   "implied": 23
+   "implied": null
   },
   "12": {
    "date": "2026-12-22T01:15Z",
@@ -2938,11 +2938,11 @@
   },
   "15": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "MIA",
    "opp": "GB",
    "home": false,
-   "implied": 16
+   "implied": null
   },
   "16": {
    "date": "2026-12-21T01:20Z",
@@ -2962,19 +2962,19 @@
   },
   "18": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "NO",
    "opp": "TB",
    "home": false,
-   "implied": 18.5
+   "implied": null
   },
   "19": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "NYG",
    "opp": "CLE",
    "home": true,
-   "implied": 21.5
+   "implied": null
   },
   "20": {
    "date": "2026-12-20T21:05Z",
@@ -2982,7 +2982,7 @@
    "abbr": "NYJ",
    "opp": "ARI",
    "home": false,
-   "implied": 23.5
+   "implied": 24
   },
   "21": {
    "date": "2026-12-19T22:00Z",
@@ -2998,15 +2998,15 @@
    "abbr": "ARI",
    "opp": "NYJ",
    "home": true,
-   "implied": 19
+   "implied": 19.5
   },
   "23": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "PIT",
    "opp": "BAL",
    "home": true,
-   "implied": 21
+   "implied": null
   },
   "24": {
    "date": "2026-12-18T01:15Z",
@@ -3034,51 +3034,51 @@
   },
   "27": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "TB",
    "opp": "NO",
    "home": true,
-   "implied": 25
+   "implied": null
   },
   "28": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "WSH",
    "opp": "ATL",
    "home": true,
-   "implied": 24.5
+   "implied": null
   },
   "29": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "CAR",
    "opp": "CIN",
    "home": true,
-   "implied": 26.5
+   "implied": null
   },
   "30": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "JAX",
    "opp": "HOU",
    "home": false,
-   "implied": 18.5
+   "implied": null
   },
   "33": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "BAL",
    "opp": "PIT",
    "home": false,
-   "implied": 18.5
+   "implied": null
   },
   "34": {
    "date": "2026-12-20T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "HOU",
    "opp": "JAX",
    "home": true,
-   "implied": 22
+   "implied": null
   }
  }
 }
