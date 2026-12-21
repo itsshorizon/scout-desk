@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T23:41:57.107Z",
+ "at": "2026-12-21T01:05:04.961Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -881,7 +881,7 @@
     "pos": "TE",
     "slot": "FLEX",
     "pro": 16,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 14.3
    },
    {
@@ -2866,7 +2866,7 @@
   },
   "6": {
    "date": "2026-12-20T21:25Z",
-   "state": "in",
+   "state": "post",
    "abbr": "DAL",
    "opp": "LAR",
    "home": false,
@@ -2874,7 +2874,7 @@
   },
   "7": {
    "date": "2026-12-20T21:25Z",
-   "state": "in",
+   "state": "post",
    "abbr": "DEN",
    "opp": "LV",
    "home": false,
@@ -2886,7 +2886,7 @@
    "abbr": "DET",
    "opp": "MIN",
    "home": false,
-   "implied": 21.5
+   "implied": 22
   },
   "9": {
    "date": "2026-12-20T18:00Z",
@@ -2918,11 +2918,11 @@
    "abbr": "KC",
    "opp": "NE",
    "home": true,
-   "implied": 23.5
+   "implied": 24
   },
   "13": {
    "date": "2026-12-20T21:25Z",
-   "state": "in",
+   "state": "post",
    "abbr": "LV",
    "opp": "DEN",
    "home": true,
@@ -2930,7 +2930,7 @@
   },
   "14": {
    "date": "2026-12-20T21:25Z",
-   "state": "in",
+   "state": "post",
    "abbr": "LAR",
    "opp": "DAL",
    "home": true,
@@ -2950,7 +2950,7 @@
    "abbr": "MIN",
    "opp": "DET",
    "home": true,
-   "implied": 25
+   "implied": 25.5
   },
   "17": {
    "date": "2026-12-22T01:15Z",
@@ -2958,7 +2958,7 @@
    "abbr": "NE",
    "opp": "KC",
    "home": false,
-   "implied": 13
+   "implied": 13.5
   },
   "18": {
    "date": "2026-12-20T18:00Z",
@@ -2978,7 +2978,7 @@
   },
   "20": {
    "date": "2026-12-20T21:05Z",
-   "state": "in",
+   "state": "post",
    "abbr": "NYJ",
    "opp": "ARI",
    "home": false,
@@ -2994,7 +2994,7 @@
   },
   "22": {
    "date": "2026-12-20T21:05Z",
-   "state": "in",
+   "state": "post",
    "abbr": "ARI",
    "opp": "NYJ",
    "home": true,
