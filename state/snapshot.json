@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T03:13:52.719Z",
+ "at": "2026-12-22T06:34:15.629Z",
  "myTeamId": 1,
  "week": 15,
  "slots": {
@@ -2914,7 +2914,7 @@
   },
   "12": {
    "date": "2026-12-22T01:15Z",
-   "state": "in",
+   "state": "post",
    "abbr": "KC",
    "opp": "NE",
    "home": true,
@@ -2954,7 +2954,7 @@
   },
   "17": {
    "date": "2026-12-22T01:15Z",
-   "state": "in",
+   "state": "post",
    "abbr": "NE",
    "opp": "KC",
    "home": false,
