@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:50:01.299Z",
+ "at": "2026-12-23T19:31:45.720Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -348,15 +348,6 @@
     "proj": 19.6
    },
    {
-    "id": "4360698",
-    "name": "Joe Milton III",
-    "pos": "QB",
-    "slot": "BE",
-    "pro": 21,
-    "inj": "DOUBTFUL",
-    "proj": 0
-   },
-   {
     "id": "4432762",
     "name": "Shedeur Sanders",
     "pos": "QB",
@@ -382,6 +373,15 @@
     "pro": 9,
     "inj": "ACTIVE",
     "proj": 6.7
+   },
+   {
+    "id": "4869132",
+    "name": "Reggie Virgil",
+    "pos": "WR",
+    "slot": "BE",
+    "pro": 22,
+    "inj": "ACTIVE",
+    "proj": 9.2
    }
   ],
   "2": [
@@ -392,7 +392,7 @@
     "slot": "QB",
     "pro": 4,
     "inj": "QUESTIONABLE",
-    "proj": 22.7
+    "proj": 22.9
    },
    {
     "id": "4374302",
@@ -482,7 +482,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 2.8
+    "proj": 4.8
    },
    {
     "id": "3925357",
@@ -718,7 +718,7 @@
     "slot": "BE",
     "pro": 4,
     "inj": "QUESTIONABLE",
-    "proj": 15.1
+    "proj": 6.9
    },
    {
     "id": "2991662",
@@ -854,7 +854,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 27,
-    "inj": "QUESTIONABLE",
+    "inj": "DOUBTFUL",
     "proj": 0
    },
    {
@@ -981,7 +981,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "QUESTIONABLE",
-    "proj": 6.9
+    "proj": 7.4
    },
    {
     "id": "5123663",
@@ -1046,7 +1046,7 @@
     "slot": "RB",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 14.1
+    "proj": 15.3
    },
    {
     "id": "4360310",
@@ -1139,15 +1139,6 @@
     "proj": 9.9
    },
    {
-    "id": "4686468",
-    "name": "Seth McGowan",
-    "pos": "RB",
-    "slot": "BE",
-    "pro": 11,
-    "inj": "ACTIVE",
-    "proj": 4.6
-   },
-   {
     "id": "5220680",
     "name": "Ted Hurst III",
     "pos": "WR",
@@ -1160,7 +1151,7 @@
     "id": "4887558",
     "name": "Emanuel Wilson",
     "pos": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "pro": 26,
     "inj": "ACTIVE",
     "proj": 7.3
@@ -1187,10 +1178,10 @@
     "id": "4362238",
     "name": "Chase Brown",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "pro": 4,
     "inj": "QUESTIONABLE",
-    "proj": 0
+    "proj": 15.1
    },
    {
     "id": "4262921",
@@ -1245,6 +1236,15 @@
     "pro": 22,
     "inj": "ACTIVE",
     "proj": 10.2
+   },
+   {
+    "id": "4431353",
+    "name": "Xavier Restrepo",
+    "pos": "WR",
+    "slot": "BE",
+    "pro": 10,
+    "inj": "ACTIVE",
+    "proj": 11.1
    }
   ],
   "6": [
@@ -1417,7 +1417,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "DOUBTFUL",
-    "proj": 4.2
+    "proj": 0
    },
    {
     "id": "3051876",
@@ -1482,7 +1482,7 @@
     "slot": "WR",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 20.2
+    "proj": 20.6
    },
    {
     "id": "4379399",
@@ -1517,7 +1517,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 6,
-    "inj": "QUESTIONABLE",
+    "inj": "INJURY_RESERVE",
     "proj": 5.5
    },
    {
@@ -1527,7 +1527,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 7.9
+    "proj": 8.5
    },
    {
     "id": "4035687",
@@ -1907,7 +1907,7 @@
     "slot": "BE",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 3.3
+    "proj": 2.8
    },
    {
     "id": "4567156",
@@ -2143,7 +2143,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 5.1
+    "proj": 5
    },
    {
     "id": "4569371",
@@ -2417,7 +2417,7 @@
     "slot": "WR",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 13.7
+    "proj": 14
    },
    {
     "id": "4259545",
@@ -2471,7 +2471,7 @@
     "slot": "QB",
     "pro": 9,
     "inj": "ACTIVE",
-    "proj": 21.6
+    "proj": 21.5
    },
    {
     "id": "4241474",
@@ -2489,7 +2489,7 @@
     "slot": "BE",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 7.6
+    "proj": 7.8
    },
    {
     "id": "3930086",
@@ -2779,7 +2779,7 @@
     "slot": "FLEX",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 13.5
+    "proj": 13.4
    },
    {
     "id": "4685702",
@@ -2850,7 +2850,7 @@
    "abbr": "CHI",
    "opp": "GB",
    "home": true,
-   "implied": 25.5
+   "implied": 26
   },
   "4": {
    "date": "2026-12-26T21:30Z",
@@ -2890,7 +2890,7 @@
    "abbr": "DET",
    "opp": "NYG",
    "home": true,
-   "implied": 28
+   "implied": 28.3
   },
   "9": {
    "date": "2026-12-25T18:00Z",
@@ -2898,7 +2898,7 @@
    "abbr": "GB",
    "opp": "CHI",
    "home": false,
-   "implied": 22
+   "implied": 22.5
   },
   "10": {
    "date": "2026-12-27T21:05Z",
@@ -2906,7 +2906,7 @@
    "abbr": "TEN",
    "opp": "LV",
    "home": false,
-   "implied": 24.5
+   "implied": 24.3
   },
   "11": {
    "date": "2026-12-26T21:30Z",
@@ -2930,7 +2930,7 @@
    "abbr": "LV",
    "opp": "TEN",
    "home": true,
-   "implied": 27
+   "implied": 27.3
   },
   "14": {
    "date": "2026-12-26T01:15Z",
@@ -2978,7 +2978,7 @@
    "abbr": "NYG",
    "opp": "DET",
    "home": false,
-   "implied": 22.5
+   "implied": 22.3
   },
   "20": {
    "date": "2026-12-27T18:00Z",
@@ -2994,7 +2994,7 @@
    "abbr": "PHI",
    "opp": "HOU",
    "home": true,
-   "implied": 14.8
+   "implied": 14.3
   },
   "22": {
    "date": "2026-12-27T18:00Z",
@@ -3010,7 +3010,7 @@
    "abbr": "PIT",
    "opp": "CAR",
    "home": true,
-   "implied": 20.3
+   "implied": 19.8
   },
   "24": {
    "date": "2026-12-27T18:00Z",
@@ -3058,7 +3058,7 @@
    "abbr": "CAR",
    "opp": "PIT",
    "home": false,
-   "implied": 23.3
+   "implied": 22.8
   },
   "30": {
    "date": "2026-12-28T01:20Z",
@@ -3082,7 +3082,7 @@
    "abbr": "HOU",
    "opp": "PHI",
    "home": false,
-   "implied": 21.8
+   "implied": 21.3
   }
  }
 }

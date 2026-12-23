@@ -1,45 +1,5 @@
 [
  {
-  "key": "inj:4429205:14:QUESTIONABLE>ACTIVE",
-  "at": "2026-12-09T11:05:01.646Z",
-  "type": "injury",
-  "id": "4429205",
-  "name": "Jordan Addison",
-  "pos": "WR",
-  "teamId": 2,
-  "mine": false,
-  "starter": false,
-  "from": "QUESTIONABLE",
-  "to": "ACTIVE"
- },
- {
-  "key": "txn:f3a72851-a0a9-4b24-9b43-26b4bd01f4f1",
-  "at": "2026-12-09T11:05:01.646Z",
-  "type": "move",
-  "teamId": 5,
-  "mine": false,
-  "bid": null,
-  "adds": [
-   {
-    "id": "4883647",
-    "name": "Elic Ayomanor",
-    "teamId": 5
-   }
-  ],
-  "drops": [],
-  "trades": [],
-  "touchesMyPlayer": false
- },
- {
-  "key": "trend:14012:2026-12-09",
-  "at": "2026-12-09T11:05:01.646Z",
-  "type": "trending",
-  "id": "14012",
-  "name": "Andy Dalton",
-  "mine": false,
-  "adds24h": 76642
- },
- {
   "key": "inj:12483:14:QUESTIONABLE>ACTIVE",
   "at": "2026-12-10T04:02:05.741Z",
   "type": "injury",
@@ -5558,5 +5518,159 @@
   "starter": false,
   "from": "ACTIVE",
   "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4242355:16:QUESTIONABLE>INJURY_RESERVE",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "injury",
+  "id": "4242355",
+  "name": "Jake Ferguson",
+  "pos": "TE",
+  "teamId": 7,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "INJURY_RESERVE"
+ },
+ {
+  "key": "inj:4596448:16:QUESTIONABLE>DOUBTFUL",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "injury",
+  "id": "4596448",
+  "name": "Bucky Irving",
+  "pos": "RB",
+  "teamId": 4,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "DOUBTFUL"
+ },
+ {
+  "key": "txn:de36f1b7-301d-4781-ad9e-bc925c750af5",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "move",
+  "teamId": 5,
+  "mine": false,
+  "bid": null,
+  "adds": [
+   {
+    "id": "4431353",
+    "name": "Xavier Restrepo",
+    "teamId": 5
+   }
+  ],
+  "drops": [
+   {
+    "id": "4686468",
+    "name": "Seth McGowan",
+    "teamId": 5
+   }
+  ],
+  "trades": [],
+  "touchesMyPlayer": false
+ },
+ {
+  "key": "txn:fe21860f-4798-4677-8116-578210c245f4",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "move",
+  "teamId": 1,
+  "mine": true,
+  "bid": null,
+  "adds": [
+   {
+    "id": "4869132",
+    "name": "Reggie Virgil",
+    "teamId": 1
+   }
+  ],
+  "drops": [
+   {
+    "id": "4360698",
+    "name": "Joe Milton",
+    "teamId": 1
+   }
+  ],
+  "trades": [],
+  "touchesMyPlayer": true
+ },
+ {
+  "key": "news:4360438:2026-12-22T20:36:23Z",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "news",
+  "id": "4360438",
+  "name": "Brandon Aiyuk",
+  "mine": true,
+  "headline": "Washington head coach Dan Quinn said Tuesday that he had no new updates on the status of Aiyuk, who is believed to be nursing a lower-body injury, John Keim of ESPN.com reports. \"No update on Brandon... in terms of change from practice or game readiness,\" Quinn said.",
+  "when": "2026-12-22T20:36:23Z"
+ },
+ {
+  "key": "news:4361370:2026-12-22T19:15:45Z",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "news",
+  "id": "4361370",
+  "name": "Chris Olave",
+  "mine": true,
+  "headline": "Knockout league pickups for Week 16-17: Ranking the best players for the final weeks",
+  "when": "2026-12-22T19:15:45Z"
+ },
+ {
+  "key": "news:4429795:2026-12-22T19:15:45Z",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "news",
+  "id": "4429795",
+  "name": "Jahmyr Gibbs",
+  "mine": true,
+  "headline": "Knockout league pickups for Week 16-17: Ranking the best players for the final weeks",
+  "when": "2026-12-22T19:15:45Z"
+ },
+ {
+  "key": "news:4567048:2026-12-22T19:15:45Z",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "news",
+  "id": "4567048",
+  "name": "Kenneth Walker III",
+  "mine": true,
+  "headline": "Knockout league pickups for Week 16-17: Ranking the best players for the final weeks",
+  "when": "2026-12-22T19:15:45Z"
+ },
+ {
+  "key": "news:4701936:2026-12-22T19:15:45Z",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "news",
+  "id": "4701936",
+  "name": "Matthew Golden",
+  "mine": true,
+  "headline": "Knockout league pickups for Week 16-17: Ranking the best players for the final weeks",
+  "when": "2026-12-22T19:15:45Z"
+ },
+ {
+  "key": "news:4871023:2026-12-23T16:38:07Z",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "news",
+  "id": "4871023",
+  "name": "Carnell Tate",
+  "mine": true,
+  "headline": "Titans head coach Robert Saleh said that Tate (ankle) won't practice Wednesday, Jim Wyatt of the team's official site reports.",
+  "when": "2026-12-23T16:38:07Z"
+ },
+ {
+  "key": "value:2576925:2026-12-23",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "value",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "pct1": -0.068,
+  "pct7": -0.25
+ },
+ {
+  "key": "value:4869132:2026-12-23",
+  "at": "2026-12-23T19:31:45.720Z",
+  "type": "value",
+  "id": "4869132",
+  "name": "Reggie Virgil",
+  "mine": true,
+  "pct1": 0.078,
+  "pct7": 0.461
  }
 ]
