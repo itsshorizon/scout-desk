@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T00:19:48.820Z",
+ "at": "2026-12-23T05:50:01.299Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -2850,7 +2850,7 @@
    "abbr": "CHI",
    "opp": "GB",
    "home": true,
-   "implied": 26
+   "implied": 25.5
   },
   "4": {
    "date": "2026-12-26T21:30Z",
@@ -2898,7 +2898,7 @@
    "abbr": "GB",
    "opp": "CHI",
    "home": false,
-   "implied": 22.5
+   "implied": 22
   },
   "10": {
    "date": "2026-12-27T21:05Z",
@@ -2970,7 +2970,7 @@
    "abbr": "NO",
    "opp": "ARI",
    "home": true,
-   "implied": 25.5
+   "implied": 25.3
   },
   "19": {
    "date": "2026-12-29T01:15Z",
@@ -3002,7 +3002,7 @@
    "abbr": "ARI",
    "opp": "NO",
    "home": false,
-   "implied": 19
+   "implied": 19.3
   },
   "23": {
    "date": "2026-12-27T18:00Z",
@@ -3010,7 +3010,7 @@
    "abbr": "PIT",
    "opp": "CAR",
    "home": true,
-   "implied": 19.8
+   "implied": 20.3
   },
   "24": {
    "date": "2026-12-27T18:00Z",
@@ -3058,7 +3058,7 @@
    "abbr": "CAR",
    "opp": "PIT",
    "home": false,
-   "implied": 22.8
+   "implied": 23.3
   },
   "30": {
    "date": "2026-12-28T01:20Z",
