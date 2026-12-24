@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T00:09:36.518Z",
+ "at": "2026-12-24T05:54:29.385Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -2850,7 +2850,7 @@
    "abbr": "CHI",
    "opp": "GB",
    "home": true,
-   "implied": 25.5
+   "implied": 26
   },
   "4": {
    "date": "2026-12-26T21:30Z",
@@ -2858,7 +2858,7 @@
    "abbr": "CIN",
    "opp": "IND",
    "home": false,
-   "implied": 30.3
+   "implied": 30.5
   },
   "5": {
    "date": "2026-12-27T18:00Z",
@@ -2890,7 +2890,7 @@
    "abbr": "DET",
    "opp": "NYG",
    "home": true,
-   "implied": 28
+   "implied": 28.3
   },
   "9": {
    "date": "2026-12-25T18:00Z",
@@ -2898,7 +2898,7 @@
    "abbr": "GB",
    "opp": "CHI",
    "home": false,
-   "implied": 22
+   "implied": 22.5
   },
   "10": {
    "date": "2026-12-27T21:05Z",
@@ -2914,7 +2914,7 @@
    "abbr": "IND",
    "opp": "CIN",
    "home": true,
-   "implied": 23.3
+   "implied": 23
   },
   "12": {
    "date": "2026-12-27T21:25Z",
@@ -2962,7 +2962,7 @@
    "abbr": "NE",
    "opp": "NYJ",
    "home": false,
-   "implied": 19
+   "implied": 19.5
   },
   "18": {
    "date": "2026-12-27T18:00Z",
@@ -2970,7 +2970,7 @@
    "abbr": "NO",
    "opp": "ARI",
    "home": true,
-   "implied": 25.3
+   "implied": 25.5
   },
   "19": {
    "date": "2026-12-29T01:15Z",
@@ -2978,7 +2978,7 @@
    "abbr": "NYG",
    "opp": "DET",
    "home": false,
-   "implied": 22.5
+   "implied": 22.3
   },
   "20": {
    "date": "2026-12-27T18:00Z",
@@ -2986,7 +2986,7 @@
    "abbr": "NYJ",
    "opp": "NE",
    "home": true,
-   "implied": 21.5
+   "implied": 22
   },
   "21": {
    "date": "2026-12-25T01:15Z",
@@ -3002,7 +3002,7 @@
    "abbr": "ARI",
    "opp": "NO",
    "home": false,
-   "implied": 19.3
+   "implied": 19
   },
   "23": {
    "date": "2026-12-27T18:00Z",
