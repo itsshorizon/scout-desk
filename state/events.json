@@ -1,29 +1,5 @@
 [
  {
-  "key": "txn:adb1fcb0-ab86-4fe1-88ce-0f5336df8750",
-  "at": "2026-12-10T14:18:07.723Z",
-  "type": "move",
-  "teamId": 7,
-  "mine": false,
-  "bid": null,
-  "adds": [
-   {
-    "id": "4240391",
-    "name": "Tommy DeVito",
-    "teamId": 7
-   }
-  ],
-  "drops": [
-   {
-    "id": "4430841",
-    "name": "Carson Beck",
-    "teamId": 7
-   }
-  ],
-  "trades": [],
-  "touchesMyPlayer": false
- },
- {
   "key": "inj:3915511:14:QUESTIONABLE>ACTIVE",
   "at": "2026-12-11T06:31:23.993Z",
   "type": "injury",
@@ -5293,5 +5269,146 @@
   "starter": true,
   "from": "ACTIVE",
   "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4047365:16:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "injury",
+  "id": "4047365",
+  "name": "Josh Jacobs",
+  "pos": "RB",
+  "teamId": 6,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4248528:16:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "injury",
+  "id": "4248528",
+  "name": "Christian Watson",
+  "pos": "WR",
+  "teamId": 10,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4567156:16:DOUBTFUL>OUT",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "injury",
+  "id": "4567156",
+  "name": "Treylon Burks",
+  "pos": "WR",
+  "teamId": 9,
+  "mine": false,
+  "starter": false,
+  "from": "DOUBTFUL",
+  "to": "OUT"
+ },
+ {
+  "key": "inj:4880281:16:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "injury",
+  "id": "4880281",
+  "name": "Jordyn Tyson",
+  "pos": "WR",
+  "teamId": 1,
+  "mine": true,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "news:2576925:2026-12-23T20:52:17Z",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "news",
+  "id": "2576925",
+  "name": "Darren Waller",
+  "mine": true,
+  "headline": "Carolina listed Waller (knee) as a non-participant in Wednesday's practice.",
+  "when": "2026-12-23T20:52:17Z"
+ },
+ {
+  "key": "news:4686728:2026-12-23T18:54:46Z",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "news",
+  "id": "4686728",
+  "name": "Gunnar Helm",
+  "mine": true,
+  "headline": "Why Matt Bowen sees Gunnar Helm as a fantasy starter in Week 16",
+  "when": "2026-12-23T18:54:46Z"
+ },
+ {
+  "key": "news:4710855:2026-12-24T15:07:23Z",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "news",
+  "id": "4710855",
+  "name": "Konata Mumpfield",
+  "mine": true,
+  "headline": "Mumpfield is set to continue working as the Rams' top wide receiver Friday against Seattle, as Davante Adams (hamstring) has been ruled out for the contest, Nate Atkins of The Athletic reports.",
+  "when": "2026-12-24T15:07:23Z"
+ },
+ {
+  "key": "news:4880281:2026-12-23T21:56:35Z",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "news",
+  "id": "4880281",
+  "name": "Jordyn Tyson",
+  "mine": true,
+  "headline": "Tyson was limited at Wednesday's practice due to a knee injury, Ross Jackson of WWL-TV reports.",
+  "when": "2026-12-23T21:56:35Z"
+ },
+ {
+  "key": "value:3054212:2026-12-24",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "value",
+  "id": "3054212",
+  "name": "Jonnu Smith",
+  "mine": true,
+  "pct1": -0.131,
+  "pct7": 0.314
+ },
+ {
+  "key": "value:3122840:2026-12-24",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "value",
+  "id": "3122840",
+  "name": "Deshaun Watson",
+  "mine": true,
+  "pct1": -0.065,
+  "pct7": -0.027
+ },
+ {
+  "key": "value:4360635:2026-12-24",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "value",
+  "id": "4360635",
+  "name": "Chig Okonkwo",
+  "mine": true,
+  "pct1": -0.057,
+  "pct7": -0.116
+ },
+ {
+  "key": "value:4912274:2026-12-24",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "value",
+  "id": "4912274",
+  "name": "Sione Vaki",
+  "mine": true,
+  "pct1": -0.119,
+  "pct7": -0.102
+ },
+ {
+  "key": "trend:4239934:2026-12-24",
+  "at": "2026-12-24T19:28:22.514Z",
+  "type": "trending",
+  "id": "4239934",
+  "name": "A.J. Dillon",
+  "mine": false,
+  "adds24h": 26408
  }
 ]
