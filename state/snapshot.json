@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T06:29:51.614Z",
+ "at": "2026-12-25T19:16:08.235Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -1100,7 +1100,7 @@
     "slot": "BE",
     "pro": 9,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 1
    },
    {
     "id": "3042519",
@@ -1306,7 +1306,7 @@
     "id": "4568490",
     "name": "RJ Harvey",
     "pos": "RB",
-    "slot": "FLEX",
+    "slot": "RB",
     "pro": 7,
     "inj": "ACTIVE",
     "proj": 12.4
@@ -1324,7 +1324,7 @@
     "id": "4426385",
     "name": "Zach Charbonnet",
     "pos": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "pro": 26,
     "inj": "OUT",
     "proj": 0
@@ -1432,7 +1432,7 @@
     "id": "4597500",
     "name": "Adonai Mitchell",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 20,
     "inj": "ACTIVE",
     "proj": 8.5
@@ -2842,15 +2842,15 @@
    "abbr": "BUF",
    "opp": "DEN",
    "home": false,
-   "implied": 27.8
+   "implied": 28.3
   },
   "3": {
    "date": "2026-12-25T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "CHI",
    "opp": "GB",
    "home": true,
-   "implied": 25.3
+   "implied": null
   },
   "4": {
    "date": "2026-12-26T21:30Z",
@@ -2858,7 +2858,7 @@
    "abbr": "CIN",
    "opp": "IND",
    "home": false,
-   "implied": 30.5
+   "implied": 31
   },
   "5": {
    "date": "2026-12-27T18:00Z",
@@ -2874,7 +2874,7 @@
    "abbr": "DAL",
    "opp": "JAX",
    "home": true,
-   "implied": 25.5
+   "implied": 26
   },
   "7": {
    "date": "2026-12-25T21:30Z",
@@ -2882,7 +2882,7 @@
    "abbr": "DEN",
    "opp": "BUF",
    "home": true,
-   "implied": 24.8
+   "implied": 25.3
   },
   "8": {
    "date": "2026-12-29T01:15Z",
@@ -2894,11 +2894,11 @@
   },
   "9": {
    "date": "2026-12-25T18:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "GB",
    "opp": "CHI",
    "home": false,
-   "implied": 22.3
+   "implied": null
   },
   "10": {
    "date": "2026-12-27T21:05Z",
@@ -2914,7 +2914,7 @@
    "abbr": "IND",
    "opp": "CIN",
    "home": true,
-   "implied": 23
+   "implied": 22.5
   },
   "12": {
    "date": "2026-12-27T21:25Z",
@@ -2938,7 +2938,7 @@
    "abbr": "LAR",
    "opp": "SEA",
    "home": false,
-   "implied": 17.5
+   "implied": 17
   },
   "15": {
    "date": "2026-12-27T18:00Z",
@@ -3034,7 +3034,7 @@
    "abbr": "SEA",
    "opp": "LAR",
    "home": true,
-   "implied": 21
+   "implied": 20.5
   },
   "27": {
    "date": "2026-12-27T18:00Z",
@@ -3066,7 +3066,7 @@
    "abbr": "JAX",
    "opp": "DAL",
    "home": false,
-   "implied": 29
+   "implied": 29.5
   },
   "33": {
    "date": "2026-12-27T18:00Z",
