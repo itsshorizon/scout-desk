@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T00:02:08.398Z",
+ "at": "2026-12-25T05:46:50.596Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -255,7 +255,7 @@
     "slot": "BE",
     "pro": 29,
     "inj": "QUESTIONABLE",
-    "proj": 7.3
+    "proj": 0
    },
    {
     "id": "4360689",
@@ -428,7 +428,7 @@
     "slot": "RB",
     "pro": 17,
     "inj": "QUESTIONABLE",
-    "proj": 15.8
+    "proj": 17.1
    },
    {
     "id": "3046439",
@@ -610,7 +610,7 @@
     "slot": "WR",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 12.4
+    "proj": 13.1
    },
    {
     "id": "4882093",
@@ -643,7 +643,7 @@
     "id": "4569987",
     "name": "Jaylen Warren",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 23,
     "inj": "ACTIVE",
     "proj": 14
@@ -652,7 +652,7 @@
     "id": "16737",
     "name": "Mike Evans",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "pro": 25,
     "inj": "QUESTIONABLE",
     "proj": 12.4
@@ -664,7 +664,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 10.2
+    "proj": 12.2
    },
    {
     "id": "4373678",
@@ -787,7 +787,7 @@
     "id": "3915416",
     "name": "DJ Moore",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "WR",
     "pro": 2,
     "inj": "ACTIVE",
     "proj": 12.7
@@ -808,7 +808,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 6.3
    },
    {
     "id": "4686248",
@@ -882,7 +882,7 @@
     "slot": "FLEX",
     "pro": 16,
     "inj": "ACTIVE",
-    "proj": 14.1
+    "proj": 14.2
    },
    {
     "id": "2577417",
@@ -981,7 +981,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "QUESTIONABLE",
-    "proj": 7.4
+    "proj": 0
    },
    {
     "id": "5123663",
@@ -1008,7 +1008,7 @@
     "slot": "RB",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 1.2
    },
    {
     "id": "4686658",
@@ -1217,7 +1217,7 @@
     "slot": "BE",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 3.9
+    "proj": 4.5
    },
    {
     "id": "4883647",
@@ -1527,7 +1527,7 @@
     "slot": "BE",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 8.5
+    "proj": 9
    },
    {
     "id": "4035687",
@@ -1608,7 +1608,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 9.1
+    "proj": 9.7
    },
    {
     "id": "5083754",
@@ -1662,7 +1662,7 @@
     "slot": "BE",
     "pro": 17,
     "inj": "INJURY_RESERVE",
-    "proj": 2.9
+    "proj": 0
    },
    {
     "id": "4241389",
@@ -1853,7 +1853,7 @@
     "slot": "BE",
     "pro": 17,
     "inj": "ACTIVE",
-    "proj": 2.6
+    "proj": 3
    },
    {
     "id": "4432708",
@@ -1862,7 +1862,7 @@
     "slot": "WR",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 8.8
+    "proj": 9.4
    },
    {
     "id": "4603186",
@@ -2026,7 +2026,7 @@
     "slot": "FLEX",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 9.3
+    "proj": 9.4
    },
    {
     "id": "4569559",
@@ -2271,7 +2271,7 @@
     "slot": "FLEX",
     "pro": 29,
     "inj": "QUESTIONABLE",
-    "proj": 11.2
+    "proj": 11.3
    },
    {
     "id": "4696044",
@@ -2507,7 +2507,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "OUT",
-    "proj": 8.4
+    "proj": 0
    },
    {
     "id": "4427366",
@@ -2534,7 +2534,7 @@
     "slot": "BE",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 8.1
+    "proj": 11.6
    },
    {
     "id": "15864",
@@ -2734,7 +2734,7 @@
     "slot": "BE",
     "pro": 29,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 1.2
    },
    {
     "id": "4695404",
@@ -2752,7 +2752,7 @@
     "slot": "BE",
     "pro": 34,
     "inj": "ACTIVE",
-    "proj": 0
+    "proj": 6.4
    },
    {
     "id": "4597703",
@@ -2779,7 +2779,7 @@
     "slot": "FLEX",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 13.4
+    "proj": 13.3
    },
    {
     "id": "4685702",
@@ -2850,7 +2850,7 @@
    "abbr": "CHI",
    "opp": "GB",
    "home": true,
-   "implied": 25.8
+   "implied": 25.3
   },
   "4": {
    "date": "2026-12-26T21:30Z",
@@ -2898,7 +2898,7 @@
    "abbr": "GB",
    "opp": "CHI",
    "home": false,
-   "implied": 22.8
+   "implied": 22.3
   },
   "10": {
    "date": "2026-12-27T21:05Z",
@@ -2990,11 +2990,11 @@
   },
   "21": {
    "date": "2026-12-25T01:15Z",
-   "state": "pre",
+   "state": "post",
    "abbr": "PHI",
    "opp": "HOU",
    "home": true,
-   "implied": 14.8
+   "implied": null
   },
   "22": {
    "date": "2026-12-27T18:00Z",
@@ -3078,11 +3078,11 @@
   },
   "34": {
    "date": "2026-12-25T01:15Z",
-   "state": "pre",
+   "state": "post",
    "abbr": "HOU",
    "opp": "PHI",
    "home": false,
-   "implied": 20.8
+   "implied": null
   }
  }
 }
