@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T19:28:22.514Z",
+ "at": "2026-12-25T00:02:08.398Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -391,7 +391,7 @@
     "pos": "QB",
     "slot": "QB",
     "pro": 4,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 22.9
    },
    {
@@ -717,7 +717,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 4,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 6.9
    },
    {
@@ -1054,7 +1054,7 @@
     "pos": "QB",
     "slot": "QB",
     "pro": 30,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 23.1
    },
    {
@@ -1108,7 +1108,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 16,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 10.5
    },
    {
@@ -1263,7 +1263,7 @@
     "pos": "TE",
     "slot": "TE",
     "pro": 13,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 19.5
    },
    {
@@ -1326,7 +1326,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 26,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 0
    },
    {
@@ -1362,7 +1362,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 17,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 7.5
    },
    {
@@ -1688,7 +1688,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 24,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 7.6
    },
    {
@@ -1834,7 +1834,7 @@
     "pos": "RB",
     "slot": "FLEX",
     "pro": 22,
-    "inj": "INJURY_RESERVE",
+    "inj": "QUESTIONABLE",
     "proj": 9.6
    },
    {
@@ -2270,7 +2270,7 @@
     "pos": "WR",
     "slot": "FLEX",
     "pro": 29,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 11.2
    },
    {
@@ -2297,7 +2297,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 28,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 9.3
    },
    {
@@ -2506,7 +2506,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 34,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 8.4
    },
    {
@@ -2661,7 +2661,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 28,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 10.4
    },
    {
@@ -2850,7 +2850,7 @@
    "abbr": "CHI",
    "opp": "GB",
    "home": true,
-   "implied": 26
+   "implied": 25.8
   },
   "4": {
    "date": "2026-12-26T21:30Z",
@@ -2898,7 +2898,7 @@
    "abbr": "GB",
    "opp": "CHI",
    "home": false,
-   "implied": 22.5
+   "implied": 22.8
   },
   "10": {
    "date": "2026-12-27T21:05Z",
@@ -2994,7 +2994,7 @@
    "abbr": "PHI",
    "opp": "HOU",
    "home": true,
-   "implied": 14.5
+   "implied": 14.8
   },
   "22": {
    "date": "2026-12-27T18:00Z",
@@ -3082,7 +3082,7 @@
    "abbr": "HOU",
    "opp": "PHI",
    "home": false,
-   "implied": 21
+   "implied": 20.8
   }
  }
 }
