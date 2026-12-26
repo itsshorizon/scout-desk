@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T05:41:13.093Z",
+ "at": "2026-12-26T17:58:52.878Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -563,7 +563,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "OUT",
-    "proj": 0.9
+    "proj": 0
    },
    {
     "id": "4695193",
@@ -690,8 +690,8 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 23,
-    "inj": "QUESTIONABLE",
-    "proj": 8.8
+    "inj": "OUT",
+    "proj": 8.7
    },
    {
     "id": "2977187",
@@ -873,7 +873,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "ACTIVE",
-    "proj": 6.7
+    "proj": 7.6
    },
    {
     "id": "4036133",
@@ -918,7 +918,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 9
+    "proj": 10.2
    },
    {
     "id": "4576297",
@@ -954,7 +954,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "OUT",
-    "proj": 9.7
+    "proj": 0
    },
    {
     "id": "4808766",
@@ -1046,7 +1046,7 @@
     "slot": "RB",
     "pro": 24,
     "inj": "ACTIVE",
-    "proj": 15.3
+    "proj": 15.4
    },
    {
     "id": "4360310",
@@ -1264,7 +1264,7 @@
     "slot": "TE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 19.5
+    "proj": 20.3
    },
    {
     "id": "4047646",
@@ -1653,7 +1653,7 @@
     "slot": "FLEX",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 18.9
+    "proj": 19
    },
    {
     "id": "4432710",
@@ -1871,7 +1871,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 4.4
+    "proj": 5.6
    },
    {
     "id": "4688380",
@@ -1880,7 +1880,7 @@
     "slot": "BE",
     "pro": 10,
     "inj": "ACTIVE",
-    "proj": 24.5
+    "proj": 24.4
    },
    {
     "id": "4912218",
@@ -2017,7 +2017,7 @@
     "slot": "BE",
     "pro": 1,
     "inj": "ACTIVE",
-    "proj": 16.4
+    "proj": 16.5
    },
    {
     "id": "3117256",
@@ -2716,7 +2716,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 5
+    "proj": 6.1
    },
    {
     "id": "3915411",
@@ -2858,7 +2858,7 @@
    "abbr": "CIN",
    "opp": "IND",
    "home": false,
-   "implied": 31
+   "implied": 31.5
   },
   "5": {
    "date": "2026-12-27T18:00Z",
@@ -2914,7 +2914,7 @@
    "abbr": "IND",
    "opp": "CIN",
    "home": true,
-   "implied": 22.5
+   "implied": 22
   },
   "12": {
    "date": "2026-12-27T21:25Z",
@@ -2954,7 +2954,7 @@
    "abbr": "MIN",
    "opp": "WSH",
    "home": true,
-   "implied": 24.8
+   "implied": 24.3
   },
   "17": {
    "date": "2026-12-27T18:00Z",
@@ -2962,7 +2962,7 @@
    "abbr": "NE",
    "opp": "NYJ",
    "home": false,
-   "implied": 19.3
+   "implied": 19
   },
   "18": {
    "date": "2026-12-27T18:00Z",
@@ -2970,7 +2970,7 @@
    "abbr": "NO",
    "opp": "ARI",
    "home": true,
-   "implied": 25.5
+   "implied": 26
   },
   "19": {
    "date": "2026-12-29T01:15Z",
@@ -2986,7 +2986,7 @@
    "abbr": "NYJ",
    "opp": "NE",
    "home": true,
-   "implied": 22.3
+   "implied": 21.5
   },
   "21": {
    "date": "2026-12-25T01:15Z",
@@ -3002,7 +3002,7 @@
    "abbr": "ARI",
    "opp": "NO",
    "home": false,
-   "implied": 19
+   "implied": 19.5
   },
   "23": {
    "date": "2026-12-27T18:00Z",
@@ -3010,7 +3010,7 @@
    "abbr": "PIT",
    "opp": "CAR",
    "home": true,
-   "implied": 20
+   "implied": 19.8
   },
   "24": {
    "date": "2026-12-27T18:00Z",
@@ -3050,7 +3050,7 @@
    "abbr": "WSH",
    "opp": "MIN",
    "home": false,
-   "implied": 17.8
+   "implied": 17.3
   },
   "29": {
    "date": "2026-12-27T18:00Z",
@@ -3058,7 +3058,7 @@
    "abbr": "CAR",
    "opp": "PIT",
    "home": false,
-   "implied": 22.5
+   "implied": 22.8
   },
   "30": {
    "date": "2026-12-28T01:20Z",
