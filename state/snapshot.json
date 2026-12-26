@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T23:50:57.743Z",
+ "at": "2026-12-26T05:41:13.093Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -562,7 +562,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 30,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 0.9
    },
    {
@@ -618,7 +618,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 30,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 18.2
    },
    {
@@ -789,7 +789,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 2,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 12.7
    },
    {
@@ -2243,7 +2243,7 @@
     "pos": "TE",
     "slot": "TE",
     "pro": 2,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 9.2
    },
    {
@@ -2838,7 +2838,7 @@
   },
   "2": {
    "date": "2026-12-25T21:30Z",
-   "state": "in",
+   "state": "post",
    "abbr": "BUF",
    "opp": "DEN",
    "home": false,
@@ -2878,7 +2878,7 @@
   },
   "7": {
    "date": "2026-12-25T21:30Z",
-   "state": "in",
+   "state": "post",
    "abbr": "DEN",
    "opp": "BUF",
    "home": true,
@@ -2934,11 +2934,11 @@
   },
   "14": {
    "date": "2026-12-26T01:15Z",
-   "state": "pre",
+   "state": "post",
    "abbr": "LAR",
    "opp": "SEA",
    "home": false,
-   "implied": 17.5
+   "implied": null
   },
   "15": {
    "date": "2026-12-27T18:00Z",
@@ -3010,7 +3010,7 @@
    "abbr": "PIT",
    "opp": "CAR",
    "home": true,
-   "implied": 19.8
+   "implied": 20
   },
   "24": {
    "date": "2026-12-27T18:00Z",
@@ -3030,11 +3030,11 @@
   },
   "26": {
    "date": "2026-12-26T01:15Z",
-   "state": "pre",
+   "state": "post",
    "abbr": "SEA",
    "opp": "LAR",
    "home": true,
-   "implied": 21
+   "implied": null
   },
   "27": {
    "date": "2026-12-27T18:00Z",
@@ -3058,7 +3058,7 @@
    "abbr": "CAR",
    "opp": "PIT",
    "home": false,
-   "implied": 22.8
+   "implied": 22.5
   },
   "30": {
    "date": "2026-12-28T01:20Z",
