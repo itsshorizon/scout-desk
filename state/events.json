@@ -5371,5 +5371,44 @@
   "mine": true,
   "pct1": -0.069,
   "pct7": -0.264
+ },
+ {
+  "key": "inj:4040655:16:QUESTIONABLE>OUT",
+  "at": "2026-12-26T21:38:54.201Z",
+  "type": "injury",
+  "id": "4040655",
+  "name": "Darnell Mooney",
+  "pos": "WR",
+  "teamId": 5,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "OUT"
+ },
+ {
+  "key": "inj:4362238:16:QUESTIONABLE>OUT",
+  "at": "2026-12-26T21:38:54.201Z",
+  "type": "injury",
+  "id": "4362238",
+  "name": "Chase Brown",
+  "pos": "RB",
+  "teamId": 5,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "OUT"
+ },
+ {
+  "key": "inj:4429676:16:INJURY_RESERVE>QUESTIONABLE",
+  "at": "2026-12-26T21:38:54.201Z",
+  "type": "injury",
+  "id": "4429676",
+  "name": "Tyler Goodson",
+  "pos": "RB",
+  "teamId": 12,
+  "mine": false,
+  "starter": false,
+  "from": "INJURY_RESERVE",
+  "to": "QUESTIONABLE"
  }
 ]
