@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T01:20:57.263Z",
+ "at": "2026-12-27T05:30:15.334Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -2160,7 +2160,7 @@
     "id": "4430807",
     "name": "Bijan Robinson",
     "pos": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "pro": 1,
     "inj": "OUT",
     "proj": 0
@@ -2178,7 +2178,7 @@
     "id": "4426502",
     "name": "Drake London",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "pro": 1,
     "inj": "OUT",
     "proj": 0
@@ -2250,7 +2250,7 @@
     "id": "4870653",
     "name": "KC Concepcion",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "pro": 5,
     "inj": "ACTIVE",
     "proj": 11.2
@@ -2268,7 +2268,7 @@
     "id": "4695883",
     "name": "Jalen Coker",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 29,
     "inj": "QUESTIONABLE",
     "proj": 0
@@ -2277,7 +2277,7 @@
     "id": "4696044",
     "name": "Kaelon Black",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "pro": 25,
     "inj": "ACTIVE",
     "proj": 5.7
@@ -2304,7 +2304,7 @@
     "id": "4243331",
     "name": "Cade Otton",
     "pos": "TE",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 27,
     "inj": "ACTIVE",
     "proj": 10
@@ -2834,7 +2834,7 @@
    "abbr": "ATL",
    "opp": "TB",
    "home": true,
-   "implied": 19.3
+   "implied": 18.5
   },
   "2": {
    "date": "2026-12-25T21:30Z",
@@ -2874,7 +2874,7 @@
    "abbr": "DAL",
    "opp": "JAX",
    "home": true,
-   "implied": 26
+   "implied": 25.5
   },
   "7": {
    "date": "2026-12-25T21:30Z",
@@ -2950,7 +2950,7 @@
   },
   "16": {
    "date": "2026-12-27T01:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "MIN",
    "opp": "WSH",
    "home": true,
@@ -2970,7 +2970,7 @@
    "abbr": "NO",
    "opp": "ARI",
    "home": true,
-   "implied": 26
+   "implied": 25.8
   },
   "19": {
    "date": "2026-12-29T01:15Z",
@@ -3002,7 +3002,7 @@
    "abbr": "ARI",
    "opp": "NO",
    "home": false,
-   "implied": 19.5
+   "implied": 18.8
   },
   "23": {
    "date": "2026-12-27T18:00Z",
@@ -3042,11 +3042,11 @@
    "abbr": "TB",
    "opp": "ATL",
    "home": false,
-   "implied": 22.3
+   "implied": 22
   },
   "28": {
    "date": "2026-12-27T01:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "WSH",
    "opp": "MIN",
    "home": false,
@@ -3066,7 +3066,7 @@
    "abbr": "JAX",
    "opp": "DAL",
    "home": false,
-   "implied": 29.5
+   "implied": 29
   },
   "33": {
    "date": "2026-12-27T18:00Z",
