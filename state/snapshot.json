@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T20:47:17.606Z",
+ "at": "2026-12-27T22:49:33.453Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -1016,7 +1016,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 13,
-    "inj": "ACTIVE",
+    "inj": "OUT",
     "proj": 7.2
    },
    {
@@ -2830,7 +2830,7 @@
  "games": {
   "1": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "ATL",
    "opp": "TB",
    "home": true,
@@ -2862,7 +2862,7 @@
   },
   "5": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "CLE",
    "opp": "BAL",
    "home": false,
@@ -2902,11 +2902,11 @@
   },
   "10": {
    "date": "2026-12-27T21:05Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "TEN",
    "opp": "LV",
    "home": false,
-   "implied": 25
+   "implied": null
   },
   "11": {
    "date": "2026-12-26T21:30Z",
@@ -2918,19 +2918,19 @@
   },
   "12": {
    "date": "2026-12-27T21:25Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "KC",
    "opp": "SF",
    "home": true,
-   "implied": 22.5
+   "implied": null
   },
   "13": {
    "date": "2026-12-27T21:05Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "LV",
    "opp": "TEN",
    "home": true,
-   "implied": 27.5
+   "implied": null
   },
   "14": {
    "date": "2026-12-26T01:15Z",
@@ -2942,7 +2942,7 @@
   },
   "15": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "MIA",
    "opp": "LAC",
    "home": true,
@@ -2958,7 +2958,7 @@
   },
   "17": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "NE",
    "opp": "NYJ",
    "home": false,
@@ -2966,7 +2966,7 @@
   },
   "18": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "NO",
    "opp": "ARI",
    "home": true,
@@ -2982,7 +2982,7 @@
   },
   "20": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "NYJ",
    "opp": "NE",
    "home": true,
@@ -2998,7 +2998,7 @@
   },
   "22": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "ARI",
    "opp": "NO",
    "home": false,
@@ -3006,7 +3006,7 @@
   },
   "23": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "PIT",
    "opp": "CAR",
    "home": true,
@@ -3014,7 +3014,7 @@
   },
   "24": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "LAC",
    "opp": "MIA",
    "home": false,
@@ -3022,11 +3022,11 @@
   },
   "25": {
    "date": "2026-12-27T21:25Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "SF",
    "opp": "KC",
    "home": false,
-   "implied": 25
+   "implied": null
   },
   "26": {
    "date": "2026-12-26T01:15Z",
@@ -3038,7 +3038,7 @@
   },
   "27": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "TB",
    "opp": "ATL",
    "home": false,
@@ -3054,7 +3054,7 @@
   },
   "29": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "CAR",
    "opp": "PIT",
    "home": false,
@@ -3070,7 +3070,7 @@
   },
   "33": {
    "date": "2026-12-27T18:00Z",
-   "state": "in",
+   "state": "post",
    "abbr": "BAL",
    "opp": "CLE",
    "home": true,

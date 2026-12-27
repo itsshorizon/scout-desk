@@ -5488,5 +5488,18 @@
   "mine": true,
   "pct1": -0.066,
   "pct7": -0.154
+ },
+ {
+  "key": "inj:4686658:16:ACTIVE>OUT",
+  "at": "2026-12-27T22:49:33.453Z",
+  "type": "injury",
+  "id": "4686658",
+  "name": "Mike Washington Jr.",
+  "pos": "RB",
+  "teamId": 4,
+  "mine": false,
+  "starter": false,
+  "from": "ACTIVE",
+  "to": "OUT"
  }
 ]
