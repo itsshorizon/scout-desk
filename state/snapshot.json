@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T21:38:54.201Z",
+ "at": "2026-12-27T01:20:57.263Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -183,7 +183,7 @@
     "slot": "WR",
     "pro": 18,
     "inj": "ACTIVE",
-    "proj": 15.5
+    "proj": 15.4
    },
    {
     "id": "4871023",
@@ -198,7 +198,7 @@
     "id": "4426388",
     "name": "Jameson Williams",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 8,
     "inj": "ACTIVE",
     "proj": 13.1
@@ -288,7 +288,7 @@
     "id": "4569618",
     "name": "Garrett Wilson",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 20,
     "inj": "ACTIVE",
     "proj": 12.5
@@ -464,7 +464,7 @@
     "slot": "FLEX",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 16.7
+    "proj": 16.6
    },
    {
     "id": "4428557",
@@ -637,7 +637,7 @@
     "slot": "TE",
     "pro": 5,
     "inj": "ACTIVE",
-    "proj": 14.3
+    "proj": 14.2
    },
    {
     "id": "4569987",
@@ -1163,7 +1163,7 @@
     "slot": "BE",
     "pro": 19,
     "inj": "OUT",
-    "proj": 5.8
+    "proj": 0
    },
    {
     "id": "4715355",
@@ -1599,7 +1599,7 @@
     "slot": "BE",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 7.6
+    "proj": 8.1
    },
    {
     "id": "4686422",
@@ -1907,7 +1907,7 @@
     "slot": "BE",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 3.4
+    "proj": 3.9
    },
    {
     "id": "4567156",
@@ -2489,7 +2489,7 @@
     "slot": "BE",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 7.6
+    "proj": 7.7
    },
    {
     "id": "3930086",
@@ -2617,7 +2617,7 @@
     "slot": "RB",
     "pro": 19,
     "inj": "ACTIVE",
-    "proj": 9.9
+    "proj": 10
    },
    {
     "id": "4426354",
@@ -2834,7 +2834,7 @@
    "abbr": "ATL",
    "opp": "TB",
    "home": true,
-   "implied": 19
+   "implied": 19.3
   },
   "2": {
    "date": "2026-12-25T21:30Z",
@@ -2854,7 +2854,7 @@
   },
   "4": {
    "date": "2026-12-26T21:30Z",
-   "state": "in",
+   "state": "post",
    "abbr": "CIN",
    "opp": "IND",
    "home": false,
@@ -2910,7 +2910,7 @@
   },
   "11": {
    "date": "2026-12-26T21:30Z",
-   "state": "in",
+   "state": "post",
    "abbr": "IND",
    "opp": "CIN",
    "home": true,
@@ -2950,11 +2950,11 @@
   },
   "16": {
    "date": "2026-12-27T01:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "MIN",
    "opp": "WSH",
    "home": true,
-   "implied": 24.3
+   "implied": null
   },
   "17": {
    "date": "2026-12-27T18:00Z",
@@ -3042,15 +3042,15 @@
    "abbr": "TB",
    "opp": "ATL",
    "home": false,
-   "implied": 22.5
+   "implied": 22.3
   },
   "28": {
    "date": "2026-12-27T01:00Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "WSH",
    "opp": "MIN",
    "home": false,
-   "implied": 17.3
+   "implied": null
   },
   "29": {
    "date": "2026-12-27T18:00Z",
