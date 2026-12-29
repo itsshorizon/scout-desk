@@ -4992,5 +4992,92 @@
   "mine": true,
   "headline": "Sadiq caught four of five targets for 30 yards during Sunday's 34-0 win over the Patriots.",
   "when": "2026-12-28T00:23:50Z"
+ },
+ {
+  "key": "inj:4361529:16:QUESTIONABLE>OUT",
+  "at": "2026-12-29T06:56:44.175Z",
+  "type": "injury",
+  "id": "4361529",
+  "name": "Isiah Pacheco",
+  "pos": "RB",
+  "teamId": 3,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "OUT"
+ },
+ {
+  "key": "inj:4362238:16:OUT>ACTIVE",
+  "at": "2026-12-29T06:56:44.175Z",
+  "type": "injury",
+  "id": "4362238",
+  "name": "Chase Brown",
+  "pos": "RB",
+  "teamId": 5,
+  "mine": false,
+  "starter": true,
+  "from": "OUT",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4374302:16:QUESTIONABLE>ACTIVE",
+  "at": "2026-12-29T06:56:44.175Z",
+  "type": "injury",
+  "id": "4374302",
+  "name": "Amon-Ra St. Brown",
+  "pos": "WR",
+  "teamId": 2,
+  "mine": false,
+  "starter": true,
+  "from": "QUESTIONABLE",
+  "to": "ACTIVE"
+ },
+ {
+  "key": "inj:4429795:16:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-29T06:56:44.175Z",
+  "type": "injury",
+  "id": "4429795",
+  "name": "Jahmyr Gibbs",
+  "pos": "RB",
+  "teamId": 1,
+  "mine": true,
+  "starter": true,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4433970:16:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-29T06:56:44.175Z",
+  "type": "injury",
+  "id": "4433970",
+  "name": "J.J. McCarthy",
+  "pos": "QB",
+  "teamId": 10,
+  "mine": false,
+  "starter": true,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:5123663:16:ACTIVE>OUT",
+  "at": "2026-12-29T06:56:44.175Z",
+  "type": "injury",
+  "id": "5123663",
+  "name": "Isaac TeSlaa",
+  "pos": "WR",
+  "teamId": 4,
+  "mine": false,
+  "starter": false,
+  "from": "ACTIVE",
+  "to": "OUT"
+ },
+ {
+  "key": "trend:4036335:2026-12-29",
+  "at": "2026-12-29T06:56:44.175Z",
+  "type": "trending",
+  "id": "4036335",
+  "name": "Player 4036335",
+  "mine": false,
+  "adds24h": 8008
  }
 ]

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T23:18:19.248Z",
+ "at": "2026-12-29T06:56:44.175Z",
  "myTeamId": 1,
  "week": 16,
  "slots": {
@@ -164,7 +164,7 @@
     "pos": "RB",
     "slot": "FLEX",
     "pro": 8,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 26.5
    },
    {
@@ -400,7 +400,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 8,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 15.4
    },
    {
@@ -717,7 +717,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 4,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 16
    },
    {
@@ -735,7 +735,7 @@
     "pos": "RB",
     "slot": "IR",
     "pro": 8,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 2
    },
    {
@@ -989,7 +989,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 8,
-    "inj": "ACTIVE",
+    "inj": "OUT",
     "proj": 6.7
    },
    {
@@ -1180,7 +1180,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 4,
-    "inj": "OUT",
+    "inj": "ACTIVE",
     "proj": 0
    },
    {
@@ -2124,7 +2124,7 @@
     "pos": "QB",
     "slot": "QB",
     "pro": 19,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 17.3
    },
    {
@@ -2886,11 +2886,11 @@
   },
   "8": {
    "date": "2026-12-29T01:15Z",
-   "state": "pre",
+   "state": "post",
    "abbr": "DET",
    "opp": "NYG",
    "home": true,
-   "implied": 28.8
+   "implied": null
   },
   "9": {
    "date": "2026-12-25T18:00Z",
@@ -2974,11 +2974,11 @@
   },
   "19": {
    "date": "2026-12-29T01:15Z",
-   "state": "pre",
+   "state": "post",
    "abbr": "NYG",
    "opp": "DET",
    "home": false,
-   "implied": 21.8
+   "implied": null
   },
   "20": {
    "date": "2026-12-27T18:00Z",
