@@ -4870,5 +4870,53 @@
   "name": "Jameis Winston",
   "mine": false,
   "adds24h": 29891
+ },
+ {
+  "key": "inj:2976212:17:ACTIVE>QUESTIONABLE",
+  "at": "2026-12-30T01:49:48.289Z",
+  "type": "injury",
+  "id": "2976212",
+  "name": "Stefon Diggs",
+  "pos": "WR",
+  "teamId": 14,
+  "mine": false,
+  "starter": true,
+  "from": "ACTIVE",
+  "to": "QUESTIONABLE"
+ },
+ {
+  "key": "inj:4429086:17:QUESTIONABLE>INJURY_RESERVE",
+  "at": "2026-12-30T01:49:48.289Z",
+  "type": "injury",
+  "id": "4429086",
+  "name": "Michael Mayer",
+  "pos": "TE",
+  "teamId": 4,
+  "mine": false,
+  "starter": false,
+  "from": "QUESTIONABLE",
+  "to": "INJURY_RESERVE"
+ },
+ {
+  "key": "inj:4608686:17:DOUBTFUL>OUT",
+  "at": "2026-12-30T01:49:48.289Z",
+  "type": "injury",
+  "id": "4608686",
+  "name": "Kyle Monangai",
+  "pos": "RB",
+  "teamId": 1,
+  "mine": true,
+  "starter": false,
+  "from": "DOUBTFUL",
+  "to": "OUT"
+ },
+ {
+  "key": "trend:2969939:2026-12-30",
+  "at": "2026-12-30T01:49:48.289Z",
+  "type": "trending",
+  "id": "2969939",
+  "name": "Jameis Winston",
+  "mine": false,
+  "adds24h": 52060
  }
 ]

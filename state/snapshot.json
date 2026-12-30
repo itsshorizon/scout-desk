@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T20:42:47.199Z",
+ "at": "2026-12-30T01:49:48.289Z",
  "myTeamId": 1,
  "week": 17,
  "slots": {
@@ -270,9 +270,9 @@
     "id": "4608686",
     "name": "Kyle Monangai",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "IR",
     "pro": 3,
-    "inj": "DOUBTFUL",
+    "inj": "OUT",
     "proj": 0
    },
    {
@@ -944,7 +944,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 13,
-    "inj": "QUESTIONABLE",
+    "inj": "INJURY_RESERVE",
     "proj": 10
    },
    {
@@ -2652,7 +2652,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 28,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 9.1
    },
    {
@@ -2833,7 +2833,7 @@
    "abbr": "BUF",
    "opp": "MIA",
    "home": false,
-   "implied": 30
+   "implied": 30.5
   },
   "3": {
    "date": "2027-01-03T21:25Z",
@@ -2841,7 +2841,7 @@
    "abbr": "CHI",
    "opp": "DET",
    "home": true,
-   "implied": 27
+   "implied": 27.5
   },
   "4": {
    "date": "2027-01-01T01:15Z",
@@ -2849,7 +2849,7 @@
    "abbr": "CIN",
    "opp": "BAL",
    "home": true,
-   "implied": 30
+   "implied": 31
   },
   "5": {
    "date": "2027-01-03T18:00Z",
@@ -2881,7 +2881,7 @@
    "abbr": "DET",
    "opp": "CHI",
    "home": false,
-   "implied": 22.5
+   "implied": 22
   },
   "9": {
    "date": "2027-01-05T01:15Z",
@@ -2897,7 +2897,7 @@
    "abbr": "TEN",
    "opp": "PIT",
    "home": true,
-   "implied": 18
+   "implied": 17.5
   },
   "11": {
    "date": "2027-01-03T18:00Z",
@@ -2921,7 +2921,7 @@
    "abbr": "LV",
    "opp": "ARI",
    "home": false,
-   "implied": 26
+   "implied": 26.3
   },
   "14": {
    "date": "2027-01-03T18:00Z",
@@ -2937,7 +2937,7 @@
    "abbr": "MIA",
    "opp": "BUF",
    "home": true,
-   "implied": 13.5
+   "implied": 13
   },
   "16": {
    "date": "2027-01-03T18:00Z",
@@ -2993,7 +2993,7 @@
    "abbr": "ARI",
    "opp": "LV",
    "home": true,
-   "implied": 20.5
+   "implied": 20.3
   },
   "23": {
    "date": "2027-01-03T18:00Z",
@@ -3001,7 +3001,7 @@
    "abbr": "PIT",
    "opp": "TEN",
    "home": false,
-   "implied": 19.5
+   "implied": 20
   },
   "24": {
    "date": "2027-01-03T01:00Z",
@@ -3025,7 +3025,7 @@
    "abbr": "SEA",
    "opp": "CAR",
    "home": false,
-   "implied": 24.3
+   "implied": 24.5
   },
   "27": {
    "date": "2027-01-03T18:00Z",
@@ -3041,7 +3041,7 @@
    "abbr": "WSH",
    "opp": "JAX",
    "home": false,
-   "implied": 19.5
+   "implied": 18.5
   },
   "29": {
    "date": "2027-01-03T18:00Z",
@@ -3049,7 +3049,7 @@
    "abbr": "CAR",
    "opp": "SEA",
    "home": true,
-   "implied": 21.3
+   "implied": 21
   },
   "30": {
    "date": "2027-01-02T21:30Z",
@@ -3057,7 +3057,7 @@
    "abbr": "JAX",
    "opp": "WSH",
    "home": true,
-   "implied": 26
+   "implied": 25
   },
   "33": {
    "date": "2027-01-01T01:15Z",
@@ -3065,7 +3065,7 @@
    "abbr": "BAL",
    "opp": "CIN",
    "home": false,
-   "implied": 21.5
+   "implied": 20.5
   },
   "34": {
    "date": "2027-01-05T01:15Z",
