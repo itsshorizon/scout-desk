@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:01:20.153Z",
+ "at": "2026-12-30T20:09:47.157Z",
  "myTeamId": 1,
  "week": 17,
  "slots": {
@@ -20,7 +20,7 @@
    "l": 6,
    "t": 0,
    "pf": 1971,
-   "waiverRank": 10,
+   "waiverRank": 11,
    "faabLeft": null
   },
   "2": {
@@ -44,7 +44,7 @@
    "l": 4,
    "t": 0,
    "pf": 1757,
-   "waiverRank": 11,
+   "waiverRank": 10,
    "faabLeft": null
   },
   "4": {
@@ -303,15 +303,6 @@
     "proj": 6.4
    },
    {
-    "id": "4360438",
-    "name": "Brandon Aiyuk",
-    "pos": "WR",
-    "slot": "BE",
-    "pro": 0,
-    "inj": "ACTIVE",
-    "proj": 0
-   },
-   {
     "id": "4710855",
     "name": "Konata Mumpfield",
     "pos": "WR",
@@ -373,6 +364,15 @@
     "pro": 22,
     "inj": "ACTIVE",
     "proj": 10.5
+   },
+   {
+    "id": "4714771",
+    "name": "Drew Allar",
+    "pos": "QB",
+    "slot": "BE",
+    "pro": 23,
+    "inj": "ACTIVE",
+    "proj": 17
    }
   ],
   "2": [
@@ -418,7 +418,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 17,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 15.7
    },
    {
@@ -708,7 +708,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 4,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 8.7
    },
    {
@@ -2555,15 +2555,6 @@
     "proj": 1.3
    },
    {
-    "id": "4431268",
-    "name": "Chimere Dike",
-    "pos": "WR",
-    "slot": "BE",
-    "pro": 10,
-    "inj": "INJURY_RESERVE",
-    "proj": 0
-   },
-   {
     "id": "4241463",
     "name": "Jerry Jeudy",
     "pos": "WR",
@@ -2580,6 +2571,15 @@
     "pro": 15,
     "inj": "ACTIVE",
     "proj": 2.8
+   },
+   {
+    "id": "4360516",
+    "name": "Tyrone Tracy Jr.",
+    "pos": "RB",
+    "slot": "BE",
+    "pro": 19,
+    "inj": "ACTIVE",
+    "proj": 9.9
    }
   ],
   "14": [
@@ -2825,7 +2825,7 @@
    "abbr": "ATL",
    "opp": "NO",
    "home": true,
-   "implied": 20.8
+   "implied": 21
   },
   "2": {
    "date": "2027-01-03T18:00Z",
@@ -2833,7 +2833,7 @@
    "abbr": "BUF",
    "opp": "MIA",
    "home": false,
-   "implied": 30.5
+   "implied": 29.5
   },
   "3": {
    "date": "2027-01-03T21:25Z",
@@ -2857,7 +2857,7 @@
    "abbr": "CLE",
    "opp": "IND",
    "home": true,
-   "implied": 22.5
+   "implied": 23
   },
   "6": {
    "date": "2027-01-03T18:00Z",
@@ -2865,7 +2865,7 @@
    "abbr": "DAL",
    "opp": "NYG",
    "home": true,
-   "implied": 28.5
+   "implied": 28.3
   },
   "7": {
    "date": "2027-01-04T01:20Z",
@@ -2897,7 +2897,7 @@
    "abbr": "TEN",
    "opp": "PIT",
    "home": true,
-   "implied": 17.5
+   "implied": 18
   },
   "11": {
    "date": "2027-01-03T18:00Z",
@@ -2905,7 +2905,7 @@
    "abbr": "IND",
    "opp": "CLE",
    "home": false,
-   "implied": 18
+   "implied": 17.5
   },
   "12": {
    "date": "2027-01-03T01:00Z",
@@ -2921,7 +2921,7 @@
    "abbr": "LV",
    "opp": "ARI",
    "home": false,
-   "implied": 26.3
+   "implied": 26
   },
   "14": {
    "date": "2027-01-03T18:00Z",
@@ -2937,7 +2937,7 @@
    "abbr": "MIA",
    "opp": "BUF",
    "home": true,
-   "implied": 13
+   "implied": 14
   },
   "16": {
    "date": "2027-01-03T18:00Z",
@@ -2945,7 +2945,7 @@
    "abbr": "MIN",
    "opp": "NYJ",
    "home": false,
-   "implied": 21
+   "implied": 21.5
   },
   "17": {
    "date": "2027-01-04T01:20Z",
@@ -2961,7 +2961,7 @@
    "abbr": "NO",
    "opp": "ATL",
    "home": false,
-   "implied": 23.8
+   "implied": 23.5
   },
   "19": {
    "date": "2027-01-03T18:00Z",
@@ -2969,7 +2969,7 @@
    "abbr": "NYG",
    "opp": "DAL",
    "home": false,
-   "implied": 25
+   "implied": 25.3
   },
   "20": {
    "date": "2027-01-03T18:00Z",
@@ -2977,7 +2977,7 @@
    "abbr": "NYJ",
    "opp": "MIN",
    "home": true,
-   "implied": 16.5
+   "implied": 17
   },
   "21": {
    "date": "2027-01-03T21:25Z",
@@ -2985,7 +2985,7 @@
    "abbr": "PHI",
    "opp": "SF",
    "home": false,
-   "implied": 12
+   "implied": 12.5
   },
   "22": {
    "date": "2027-01-03T21:05Z",
@@ -2993,7 +2993,7 @@
    "abbr": "ARI",
    "opp": "LV",
    "home": true,
-   "implied": 20.3
+   "implied": 20.5
   },
   "23": {
    "date": "2027-01-03T18:00Z",
@@ -3001,7 +3001,7 @@
    "abbr": "PIT",
    "opp": "TEN",
    "home": false,
-   "implied": 20
+   "implied": 20.5
   },
   "24": {
    "date": "2027-01-03T01:00Z",
@@ -3017,7 +3017,7 @@
    "abbr": "SF",
    "opp": "PHI",
    "home": true,
-   "implied": 28.5
+   "implied": 29
   },
   "26": {
    "date": "2027-01-03T18:00Z",
