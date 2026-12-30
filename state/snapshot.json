@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T01:49:48.289Z",
+ "at": "2026-12-30T06:01:20.153Z",
  "myTeamId": 1,
  "week": 17,
  "slots": {
@@ -192,7 +192,7 @@
     "slot": "WR",
     "pro": 10,
     "inj": "QUESTIONABLE",
-    "proj": 15.3
+    "proj": 14.7
    },
    {
     "id": "4426388",
@@ -228,7 +228,7 @@
     "slot": "BE",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 7.7
+    "proj": 8.2
    },
    {
     "id": "5083315",
@@ -437,7 +437,7 @@
     "slot": "BE",
     "pro": 12,
     "inj": "QUESTIONABLE",
-    "proj": 4.7
+    "proj": 4.8
    },
    {
     "id": "4362249",
@@ -482,7 +482,7 @@
     "slot": "BE",
     "pro": 10,
     "inj": "ACTIVE",
-    "proj": 3.2
+    "proj": 3.7
    },
    {
     "id": "3912547",
@@ -909,7 +909,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 7.9
+    "proj": 8.5
    },
    {
     "id": "4576297",
@@ -945,7 +945,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "INJURY_RESERVE",
-    "proj": 10
+    "proj": 0
    },
    {
     "id": "4808766",
@@ -1255,7 +1255,7 @@
     "slot": "TE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 19.7
+    "proj": 20.5
    },
    {
     "id": "4047646",
@@ -1473,7 +1473,7 @@
     "slot": "WR",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 21
+    "proj": 20.9
    },
    {
     "id": "4379399",
@@ -1862,7 +1862,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 3.1
+    "proj": 3.7
    },
    {
     "id": "4688380",
@@ -1981,7 +1981,7 @@
     "slot": "BE",
     "pro": 9,
     "inj": "ACTIVE",
-    "proj": 14.7
+    "proj": 14.6
    },
    {
     "id": "4038815",
@@ -2435,7 +2435,7 @@
     "slot": "RB",
     "pro": 10,
     "inj": "ACTIVE",
-    "proj": 16
+    "proj": 16.1
    },
    {
     "id": "15847",
@@ -2516,7 +2516,7 @@
     "slot": "WR",
     "pro": 21,
     "inj": "ACTIVE",
-    "proj": 15
+    "proj": 14.5
    },
    {
     "id": "4372780",
@@ -2707,7 +2707,7 @@
     "slot": "BE",
     "pro": 13,
     "inj": "ACTIVE",
-    "proj": 4.8
+    "proj": 5.3
    },
    {
     "id": "3915411",
@@ -2873,7 +2873,7 @@
    "abbr": "DEN",
    "opp": "NE",
    "home": false,
-   "implied": 20.8
+   "implied": 20.5
   },
   "8": {
    "date": "2027-01-03T21:25Z",
@@ -2953,7 +2953,7 @@
    "abbr": "NE",
    "opp": "DEN",
    "home": true,
-   "implied": 17.8
+   "implied": 18
   },
   "18": {
    "date": "2027-01-03T18:00Z",
