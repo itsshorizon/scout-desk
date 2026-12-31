@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T06:01:57.853Z",
+ "at": "2026-12-31T20:28:57.772Z",
  "myTeamId": 1,
  "week": 17,
  "slots": {
@@ -165,7 +165,7 @@
     "slot": "RB",
     "pro": 8,
     "inj": "ACTIVE",
-    "proj": 24.5
+    "proj": 24.6
    },
    {
     "id": "4567048",
@@ -383,7 +383,7 @@
     "slot": "QB",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 24.7
+    "proj": 24.8
    },
    {
     "id": "4374302",
@@ -392,7 +392,7 @@
     "slot": "WR",
     "pro": 8,
     "inj": "ACTIVE",
-    "proj": 18.2
+    "proj": 18.3
    },
    {
     "id": "4361579",
@@ -436,7 +436,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 12,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 4.8
    },
    {
@@ -545,7 +545,7 @@
     "slot": "BE",
     "pro": 6,
     "inj": "ACTIVE",
-    "proj": 4.1
+    "proj": 4.7
    },
    {
     "id": "4911851",
@@ -654,7 +654,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 34,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 9.9
    },
    {
@@ -1473,7 +1473,7 @@
     "slot": "WR",
     "pro": 4,
     "inj": "ACTIVE",
-    "proj": 20.9
+    "proj": 21
    },
    {
     "id": "4379399",
@@ -1608,7 +1608,7 @@
     "slot": "BE",
     "pro": 6,
     "inj": "ACTIVE",
-    "proj": 7.3
+    "proj": 7.2
    },
    {
     "id": "4259147",
@@ -1715,7 +1715,7 @@
     "id": "4567750",
     "name": "Emeka Egbuka",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 27,
     "inj": "ACTIVE",
     "proj": 10
@@ -1751,7 +1751,7 @@
     "id": "4710714",
     "name": "De'Zhaun Stribling",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 25,
     "inj": "INJURY_RESERVE",
     "proj": 0
@@ -1906,7 +1906,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 28,
-    "inj": "QUESTIONABLE",
+    "inj": "OUT",
     "proj": 5.4
    },
    {
@@ -2833,7 +2833,7 @@
    "abbr": "BUF",
    "opp": "MIA",
    "home": false,
-   "implied": 29.5
+   "implied": 30
   },
   "3": {
    "date": "2027-01-03T21:25Z",
@@ -2841,7 +2841,7 @@
    "abbr": "CHI",
    "opp": "DET",
    "home": true,
-   "implied": 28
+   "implied": 27.5
   },
   "4": {
    "date": "2027-01-01T01:15Z",
@@ -2849,7 +2849,7 @@
    "abbr": "CIN",
    "opp": "BAL",
    "home": true,
-   "implied": 31.5
+   "implied": 31
   },
   "5": {
    "date": "2027-01-03T18:00Z",
@@ -2857,7 +2857,7 @@
    "abbr": "CLE",
    "opp": "IND",
    "home": true,
-   "implied": 23.3
+   "implied": 24
   },
   "6": {
    "date": "2027-01-03T18:00Z",
@@ -2881,7 +2881,7 @@
    "abbr": "DET",
    "opp": "CHI",
    "home": false,
-   "implied": 22.5
+   "implied": 22
   },
   "9": {
    "date": "2027-01-05T01:15Z",
@@ -2889,7 +2889,7 @@
    "abbr": "GB",
    "opp": "HOU",
    "home": true,
-   "implied": 22.5
+   "implied": 22
   },
   "10": {
    "date": "2027-01-03T18:00Z",
@@ -2905,7 +2905,7 @@
    "abbr": "IND",
    "opp": "CLE",
    "home": false,
-   "implied": 17.3
+   "implied": 17.5
   },
   "12": {
    "date": "2027-01-03T01:00Z",
@@ -2913,7 +2913,7 @@
    "abbr": "KC",
    "opp": "LAC",
    "home": false,
-   "implied": 25.5
+   "implied": 26
   },
   "13": {
    "date": "2027-01-03T21:05Z",
@@ -2921,7 +2921,7 @@
    "abbr": "LV",
    "opp": "ARI",
    "home": false,
-   "implied": 26.3
+   "implied": 26
   },
   "14": {
    "date": "2027-01-03T18:00Z",
@@ -2937,7 +2937,7 @@
    "abbr": "MIA",
    "opp": "BUF",
    "home": true,
-   "implied": 14
+   "implied": 13.5
   },
   "16": {
    "date": "2027-01-03T18:00Z",
@@ -2945,7 +2945,7 @@
    "abbr": "MIN",
    "opp": "NYJ",
    "home": false,
-   "implied": 21.5
+   "implied": 21
   },
   "17": {
    "date": "2027-01-04T01:20Z",
@@ -2977,7 +2977,7 @@
    "abbr": "NYJ",
    "opp": "MIN",
    "home": true,
-   "implied": 17
+   "implied": 17.5
   },
   "21": {
    "date": "2027-01-03T21:25Z",
@@ -2993,7 +2993,7 @@
    "abbr": "ARI",
    "opp": "LV",
    "home": true,
-   "implied": 20.3
+   "implied": 20.5
   },
   "23": {
    "date": "2027-01-03T18:00Z",
@@ -3009,7 +3009,7 @@
    "abbr": "LAC",
    "opp": "KC",
    "home": true,
-   "implied": 18
+   "implied": 18.5
   },
   "25": {
    "date": "2027-01-03T21:25Z",
@@ -3065,7 +3065,7 @@
    "abbr": "BAL",
    "opp": "CIN",
    "home": false,
-   "implied": 20
+   "implied": 20.5
   },
   "34": {
    "date": "2027-01-05T01:15Z",
@@ -3073,7 +3073,7 @@
    "abbr": "HOU",
    "opp": "GB",
    "home": false,
-   "implied": 19
+   "implied": 18.5
   }
  }
 }
