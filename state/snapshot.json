@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T20:09:47.157Z",
+ "at": "2026-12-31T01:36:38.547Z",
  "myTeamId": 1,
  "week": 17,
  "slots": {
@@ -164,7 +164,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 8,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 24.5
    },
    {
@@ -263,7 +263,7 @@
     "pos": "QB",
     "slot": "IR",
     "pro": 18,
-    "inj": "OUT",
+    "inj": "INJURY_RESERVE",
     "proj": 0
    },
    {
@@ -344,7 +344,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 8,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 2.7
    },
    {
@@ -526,7 +526,7 @@
     "pos": "RB",
     "slot": "FLEX",
     "pro": 15,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 13.1
    },
    {
@@ -634,7 +634,7 @@
     "id": "4569987",
     "name": "Jaylen Warren",
     "pos": "RB",
-    "slot": "BE",
+    "slot": "FLEX",
     "pro": 23,
     "inj": "ACTIVE",
     "proj": 13.7
@@ -643,7 +643,7 @@
     "id": "16737",
     "name": "Mike Evans",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 25,
     "inj": "QUESTIONABLE",
     "proj": 13.1
@@ -726,7 +726,7 @@
     "pos": "RB",
     "slot": "IR",
     "pro": 8,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 1.6
    },
    {
@@ -807,7 +807,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 30,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 2.5
    }
   ],
@@ -827,7 +827,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 22,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 17.4
    },
    {
@@ -1144,7 +1144,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 26,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 9.1
    },
    {
@@ -1153,7 +1153,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 19,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 6.3
    },
    {
@@ -1198,7 +1198,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 18,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 10.5
    },
    {
@@ -1688,7 +1688,7 @@
     "pos": "QB",
     "slot": "BE",
     "pro": 17,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 17.2
    }
   ],
@@ -1971,7 +1971,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 1,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 9.6
    },
    {
@@ -2153,7 +2153,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 1,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 18.2
    },
    {
@@ -2351,7 +2351,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 6,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 4.9
    },
    {
@@ -2488,7 +2488,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 2,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 4
    },
    {
@@ -2515,7 +2515,7 @@
     "pos": "WR",
     "slot": "WR",
     "pro": 21,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 14.5
    },
    {
@@ -2825,7 +2825,7 @@
    "abbr": "ATL",
    "opp": "NO",
    "home": true,
-   "implied": 21
+   "implied": 21.5
   },
   "2": {
    "date": "2027-01-03T18:00Z",
@@ -2841,7 +2841,7 @@
    "abbr": "CHI",
    "opp": "DET",
    "home": true,
-   "implied": 27.5
+   "implied": 28
   },
   "4": {
    "date": "2027-01-01T01:15Z",
@@ -2849,7 +2849,7 @@
    "abbr": "CIN",
    "opp": "BAL",
    "home": true,
-   "implied": 31
+   "implied": 31.5
   },
   "5": {
    "date": "2027-01-03T18:00Z",
@@ -2857,7 +2857,7 @@
    "abbr": "CLE",
    "opp": "IND",
    "home": true,
-   "implied": 23
+   "implied": 23.3
   },
   "6": {
    "date": "2027-01-03T18:00Z",
@@ -2881,7 +2881,7 @@
    "abbr": "DET",
    "opp": "CHI",
    "home": false,
-   "implied": 22
+   "implied": 22.5
   },
   "9": {
    "date": "2027-01-05T01:15Z",
@@ -2905,7 +2905,7 @@
    "abbr": "IND",
    "opp": "CLE",
    "home": false,
-   "implied": 17.5
+   "implied": 17.3
   },
   "12": {
    "date": "2027-01-03T01:00Z",
@@ -2961,7 +2961,7 @@
    "abbr": "NO",
    "opp": "ATL",
    "home": false,
-   "implied": 23.5
+   "implied": 24
   },
   "19": {
    "date": "2027-01-03T18:00Z",
@@ -3065,7 +3065,7 @@
    "abbr": "BAL",
    "opp": "CIN",
    "home": false,
-   "implied": 20.5
+   "implied": 20
   },
   "34": {
    "date": "2027-01-05T01:15Z",
