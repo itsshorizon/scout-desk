@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T20:28:57.772Z",
+ "at": "2027-01-01T01:51:20.438Z",
  "myTeamId": 1,
  "week": 17,
  "slots": {
@@ -164,7 +164,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 8,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 24.6
    },
    {
@@ -300,7 +300,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 6.4
+    "proj": 6.5
    },
    {
     "id": "4710855",
@@ -410,7 +410,7 @@
     "slot": "TE",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 14.2
+    "proj": 15.2
    },
    {
     "id": "4569173",
@@ -437,7 +437,7 @@
     "slot": "BE",
     "pro": 12,
     "inj": "OUT",
-    "proj": 4.8
+    "proj": 0
    },
    {
     "id": "4362249",
@@ -526,7 +526,7 @@
     "pos": "RB",
     "slot": "FLEX",
     "pro": 15,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 13.1
    },
    {
@@ -646,7 +646,7 @@
     "slot": "BE",
     "pro": 25,
     "inj": "QUESTIONABLE",
-    "proj": 13.1
+    "proj": 13.2
    },
    {
     "id": "4429059",
@@ -807,7 +807,7 @@
     "pos": "TE",
     "slot": "BE",
     "pro": 30,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 2.5
    }
   ],
@@ -1073,7 +1073,7 @@
     "slot": "BE",
     "pro": 30,
     "inj": "ACTIVE",
-    "proj": 7.8
+    "proj": 7.7
    },
    {
     "id": "4832800",
@@ -1081,7 +1081,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 5,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 12
    },
    {
@@ -1144,7 +1144,7 @@
     "pos": "RB",
     "slot": "BE",
     "pro": 26,
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "proj": 9.1
    },
    {
@@ -1153,7 +1153,7 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 19,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 6.3
    },
    {
@@ -1290,7 +1290,7 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 9,
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "proj": 15.3
    },
    {
@@ -1327,7 +1327,7 @@
     "slot": "WR",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 6.7
+    "proj": 8.6
    },
    {
     "id": "4595342",
@@ -1444,7 +1444,7 @@
     "slot": "FLEX",
     "pro": 12,
     "inj": "ACTIVE",
-    "proj": 7.6
+    "proj": 8.2
    },
    {
     "id": "3052587",
@@ -1461,8 +1461,8 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 30,
-    "inj": "QUESTIONABLE",
-    "proj": 4.1
+    "inj": "ACTIVE",
+    "proj": 7.3
    }
   ],
   "7": [
@@ -1880,7 +1880,7 @@
     "slot": "BE",
     "pro": 12,
     "inj": "ACTIVE",
-    "proj": 4.6
+    "proj": 7.1
    },
    {
     "id": "4870847",
@@ -1907,7 +1907,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "OUT",
-    "proj": 5.4
+    "proj": 0
    },
    {
     "id": "2573401",
@@ -1978,7 +1978,7 @@
     "id": "4248528",
     "name": "Christian Watson",
     "pos": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "pro": 9,
     "inj": "ACTIVE",
     "proj": 14.6
@@ -1996,7 +1996,7 @@
     "id": "3116165",
     "name": "Chris Godwin Jr.",
     "pos": "WR",
-    "slot": "WR",
+    "slot": "FLEX",
     "pro": 27,
     "inj": "ACTIVE",
     "proj": 7.4
@@ -2005,7 +2005,7 @@
     "id": "3917792",
     "name": "Daniel Jones",
     "pos": "QB",
-    "slot": "BE",
+    "slot": "QB",
     "pro": 1,
     "inj": "ACTIVE",
     "proj": 16.1
@@ -2023,7 +2023,7 @@
     "id": "4569559",
     "name": "Devaughn Vele",
     "pos": "WR",
-    "slot": "FLEX",
+    "slot": "BE",
     "pro": 18,
     "inj": "ACTIVE",
     "proj": 6
@@ -2089,7 +2089,7 @@
     "slot": "BE",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 2.2
+    "proj": 2.9
    },
    {
     "id": "4569587",
@@ -2113,7 +2113,7 @@
     "id": "4433970",
     "name": "J.J. McCarthy",
     "pos": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "pro": 19,
     "inj": "OUT",
     "proj": 0
@@ -2125,7 +2125,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 0.8
+    "proj": 3.4
    },
    {
     "id": "4241263",
@@ -2162,8 +2162,8 @@
     "pos": "RB",
     "slot": "RB",
     "pro": 25,
-    "inj": "ACTIVE",
-    "proj": 21.8
+    "inj": "DOUBTFUL",
+    "proj": 0
    },
    {
     "id": "4426502",
@@ -2208,7 +2208,7 @@
     "slot": "QB",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 26.6
+    "proj": 26.9
    },
    {
     "id": "4432773",
@@ -2216,8 +2216,8 @@
     "pos": "WR",
     "slot": "BE",
     "pro": 30,
-    "inj": "QUESTIONABLE",
-    "proj": 4.6
+    "inj": "OUT",
+    "proj": 0
    },
    {
     "id": "4575131",
@@ -2271,7 +2271,7 @@
     "slot": "RB",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 6.5
+    "proj": 16.2
    },
    {
     "id": "4869961",
@@ -2289,7 +2289,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 10.8
+    "proj": 11
    },
    {
     "id": "4243331",
@@ -2325,7 +2325,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 1.1
+    "proj": 1.2
    },
    {
     "id": "5091739",
@@ -2453,7 +2453,7 @@
     "slot": "BE",
     "pro": 25,
     "inj": "QUESTIONABLE",
-    "proj": 13.5
+    "proj": 13.8
    },
    {
     "id": "4036378",
@@ -2543,7 +2543,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 5.6
+    "proj": 5.7
    },
    {
     "id": "3043116",
@@ -2552,7 +2552,7 @@
     "slot": "BE",
     "pro": 25,
     "inj": "ACTIVE",
-    "proj": 1.3
+    "proj": 1.9
    },
    {
     "id": "4241463",
@@ -2653,7 +2653,7 @@
     "slot": "WR",
     "pro": 28,
     "inj": "QUESTIONABLE",
-    "proj": 9.1
+    "proj": 9.3
    },
    {
     "id": "3916433",
@@ -2671,7 +2671,7 @@
     "slot": "BE",
     "pro": 28,
     "inj": "ACTIVE",
-    "proj": 3.4
+    "proj": 3.5
    },
    {
     "id": "4570037",
@@ -2833,7 +2833,7 @@
    "abbr": "BUF",
    "opp": "MIA",
    "home": false,
-   "implied": 30
+   "implied": 30.5
   },
   "3": {
    "date": "2027-01-03T21:25Z",
@@ -2845,11 +2845,11 @@
   },
   "4": {
    "date": "2027-01-01T01:15Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "CIN",
    "opp": "BAL",
    "home": true,
-   "implied": 31
+   "implied": null
   },
   "5": {
    "date": "2027-01-03T18:00Z",
@@ -2913,7 +2913,7 @@
    "abbr": "KC",
    "opp": "LAC",
    "home": false,
-   "implied": 26
+   "implied": 25.5
   },
   "13": {
    "date": "2027-01-03T21:05Z",
@@ -2921,7 +2921,7 @@
    "abbr": "LV",
    "opp": "ARI",
    "home": false,
-   "implied": 26
+   "implied": 25.5
   },
   "14": {
    "date": "2027-01-03T18:00Z",
@@ -2937,7 +2937,7 @@
    "abbr": "MIA",
    "opp": "BUF",
    "home": true,
-   "implied": 13.5
+   "implied": 14
   },
   "16": {
    "date": "2027-01-03T18:00Z",
@@ -2985,7 +2985,7 @@
    "abbr": "PHI",
    "opp": "SF",
    "home": false,
-   "implied": 12.5
+   "implied": 11.5
   },
   "22": {
    "date": "2027-01-03T21:05Z",
@@ -2993,7 +2993,7 @@
    "abbr": "ARI",
    "opp": "LV",
    "home": true,
-   "implied": 20.5
+   "implied": 21
   },
   "23": {
    "date": "2027-01-03T18:00Z",
@@ -3009,7 +3009,7 @@
    "abbr": "LAC",
    "opp": "KC",
    "home": true,
-   "implied": 18.5
+   "implied": 18
   },
   "25": {
    "date": "2027-01-03T21:25Z",
@@ -3017,7 +3017,7 @@
    "abbr": "SF",
    "opp": "PHI",
    "home": true,
-   "implied": 29
+   "implied": 27
   },
   "26": {
    "date": "2027-01-03T18:00Z",
@@ -3061,11 +3061,11 @@
   },
   "33": {
    "date": "2027-01-01T01:15Z",
-   "state": "pre",
+   "state": "in",
    "abbr": "BAL",
    "opp": "CIN",
    "home": false,
-   "implied": 20.5
+   "implied": null
   },
   "34": {
    "date": "2027-01-05T01:15Z",
