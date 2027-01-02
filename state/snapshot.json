@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T01:54:36.798Z",
+ "at": "2027-01-02T05:53:52.582Z",
  "myTeamId": 1,
  "week": 17,
  "slots": {
@@ -2832,7 +2832,7 @@
    "abbr": "CHI",
    "opp": "DET",
    "home": true,
-   "implied": 27.5
+   "implied": 27.8
   },
   "4": {
    "date": "2027-01-01T01:15Z",
@@ -2872,7 +2872,7 @@
    "abbr": "DET",
    "opp": "CHI",
    "home": false,
-   "implied": 22
+   "implied": 21.8
   },
   "9": {
    "date": "2027-01-05T01:15Z",
@@ -2976,7 +2976,7 @@
    "abbr": "PHI",
    "opp": "SF",
    "home": false,
-   "implied": 11
+   "implied": 11.5
   },
   "22": {
    "date": "2027-01-03T21:05Z",
@@ -3008,7 +3008,7 @@
    "abbr": "SF",
    "opp": "PHI",
    "home": true,
-   "implied": 27.5
+   "implied": 27
   },
   "26": {
    "date": "2027-01-03T18:00Z",
